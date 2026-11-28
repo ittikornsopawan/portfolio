@@ -77,8 +77,8 @@ export default function Hero() {
     <section id="about" className="flex items-center pt-6 sm:pt-12 pb-8 sm:pb-12 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-8 items-stretch w-full">
 
-        {/* ── Left glass card ── */}
-        <RevealWrapper className="h-full">
+        {/* ── Left glass card ── no reveal: the name and title are the first thing a visitor should read */}
+        <div className="h-full">
           <div className="glass-card p-5 sm:p-8 lg:p-10 h-full">
 
             <div className="flex flex-wrap items-center gap-2.5 mb-7">
@@ -174,7 +174,7 @@ export default function Hero() {
               </div>
             </div>
           </div>
-        </RevealWrapper>
+        </div>
 
         {/* ── Right profile card ── */}
         <RevealWrapper delay={140} className="h-full">
