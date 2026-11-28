@@ -302,6 +302,8 @@ const experiences: Experience[] = [
 
 // Show the first few bullets so the timeline stays skimmable; the rest open on request.
 const VISIBLE_BULLETS = 4
+// Hide bullets only when at least two would be hidden; a 'Show 1 more' button costs as much space as the bullet.
+const collapses = (n: number) => n > VISIBLE_BULLETS + 1
 const EXPERIENCE_HIGHLIGHTS = {
   en: [
     'True Internet and entertainment',
@@ -546,7 +548,7 @@ export default function Experience() {
                       className="mt-0.5 shrink-0 text-violet-600 dark:text-violet-300"
                     />
                     <div className="min-w-0">
-                      <p className="mb-0.5 text-[0.65rem] font-bold uppercase tracking-[0.1em] text-violet-700 dark:text-violet-300">
+                      <p className="mb-0.5 text-[0.75rem] font-bold uppercase tracking-[0.1em] text-violet-700 dark:text-violet-300">
                         {T.keyHighlight[lang]}
                       </p>
                       <p className="text-[0.85rem] font-semibold leading-snug text-theme">
@@ -557,7 +559,7 @@ export default function Experience() {
                   )}
 
                   <ul className="space-y-2">
-                    {(expanded[i] ? exp.bullets : exp.bullets.slice(0, VISIBLE_BULLETS)).map((b, bi) => (
+                    {(expanded[i] || !collapses(exp.bullets.length) ? exp.bullets : exp.bullets.slice(0, VISIBLE_BULLETS)).map((b, bi) => (
                       <li key={bi} className="text-[0.875rem] text-theme2 flex gap-2.5 items-start leading-relaxed">
                         <span className="mt-2 w-1 h-1 rounded-full bg-violet-500/60 shrink-0" />
                         <span className="min-w-0 flex-1">
@@ -566,12 +568,12 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
-                  {exp.bullets.length > VISIBLE_BULLETS && (
+                  {collapses(exp.bullets.length) && (
                     <button
                       type="button"
                       onClick={() => setExpanded(e => ({ ...e, [i]: !e[i] }))}
                       aria-expanded={!!expanded[i]}
-                      className="mt-3 inline-flex items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
+                      className="mt-3 inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
                     >
                       {expanded[i]
                         ? T.showLess[lang]

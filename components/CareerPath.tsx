@@ -85,19 +85,19 @@ export default function CareerPath() {
 
               {/* Goals */}
               <ul className="space-y-3">
-                {(expanded[i] ? phase.goals : phase.goals.slice(0, VISIBLE_GOALS)).map((goal, gi) => (
+                {(expanded[i] || phase.goals.length <= VISIBLE_GOALS + 1 ? phase.goals : phase.goals.slice(0, VISIBLE_GOALS)).map((goal, gi) => (
                   <li key={gi} className="flex gap-3 items-start text-[0.875rem] text-theme2 leading-relaxed">
                     <span className={`mt-2 w-1.5 h-1.5 rounded-full bg-gradient-to-br ${phase.gradient} shrink-0`} />
                     {goal[lang]}
                   </li>
                 ))}
               </ul>
-              {phase.goals.length > VISIBLE_GOALS && (
+              {phase.goals.length > VISIBLE_GOALS + 1 && (
                 <button
                   type="button"
                   onClick={() => setExpanded(e => ({ ...e, [i]: !e[i] }))}
                   aria-expanded={!!expanded[i]}
-                  className="mt-4 inline-flex items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
+                  className="mt-4 inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
                 >
                   {expanded[i]
                     ? i18n.experience.showLess[lang]

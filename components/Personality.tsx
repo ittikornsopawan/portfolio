@@ -54,7 +54,7 @@ export default function Personality() {
                 </div>
                 <div>
                   <div className="font-display text-[0.95rem] font-extrabold leading-tight gradient-text">{T.mediator[lang]}</div>
-                  <div className="text-[0.7rem] font-medium uppercase tracking-wider text-theme3">{T.type[lang]}</div>
+                  <div className="text-[0.75rem] font-medium uppercase tracking-wider text-theme3">{T.type[lang]}</div>
                 </div>
               </div>
             </div>

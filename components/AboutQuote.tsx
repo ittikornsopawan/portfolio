@@ -33,7 +33,7 @@ export default function AboutQuote() {
                 </div>
                 <div className="min-w-0">
                   <div className="font-display text-[0.92rem] font-bold leading-tight text-theme sm:text-base">{T.by[lang]}</div>
-                  <div className="mt-1 text-[0.72rem] leading-snug text-theme3 sm:text-[0.8rem]">{T.role[lang]}</div>
+                  <div className="mt-1 text-[0.75rem] leading-snug text-theme3 sm:text-[0.8rem]">{T.role[lang]}</div>
                 </div>
               </figcaption>
               <span aria-hidden="true" className="aq-fade aq-glyph block h-10 font-display text-[4.5rem] font-extrabold leading-none">

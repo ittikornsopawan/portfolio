@@ -221,7 +221,7 @@ export default function BackgroundMusicPlayer() {
           >
             <Image src="/profile.jpeg" alt="" width={144} height={144} priority className="relative z-10 h-full w-full rounded-full border-2 border-white object-cover object-top dark:border-slate-950" />
           </button>
-          <span className="absolute bottom-0 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full border border-violet-300/80 bg-violet-700 px-2 py-0.5 text-[0.62rem] font-extrabold leading-none tracking-[0.01em] text-white shadow-[0_3px_10px_rgba(124,58,237,0.45)] ring-2 ring-white dark:border-violet-300/50 dark:bg-violet-600 dark:ring-slate-950 sm:static sm:translate-x-0 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[0.68rem]">
+          <span className="absolute bottom-0 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full border border-violet-300/80 bg-violet-700 px-2 py-0.5 text-[0.75rem] font-extrabold leading-none tracking-[0.01em] text-white shadow-[0_3px_10px_rgba(124,58,237,0.45)] ring-2 ring-white dark:border-violet-300/50 dark:bg-violet-600 dark:ring-slate-950 sm:static sm:translate-x-0 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[0.75rem]">
             <span aria-hidden="true" className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full motion-safe:animate-ping rounded-full bg-emerald-300 opacity-70" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />

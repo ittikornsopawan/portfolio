@@ -251,7 +251,7 @@ export default function Skills() {
               <div className={group.key === 'ai' ? 'grid gap-5 lg:grid-cols-2' : 'flex flex-col gap-5'}>
                 {group.subgroups.map(sub => (
                   <div key={sub.label}>
-                    <h4 className={`mb-2.5 text-[0.7rem] font-bold uppercase tracking-[1.5px] ${sub.label === 'Frontend' ? 'inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/[0.08] px-2.5 py-1 text-violet-700 shadow-[0_2px_10px_rgba(124,58,237,0.1)] dark:border-violet-300/30 dark:bg-violet-400/[0.1] dark:text-violet-300' : 'text-theme3'}`}>
+                    <h4 className={`mb-2.5 text-[0.75rem] font-bold uppercase tracking-[1.5px] ${sub.label === 'Frontend' ? 'inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/[0.08] px-2.5 py-1 text-violet-700 shadow-[0_2px_10px_rgba(124,58,237,0.1)] dark:border-violet-300/30 dark:bg-violet-400/[0.1] dark:text-violet-300' : 'text-theme3'}`}>
                       {sub.label === 'Frontend' && <span className="skills-core-dot h-1.5 w-1.5 rounded-full bg-gradient-to-br from-violet-600 to-blue-500" aria-hidden="true" />}
                       {sub.label}
                     </h4>

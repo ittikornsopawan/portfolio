@@ -125,7 +125,7 @@ export default function GitHubRepos() {
           href={`https://github.com/${GITHUB_USERNAME}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-violet-700 hover:underline dark:text-violet-300"
+          className="inline-flex min-h-11 items-center gap-1.5 mt-5 text-sm font-semibold text-violet-700 hover:underline dark:text-violet-300"
         >
           <GitBranch size={13} />
           github.com/{GITHUB_USERNAME}
@@ -150,10 +150,10 @@ export default function GitHubRepos() {
                     <BookOpen size={17} strokeWidth={1.8} />
                   </div>
                   <div className="min-w-0">
-                    <a href={repo.href} target="_blank" rel="noopener noreferrer" className="github-repo-link block truncate font-semibold">
+                    <a href={repo.href} target="_blank" rel="noopener noreferrer" className="github-repo-link -my-3 block truncate py-3 font-semibold">
                       {repo.name}
                     </a>
-                    <span className="github-public-label mt-1 inline-flex rounded-full border px-2 py-0.5 text-[0.72rem] leading-none">
+                    <span className="github-public-label mt-1 inline-flex rounded-full border px-2 py-0.5 text-[0.75rem] leading-none">
                       {T.public[lang]}
                     </span>
                   </div>

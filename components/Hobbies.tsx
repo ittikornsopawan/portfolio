@@ -74,7 +74,7 @@ export default function Hobbies() {
 
               {item.tags && item.tagsLabel && (
                 <div className="mt-4">
-                  <div className="mb-2 text-[0.7rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">
+                  <div className="mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">
                     {item.tagsLabel[lang]}
                   </div>
                   <div className="flex flex-wrap gap-1.5">

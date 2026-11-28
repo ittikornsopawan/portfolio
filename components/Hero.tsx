@@ -102,7 +102,7 @@ export default function Hero() {
               </div>
               <div className="min-w-0 flex-1">
                 {/* Name */}
-                <p className="text-[0.7rem] font-bold uppercase tracking-[2px] text-theme3 mb-2">
+                <p className="text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3 mb-2">
                   {T.name[lang]}
                 </p>
 
@@ -198,7 +198,7 @@ export default function Hero() {
                 priority
                 className="relative h-full w-full rounded-full border-[3px] border-white object-cover object-top shadow-xl transition-transform duration-300 group-hover:scale-[1.03] dark:border-slate-900"
               />
-              <span className="absolute -bottom-2 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-violet-700 px-3 py-0.5 text-[0.7rem] font-extrabold uppercase tracking-wider text-white shadow-[0_4px_12px_rgba(124,58,237,0.5)]">
+              <span className="absolute -bottom-2 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-violet-700 px-3 py-0.5 text-[0.75rem] font-extrabold uppercase tracking-wider text-white shadow-[0_4px_12px_rgba(124,58,237,0.5)]">
                 <span className="tag-chip-dot tag-chip-dot--light" aria-hidden="true" />
                 #OpenToWork
               </span>
@@ -222,7 +222,7 @@ export default function Hero() {
                   className="bg-[var(--surface2)] border border-[var(--border2)] rounded-2xl py-4 text-center hover:border-violet-500/30 hover:bg-violet-500/5 transition-colors duration-200"
                 >
                   <div className="font-display text-[1.45rem] font-extrabold gradient-text leading-none mb-1">{s.num}</div>
-                  <div className="text-[0.7rem] text-theme3 font-medium leading-tight px-1">{T[s.labelKey][lang]}</div>
+                  <div className="text-[0.75rem] text-theme3 font-medium leading-tight px-1">{T[s.labelKey][lang]}</div>
                 </div>
               ))}
             </div>
@@ -320,7 +320,7 @@ export default function Hero() {
                   />
                 ))}
                 <Image src="/profile.jpeg" alt="" width={192} height={192} className="relative h-full w-full rounded-full border-[3px] border-white object-cover object-top shadow-xl" />
-                <span className="absolute -bottom-1 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-violet-700 px-2.5 py-0.5 text-[0.65rem] font-extrabold uppercase tracking-wider text-white shadow-[0_4px_12px_rgba(124,58,237,0.45)]">
+                <span className="absolute -bottom-1 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-violet-700 px-2.5 py-0.5 text-[0.75rem] font-extrabold uppercase tracking-wider text-white shadow-[0_4px_12px_rgba(124,58,237,0.45)]">
                   <span className="tag-chip-dot tag-chip-dot--light" aria-hidden="true" />
                   #OpenToWork
                 </span>
@@ -377,7 +377,7 @@ export default function Hero() {
                 { title: T.openToWork.conditionsTitle[lang], items: T.openToWork.conditions, tone: 'border-violet-500/20 bg-violet-500/5', icon: 'text-violet-500' },
               ].map(group => (
                 <div key={group.title}>
-                  <h3 className="mb-2.5 text-[0.7rem] font-bold uppercase tracking-[2px] text-theme3">{group.title}</h3>
+                  <h3 className="mb-2.5 text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3">{group.title}</h3>
                   <div className={`grid gap-2 ${group.items.length > 1 ? 'grid-cols-2' : 'grid-cols-1'}`}>
                     {group.items.map(c => (
                       <div key={c.title} className={`flex items-center gap-2.5 rounded-xl border px-3 py-2.5 ${group.tone}`}>
@@ -423,7 +423,7 @@ export default function Hero() {
               className="flex-1 p-6 sm:p-8 lg:overflow-y-auto"
             >
             {/* Culture and environment */}
-            <h3 className="mb-2.5 text-[0.7rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.cultureTitle[lang]}</h3>
+            <h3 className="mb-2.5 text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.cultureTitle[lang]}</h3>
             <div className="otw-rise mb-7 grid gap-2 sm:grid-cols-2" style={{ animationDelay: '300ms' }}>
               {T.openToWork.culture.map(item => (
                 <div key={item.en} className="flex items-start gap-2.5 rounded-xl border border-violet-500/20 bg-gradient-to-br from-violet-500/[0.07] to-blue-500/[0.05] p-3">
@@ -434,7 +434,7 @@ export default function Hero() {
             </div>
 
             {/* Fit check */}
-            <h3 className="mb-2.5 text-[0.7rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.fitTitle[lang]}</h3>
+            <h3 className="mb-2.5 text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.fitTitle[lang]}</h3>
             <ul className="otw-rise mb-7 space-y-2" style={{ animationDelay: '320ms' }}>
               {T.openToWork.fit[lang].map(item => (
                 <li key={item} className="flex items-start gap-2.5 text-sm leading-snug text-theme">
@@ -445,7 +445,7 @@ export default function Hero() {
             </ul>
 
             {/* Role tabs */}
-            <h3 className="mb-2.5 text-[0.7rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.rolesTitle[lang]}</h3>
+            <h3 className="mb-2.5 text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.rolesTitle[lang]}</h3>
             <div role="tablist" aria-label={T.openToWork.rolesTitle[lang]} className="otw-rise mb-3 grid grid-cols-3 gap-1.5 rounded-2xl border border-[var(--border2)] bg-[var(--surface2)] p-1.5" style={{ animationDelay: '320ms' }}>
               {T.openToWork.roles.map((role, i) => {
                 const selected = i === roleIndex
@@ -458,7 +458,7 @@ export default function Hero() {
                     aria-selected={selected}
                     aria-controls="otw-tabpanel"
                     onClick={() => setRoleIndex(i)}
-                    className={`relative w-full min-w-0 overflow-hidden rounded-xl px-1.5 py-2.5 text-center text-[0.66rem] font-bold leading-tight transition-all sm:px-2 sm:text-xs ${
+                    className={`relative w-full min-w-0 overflow-hidden rounded-xl px-1.5 py-2.5 text-center text-[0.75rem] font-bold leading-tight transition-all sm:px-2 sm:text-xs ${
                       selected
                         ? 'bg-gradient-to-br from-violet-600 to-blue-500 text-white shadow-[0_4px_16px_rgba(124,58,237,0.35)]'
                         : 'text-theme2 hover:bg-violet-500/10 hover:text-theme'
@@ -487,7 +487,7 @@ export default function Hero() {
                 {T.openToWork.roles[roleIndex].metrics.map((m, i) => (
                   <div key={m.value} style={{ animationDelay: `${i * 80}ms` }} className="otw-panel flex items-center gap-3 rounded-xl bg-gradient-to-br from-violet-600 to-blue-500 p-3 text-white sm:block shadow-[0_6px_20px_rgba(124,58,237,0.25)]">
                     <div className="shrink-0 font-display text-xl font-extrabold leading-none sm:text-2xl">{m.value}</div>
-                    <div className="text-[0.72rem] leading-snug text-white/85 sm:mt-1.5 sm:text-[0.7rem]">{m.label[lang]}</div>
+                    <div className="text-[0.75rem] leading-snug text-white/85 sm:mt-1.5 sm:text-[0.75rem]">{m.label[lang]}</div>
                   </div>
                 ))}
               </div>
@@ -495,12 +495,12 @@ export default function Hero() {
               <div className="grid gap-5 sm:grid-cols-2">
                 {/* Focus areas */}
                 <div>
-                  <h4 className="mb-2 text-[0.68rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.focus[lang]}</h4>
+                  <h4 className="mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.focus[lang]}</h4>
                   <ul className="space-y-2">
                     {T.openToWork.roles[roleIndex].focus.map(f => (
                       <li key={f.title} className="rounded-xl border border-[var(--border2)] bg-[var(--surface)]/70 p-2.5 transition-all hover:-translate-y-0.5 hover:border-violet-500/40">
                         <div className="text-[0.8rem] font-bold text-theme">{f.title}</div>
-                        <p className="text-[0.72rem] leading-snug text-theme2">{f.desc[lang]}</p>
+                        <p className="text-[0.75rem] leading-snug text-theme2">{f.desc[lang]}</p>
                       </li>
                     ))}
                   </ul>
@@ -508,12 +508,12 @@ export default function Hero() {
 
                 {/* Evidence */}
                 <div>
-                  <h4 className="mb-2 text-[0.68rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.proof[lang]}</h4>
+                  <h4 className="mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.proof[lang]}</h4>
                   <ol className="relative space-y-3 border-l border-violet-500/30 pl-4">
                     {T.openToWork.roles[roleIndex].evidence.map(e => (
                       <li key={e.company} className="relative">
                         <span className="absolute -left-[21px] top-1 h-2.5 w-2.5 rounded-full border-2 border-[var(--surface)] bg-violet-500" />
-                        <div className="text-[0.72rem] font-bold gradient-text">{e.company}</div>
+                        <div className="text-[0.75rem] font-bold gradient-text">{e.company}</div>
                         <p className="text-[0.75rem] leading-snug text-theme">{e.text[lang]}</p>
                       </li>
                     ))}
@@ -523,7 +523,7 @@ export default function Hero() {
 
               {/* Toolkit */}
               <div>
-                <h4 className="mb-2 text-[0.68rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.toolkit[lang]}</h4>
+                <h4 className="mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.toolkit[lang]}</h4>
                 <div className="flex flex-wrap gap-1.5">
                   {T.openToWork.roles[roleIndex].toolkit.map(tool => (
                     <span key={tool} className="tag-chip tag-chip--neutral">{tool}</span>
@@ -533,12 +533,12 @@ export default function Hero() {
 
               {/* First 90 days */}
               <div>
-                <h4 className="mb-2 text-[0.68rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.plan[lang]}</h4>
+                <h4 className="mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-600 dark:text-violet-400">{T.openToWork.tabLabels.plan[lang]}</h4>
                 <div className="grid gap-2 sm:grid-cols-3">
                   {T.openToWork.roles[roleIndex].plan.map((step, i) => (
                     <div key={i} className="flex gap-2.5 rounded-xl border border-[var(--border2)] bg-[var(--surface)]/70 p-2.5">
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-violet-600 to-blue-500 text-[0.7rem] font-bold text-white">{i + 1}</span>
-                      <p className="text-[0.72rem] leading-snug text-theme">{step[lang]}</p>
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-violet-600 to-blue-500 text-[0.75rem] font-bold text-white">{i + 1}</span>
+                      <p className="text-[0.75rem] leading-snug text-theme">{step[lang]}</p>
                     </div>
                   ))}
                 </div>

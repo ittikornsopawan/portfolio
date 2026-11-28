@@ -135,7 +135,7 @@ export default function Testimonials() {
                     <Star key={j} size={14} className="text-amber-400 fill-amber-400 drop-shadow-[0_0_6px_rgba(251,191,36,0.45)]" />
                   ))}
                 </div>
-                <span className={`mr-14 rounded-full bg-gradient-to-r ${t.gradient} px-2.5 py-0.5 text-[0.7rem] font-bold uppercase tracking-wider text-white shadow-sm`}>
+                <span className={`mr-14 rounded-full bg-gradient-to-r ${t.gradient} px-2.5 py-0.5 text-[0.75rem] font-bold uppercase tracking-wider text-white shadow-sm`}>
                   {T.relations[t.relation][lang]}
                 </span>
               </div>
@@ -155,7 +155,7 @@ export default function Testimonials() {
                 <div className="min-w-0">
                   <div className="font-display text-[0.95rem] font-bold text-theme">{t.name}</div>
                   <div className="text-[0.8rem] text-theme2">{t.role}</div>
-                  <div className="mt-0.5 text-[0.72rem] font-semibold gradient-text">{t.company}</div>
+                  <div className="mt-0.5 text-[0.75rem] font-semibold gradient-text">{t.company}</div>
                 </div>
               </div>
             </div>
