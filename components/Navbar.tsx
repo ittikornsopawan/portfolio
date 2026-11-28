@@ -48,7 +48,7 @@ export default function Navbar() {
     { href: '#about',          label: T.about[lang]        },
     { href: '#experience',     label: T.experience[lang]   },
     { href: '#projects',       label: T.projects[lang]     },
-    { href: '#github',         label: T.github[lang]       },
+    { href: '#github',         label: T.github[lang]       , secondary: true },
     { href: '#skills',         label: T.skills[lang]       },
     { href: '#testimonials',   label: T.testimonials[lang] },
     { href: '#certifications', label: T.education[lang]    , secondary: true },
@@ -69,7 +69,7 @@ export default function Navbar() {
     <nav className={`fixed inset-x-0 top-0 z-50 nav-glass transition-all duration-300 ${scrolled ? 'shadow-[0_1px_30px_rgba(124,58,237,0.1)]' : ''}`}>
       <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         {/* Logo */}
-        <a href="#about" className="flex items-center gap-2.5 select-none shrink-0">
+        <a href="#about" className="flex min-h-11 items-center gap-2.5 select-none shrink-0">
           <div className="relative h-10 w-10 shrink-0">
             <Image
               src="/logo.png"
@@ -84,10 +84,10 @@ export default function Navbar() {
         </a>
 
         {/* Nav links */}
-        {/* 1280px can't fit all 11 links plus the controls; secondary ones join at 2xl and live in the menu below that */}
+        {/* Six main links keep the bar scannable; the rest live in the menu */}
         <ul className="hidden xl:flex flex-1 items-center justify-center gap-0.5 list-none mx-4">
           {links.map(l => (
-            <li key={l.href} className={'secondary' in l ? 'hidden 2xl:block' : ''}>
+            <li key={l.href} className={'secondary' in l ? 'hidden' : ''}>
               <a
                 href={l.href}
                 aria-current={active === l.href ? 'true' : undefined}
@@ -140,14 +140,14 @@ export default function Navbar() {
             {mounted ? (isDark ? <Sun size={16} /> : <Moon size={16} />) : <span className="w-4 h-4" />}
           </button>
 
-          {/* Menu (everything below 2xl) */}
+          {/* Menu: every section */}
           <button
             type="button"
             onClick={() => setMenuOpen(o => !o)}
             aria-label={menuOpen ? T.closeMenu[lang] : T.openMenu[lang]}
             aria-expanded={menuOpen}
             aria-controls="site-menu"
-            className="2xl:hidden w-11 h-11 rounded-xl bg-[var(--surface2)] border border-[var(--border)] flex items-center justify-center text-theme2 hover:text-theme hover:border-violet-500/30 hover:bg-violet-500/[0.08] transition-all duration-200"
+            className="w-11 h-11 rounded-xl bg-[var(--surface2)] border border-[var(--border)] flex items-center justify-center text-theme2 hover:text-theme hover:border-violet-500/30 hover:bg-violet-500/[0.08] transition-all duration-200"
           >
             {menuOpen ? <X size={17} /> : <Menu size={17} />}
           </button>
@@ -163,7 +163,7 @@ export default function Navbar() {
       </div>
 
       {menuOpen && (
-        <div id="site-menu" className="2xl:hidden border-t border-[var(--border2)] nav-glass">
+        <div id="site-menu" className="border-t border-[var(--border2)] nav-glass">
           <ul className="max-w-screen-2xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-1 px-4 sm:px-6 py-3 list-none">
             {links.map(l => (
               <li key={l.href}>
