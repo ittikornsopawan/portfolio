@@ -23,22 +23,18 @@ export const i18n = {
     // [text, highlighted] pairs, from the CV's professional summary
     quote: {
       en: [
-        ["", false], ["10 years in tech", true], [" — ", false], ["7 as a System Analyst", true], [" and 3 as a developer — working with a ", false],
-        ["Technical Product Owner mindset", true],
-        [" to bridge business needs and technical execution. Experienced in defining product requirements, shaping solutions, improving processes, and ", false],
-        ["collaborating with cross-functional teams", true],
-        [" to deliver enterprise products. Strong technical expertise in system design, API, database, and ", false],
-        ["microservices architecture", true], [", with hands-on experience ", false],
-        ["applying AI and RAG to workflows", true], [".", false],
+        ["", false], ["10 years in tech", true], [": ", false], ["7 as a System Analyst", true], [" and 3 as a developer, working as a ", false],
+        ["Technical Product Owner", true],
+        [" on enterprise products. I define product requirements and design solutions with business, development, and QA teams. Strong in system design, APIs, databases, and ", false],
+        ["microservices architecture", true], [", with ", false],
+        ["hands-on RAG work", true], [", from a client proof of concept at Socket9 to LangGraph agent projects.", false],
       ],
       th: [
-        ["ผมมี", false], ["ประสบการณ์สายเทคโนโลยี 10 ปี", true], [" แบ่งเป็น ", false], ["System Analyst 7 ปี", true], [" และ Developer 3 ปี ทำงานด้วย", false],
-        ["มุมมองแบบ Technical Product Owner", true],
-        [" เพื่อเชื่อมความต้องการทางธุรกิจเข้ากับการลงมือทำทางเทคนิค มีประสบการณ์ในการกำหนด Product Requirement ออกแบบ Solution ปรับปรุงกระบวนการ และ", false],
-        ["ทำงานร่วมกับทีม Cross-functional", true],
-        [" เพื่อส่งมอบ Enterprise Product มีความเชี่ยวชาญด้าน System Design, API, Database และ ", false],
-        ["Microservices Architecture", true], [" พร้อมประสบการณ์จริงในการ", false],
-        ["นำ AI และ RAG มาใช้กับ Workflow", true], ["ครับ", false],
+        ["ผมมี", false], ["ประสบการณ์สายเทคโนโลยี 10 ปี", true], [" แบ่งเป็น ", false], ["System Analyst 7 ปี", true], [" และ Developer 3 ปี ทำงานในบทบาท ", false],
+        ["Technical Product Owner", true],
+        [" ให้ Enterprise Product กำหนด Product Requirement และออกแบบ Solution ร่วมกับทีมธุรกิจ ทีมพัฒนา และทีม QA มีความเชี่ยวชาญด้าน System Design, API, Database และ ", false],
+        ["Microservices Architecture", true], [" พร้อม", false],
+        ["ประสบการณ์ลงมือทำ RAG", true], [" ตั้งแต่ Proof of Concept ให้ลูกค้าที่ Socket9 ไปจนถึงโปรเจกต์ Agent ด้วย LangGraph ครับ", false],
       ],
     },
     motto: {

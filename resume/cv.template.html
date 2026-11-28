@@ -17,7 +17,11 @@
   .contact { display: flex; flex-wrap: wrap; gap: 3px 16px; font-size: 9.6pt; color: #333; }
   h2 { font-size: 13.5pt; font-weight: 700; letter-spacing: 0.02em; margin: 10px 0 6px; padding-top: 8px; border-top: 1px solid #2b2b2b; color: #2b2b2b; }
   p.summary { text-align: justify; margin: 0; }
-  .skills p { margin: 2px 0; }
+  .skills { display: grid; grid-template-columns: 34mm 1fr; border-top: 1px solid #bbb; }
+  .skills > b, .skills > span { padding: 4px 0; border-bottom: 1px solid #bbb; }
+  .skills > b { padding-right: 8px; }
+  .skills > span { line-height: 1.5; }
+  .skills em { font-style: normal; white-space: nowrap; }
   .job { padding: 7px 0 5px; border-top: 1px solid #dcdcdc; }
   h2 + .job { border-top: 0; padding-top: 0; }
   .job-co { font-size: 11pt; font-weight: 700; break-after: avoid; }
@@ -48,14 +52,14 @@
 </header>
 
 <h2>PROFESSIONAL SUMMARY</h2>
-<p class="summary"><b>10 years in tech</b> — <b>7 as a System Analyst</b> and 3 as a developer — working with a <b>Technical Product Owner mindset</b> to bridge business needs and technical execution. Experienced in defining product requirements, shaping solutions, improving processes, and <b>collaborating with cross-functional teams</b> to deliver enterprise products. Strong technical expertise in system design, API, database, and <b>microservices architecture</b>, with hands-on experience <b>applying AI and RAG to workflows</b>.</p>
+<p class="summary"><b>10 years in tech</b>: <b>7 as a System Analyst</b> and 3 as a developer, working as a <b>Technical Product Owner</b> on enterprise products. I define product requirements and design solutions with business, development, and QA teams. Strong in system design, APIs, databases, and <b>microservices architecture</b>, with <b>hands-on RAG work</b>, from a client proof of concept at Socket9 to LangGraph agent projects.</p>
 
 <h2>SKILLS</h2>
 <div class="skills">
-  <p><b>Analysis &amp; Product:</b> Requirements Analysis, BPMN, Use Cases, User Stories, Acceptance Criteria, Product Ownership, Product Backlog, Product Roadmap, Pre-sales, Agile (Scrum), Waterfall</p>
-  <p><b>Architecture &amp; Integration:</b> Solution Architecture, System Design, Microservices, Event-driven Architecture, Message Queues, Domain-Driven Design (DDD), REST APIs, GraphQL, OpenAPI / Swagger, ERD, Sequence Diagrams (PlantUML)</p>
-  <p><b>Data &amp; Cloud:</b> SQL Server, PostgreSQL, MySQL, MongoDB, Redis, ELT/ETL Data Pipelines, AWS, Google Cloud (GCP), Microsoft Azure, Huawei Cloud, Docker, Kubernetes, CI/CD</p>
-  <p><b>Development &amp; Tools:</b> .NET (C#), Spring Boot, Node.js, Python, LangGraph, LangChain, RAG, Jira, Confluence, Git, Claude Code, Codex</p>
+  <b>Analysis &amp; Product:</b><span><em>Requirements Analysis</em> · <em>BPMN</em> · <em>Use Cases</em> · <em>User Stories</em> · <em>Acceptance Criteria</em> · <em>Product Ownership</em> · <em>Product Backlog</em> · <em>Product Roadmap</em> · <em>Pre-sales</em> · <em>Agile (Scrum)</em> · <em>Waterfall</em></span>
+  <b>Architecture &amp; Integration:</b><span><em>Solution Architecture</em> · <em>System Design</em> · <em>Microservices</em> · <em>Event-driven Architecture</em> · <em>Message Queues</em> · <em>Domain-Driven Design (DDD)</em> · <em>REST APIs</em> · <em>GraphQL</em> · <em>OpenAPI / Swagger</em> · <em>ERD</em> · <em>Sequence Diagrams (PlantUML)</em></span>
+  <b>Data &amp; Cloud:</b><span><em>SQL Server</em> · <em>PostgreSQL</em> · <em>MySQL</em> · <em>MongoDB</em> · <em>Redis</em> · <em>ELT/ETL Data Pipelines</em> · <em>AWS</em> · <em>Google Cloud (GCP)</em> · <em>Microsoft Azure</em> · <em>Huawei Cloud</em> · <em>Docker</em> · <em>Kubernetes</em> · <em>CI/CD</em></span>
+  <b>Development &amp; Tools:</b><span><em>.NET (C#)</em> · <em>Spring Boot</em> · <em>Node.js</em> · <em>Python</em> · <em>LangGraph</em> · <em>LangChain</em> · <em>RAG</em> · <em>Jira</em> · <em>Confluence</em> · <em>Git</em> · <em>Claude Code</em> · <em>Codex</em></span>
 </div>
 
 <h2>WORK EXPERIENCE</h2>
