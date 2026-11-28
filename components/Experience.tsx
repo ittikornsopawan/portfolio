@@ -38,7 +38,7 @@ const experiences: Experience[] = [
     bullets: [
       { en: "Own non-telecom products end to end, including True Internet and entertainment services.", th: "ดูแล Product กลุ่ม Non-telecom แบบ End-to-End ครอบคลุม True Internet และบริการด้าน Entertainment" },
       { en: "Gather requirements, then design the solution, database schema, and API specifications, and support developers on requirements and specs throughout development.", th: "เก็บ Requirement แล้วออกแบบ Solution, Database Schema และ API Specification พร้อม Support ทีม Dev เรื่อง Requirement และ Spec ตลอดการพัฒนา" },
-      { en: "Raise the change request (CR) for every release and present it to the Change Advisory Board (CAB), with a deployment checklist and scripts prepared for each round.", th: "เป็นผู้เปิด Change Request (CR) ทุก Release และนำเสนอต่อ Change Advisory Board (CAB) พร้อมเตรียม Deployment Checklist และ Script ทุกรอบ" },
+      { en: "Raise the change request (CR) for every release and present it to the Change Advisory Board (CAB), with a deployment checklist and scripts prepared for each round; 5 releases shipped through CAB so far.", th: "เป็นผู้เปิด Change Request (CR) ทุก Release และนำเสนอต่อ Change Advisory Board (CAB) พร้อมเตรียม Deployment Checklist และ Script ทุกรอบ ส่งผ่าน CAB ขึ้น Production แล้ว 5 Release" },
       { en: "Lead production deployments step by step, directing DevOps to follow the runbook validated in pre-production.", th: "นำการ Deploy ขึ้น Production ด้วยตัวเองทุกขั้นตอน และควบคุมทีม DevOps ให้ทำตามขั้นตอนที่ผ่านการทดสอบบน Pre-Production แล้ว" },
       { en: "Currently delivering The Voice video content inside the new unified True / dtac app, which serves both True and dtac customers.", th: "ปัจจุบันกำลังส่งมอบฟีเจอร์วิดีโอ The Voice บนแอปใหม่ที่รวม True และ dtac ไว้ในแอปเดียว (True app / dtac app)" },
     ],
@@ -67,8 +67,9 @@ const experiences: Experience[] = [
       th: 'ดูแลครบตั้งแต่หาลูกค้า พูดคุยและนำเสนอขาย ไปจนถึงดำเนินงานตาม SDLC และ Deploy ระบบ',
     },
     bullets: [
-      { en: "Collected and analyzed business requirements, translating them into workflows, use cases, and technical solutions.", th: "เก็บและวิเคราะห์ความต้องการทางธุรกิจ แล้วถ่ายทอดออกมาเป็น Workflow, Use Case และแนวทางเชิงเทคนิคที่ทีมนำไปใช้ได้จริง" },
-      { en: "Designed system architecture, database schemas, and API specifications across multiple platforms.", th: "ออกแบบ System Architecture, Database Schema และ API Specification สำหรับระบบที่ทำงานร่วมกันหลายแพลตฟอร์ม" },
+      { en: "Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects.", th: "ดูแลทีม 13 คน (System Analyst 3 คน และ Development Squad 10 คน) ครอบคลุมมากกว่า 10 โปรเจกต์" },
+      { en: "Collected and analyzed business requirements, translating them into BPMN workflows, use cases, and technical solutions.", th: "เก็บและวิเคราะห์ความต้องการทางธุรกิจ แล้วถ่ายทอดออกมาเป็น BPMN Workflow, Use Case และแนวทางเชิงเทคนิคที่ทีมนำไปใช้ได้จริง" },
+      { en: "Designed system architecture, database schemas, and API specifications across multiple platforms, including event-driven architectures with message queues proposed to clients.", th: "ออกแบบ System Architecture, Database Schema และ API Specification สำหรับระบบที่ทำงานร่วมกันหลายแพลตฟอร์ม รวมถึง Event-driven Architecture ที่ใช้ Message Queue ซึ่งนำเสนอให้ลูกค้า" },
       { en: "Led and reviewed technical solutions to ensure alignment with business goals and system standards.", th: "ดูแลและรีวิว Technical Solution ให้ตอบโจทย์เป้าหมายทางธุรกิจและเป็นไปตามมาตรฐานของระบบ" },
       { en: "Collaborated with clients, Business Analysts, and development teams to validate feasibility and optimize implementation.", th: "ทำงานใกล้ชิดกับลูกค้า ทีม BA และทีมพัฒนา เพื่อตรวจสอบความเป็นไปได้และหาแนวทาง Implement ที่เหมาะสมที่สุด" },
       { en: "Maintained system documentation and knowledge bases to support delivery and team onboarding.", th: "จัดทำและดูแลเอกสารระบบรวมถึง Knowledge Base ช่วยให้การส่งมอบงานราบรื่น และสมาชิกใหม่เริ่มงานได้เร็วขึ้น" },
@@ -90,7 +91,7 @@ const experiences: Experience[] = [
     type: 'Contractor',
     bullets: [
       { en: "Co-designed the redesigned loan-disbursement structure in BAAC's lending system.", th: "ร่วมออกแบบโครงสร้าง Loan Disbursement ใหม่ในระบบสินเชื่อของ ธ.ก.ส." },
-      { en: "Wrote the API specifications for disbursement, covering how borrowers draw down approved loans.", th: "เขียน API Specification ของการเบิกจ่าย ครอบคลุมขั้นตอนที่ผู้กู้เบิกเงินกู้ที่ได้รับอนุมัติแล้ว" },
+      { en: "Wrote 10+ API specifications for disbursement, covering how borrowers draw down approved loans.", th: "เขียน API Specification ของการเบิกจ่ายมากกว่า 10 ตัว ครอบคลุมขั้นตอนที่ผู้กู้เบิกเงินกู้ที่ได้รับอนุมัติแล้ว" },
       { en: "Defined the GraphQL fields each API needs to read.", th: "กำหนด Field ใน GraphQL ที่แต่ละ API ต้องดึงไปใช้" },
       { en: "Documented every specification with a sequence diagram in PlantUML.", th: "จัดทำ Sequence Diagram ด้วย PlantUML ประกอบทุก Specification" },
     ],
@@ -102,11 +103,11 @@ const experiences: Experience[] = [
     period: 'Jun 2024 – Aug 2024',
     current: false,
     keyNote: {
-      en: "Led product presentations, demos, and pricing proposals for i-BOX, NetBay's document-management SaaS platform, across multiple clients.",
-      th: 'นำเสนอ Product, Demo และเสนอราคา i-BOX แพลตฟอร์ม SaaS จัดการเอกสารของ NetBay ให้ลูกค้าหลายราย',
+      en: "Led product presentations, demos, and pricing proposals for i-BOX, NetBay's document-management SaaS platform, across 4–5 clients.",
+      th: 'นำเสนอ Product, Demo และเสนอราคา i-BOX แพลตฟอร์ม SaaS จัดการเอกสารของ NetBay ให้ลูกค้า 4–5 ราย',
     },
     bullets: [
-      { en: "Presented i-BOX (e-Tax Invoice, e-Contract / e-Signature, and document storage) to prospective clients, explaining how the platform fits their document workflows.", th: "นำเสนอ i-BOX (e-Tax Invoice, e-Contract / e-Signature และระบบจัดเก็บเอกสาร) ให้ลูกค้า พร้อมอธิบายว่าแพลตฟอร์มเข้ากับ Workflow เอกสารของลูกค้าอย่างไร" },
+      { en: "Presented i-BOX (e-Tax Invoice, e-Contract / e-Signature, and document storage) to 4–5 prospective clients, explaining how the platform fits their document workflows.", th: "นำเสนอ i-BOX (e-Tax Invoice, e-Contract / e-Signature และระบบจัดเก็บเอกสาร) ให้ลูกค้า 4–5 ราย พร้อมอธิบายว่าแพลตฟอร์มเข้ากับ Workflow เอกสารของลูกค้าอย่างไร" },
       { en: "Ran live product demos and prepared pricing proposals for each client.", th: "ทำ Live Product Demo และจัดทำใบเสนอราคาให้ลูกค้าแต่ละราย" },
       { en: "Handed qualified opportunities to the sales team for follow-up through to closing.", th: "ส่งต่อ Opportunity ที่มีศักยภาพให้ทีม Sales ติดตามจนปิดการขาย" },
     ],
@@ -122,7 +123,7 @@ const experiences: Experience[] = [
       th: 'ยกระดับความแม่นยำของข้อมูล Billing จากแทบเป็นศูนย์ให้สูงกว่า 90%',
     },
     bullets: [
-      { en: "Took on the Product Owner role, gathering requirements from internal users to understand customer-specific billing processes and define product requirements.", th: "รับบทบาท Product Owner พูดคุยกับผู้ใช้งานภายในเพื่อเข้าใจกระบวนการ Billing ของลูกค้าแต่ละราย และกำหนด Product Requirement" },
+      { en: "Took on the Product Owner role, gathering requirements from internal users to understand customer-specific billing processes and define product requirements, managing the product backlog and roadmap.", th: "รับบทบาท Product Owner พูดคุยกับผู้ใช้งานภายในเพื่อเข้าใจกระบวนการ Billing ของลูกค้าแต่ละราย กำหนด Product Requirement และดูแล Product Backlog กับ Roadmap" },
       { en: "Designed multi-cloud ELT data pipelines across AWS, GCP, and Huawei to deliver unified billing insights.", th: "ออกแบบ Multi-cloud ELT Data Pipeline บน AWS, GCP และ Huawei เพื่อรวมข้อมูล Billing ให้เห็นภาพเดียวกันทั้งหมด" },
       { en: "Translated business requirements into solution designs, defining ELT/ETL workflows and developing a mini application to validate business logic and data processing before implementation.", th: "แปลง Business Requirement เป็น Solution Design กำหนด ELT/ETL Workflow และพัฒนา Mini Application เพื่อทดสอบ Business Logic และการประมวลผลข้อมูลก่อนลงมือพัฒนาจริง" },
       { en: "Improved billing data accuracy from near-zero to over 90% through workflow redesign and validation logic.", th: "ยกระดับความแม่นยำของข้อมูล Billing จากแทบเป็นศูนย์ให้สูงกว่า 90% ด้วยการออกแบบ Workflow และ Validation Logic ใหม่" },
@@ -158,12 +159,12 @@ const experiences: Experience[] = [
     period: 'Nov 2021 – Feb 2022',
     current: false,
     keyNote: {
-      en: "Championed the integration and migration that centralized data across GoFive's SaaS products into one shared source.",
+      en: "Championed the integration and migration that centralized data across GoFive's 3 SaaS products into one shared source.",
       th: 'เป็นแกนหลักในการ Integrate และ Migrate ข้อมูลของ SaaS ทุกตัวของ GoFive ให้รวมศูนย์และใช้ข้อมูลชุดเดียวกัน',
     },
     bullets: [
       { en: "Served as the System Analyst for multiple SaaS product teams, including empeo, acting as the technical lead and main point of contact for developers.", th: "เป็น System Analyst ให้หลายทีม SaaS Product รวมถึง empeo ทำหน้าที่คล้าย Tech Lead และเป็น Contact Point หลักของทีม Dev" },
-      { en: "Championed the cross-product integration and data migration that centralized data so every SaaS product works from the same source.", th: "เป็นแกนหลักในการ Integrate และ Migrate ข้อมูลข้าม Product ให้ SaaS ทุกตัวใช้ข้อมูลจากแหล่งเดียวกัน" },
+      { en: "Championed the cross-product integration and data migration that centralized data across 3 SaaS products (empeo, Venio, and Salebear) so every product works from the same source.", th: "เป็นแกนหลักในการ Integrate และ Migrate ข้อมูลข้าม Product ของ SaaS 3 ตัว (empeo, Venio และ Salebear) ให้ทุกตัวใช้ข้อมูลจากแหล่งเดียวกัน" },
       { en: "Designed the API specifications and database schemas for each feature end to end on Azure Cloud.", th: "ออกแบบ API Specification และ Database Schema ของแต่ละ Feature ครบทั้งหมด บน Azure Cloud" },
       { en: "Reviewed solution designs with developers and revised them from their feedback, then confirmed the final spec before it entered the sprint.", th: "Review Solution Design ร่วมกับทีม Dev ปรับตาม Feedback แล้ว Confirm Spec สุดท้ายก่อนนำเข้า Sprint" },
       { en: "Supported developers on requirements throughout each sprint.", th: "Support ทีม Dev เรื่อง Requirement ตลอดทุก Sprint" },
@@ -182,7 +183,7 @@ const experiences: Experience[] = [
     type: 'Contractor',
     bullets: [
       { en: "Designed the system and operating solution for last-mile delivery dispatching.", th: "ออกแบบระบบและ Solution การทำงานของการ Dispatch งานส่ง Last-mile" },
-      { en: "Modeled the dispatch structure as a cluster → zone → driver hierarchy, so jobs reach the right driver in each area.", th: "วางโครงสร้างการ Dispatch แบบ Cluster → Zone → Driver ให้งานไปถึงคนขับที่ถูกต้องในแต่ละพื้นที่" },
+      { en: "Modeled the dispatch structure as a cluster → zone → driver hierarchy, with zones mapped to Bangkok districts, so jobs reach the right driver in each area.", th: "วางโครงสร้างการ Dispatch แบบ Cluster → Zone → Driver โดยแบ่ง Zone ตามเขตในกรุงเทพฯ ให้งานไปถึงคนขับที่ถูกต้องในแต่ละพื้นที่" },
       { en: "Wrote complete, development-ready specifications and handed them to the development team.", th: "เขียน Specification ฉบับสมบูรณ์ที่พร้อมพัฒนาได้ทันที และส่งต่อให้ทีม Dev" },
     ],
   },
@@ -201,7 +202,7 @@ const experiences: Experience[] = [
       { en: "Translated business requirements into actionable tickets and API specifications using Domain-Driven Design (DDD) and microservices architecture.", th: "แปลง Business Requirement เป็น Ticket และ API Specification ที่พร้อมนำไปพัฒนา โดยใช้แนวคิด DDD และ Microservices" },
       { en: "Designed and delivered a contract renewal system with personalized, promotion-based offers for True Online and TrueMove H.", th: "ออกแบบและส่งมอบระบบต่ออายุสัญญาของ True Online และ TrueMove H ที่นำเสนอโปรโมชันให้เหมาะกับลูกค้าแต่ละราย" },
       { en: "Defined API ownership and data mapping between frontend and service layers to ensure clear system boundaries.", th: "กำหนด API Ownership และ Data Mapping ระหว่าง Frontend กับ Service Layer เพื่อให้ขอบเขตของแต่ละระบบชัดเจน" },
-      { en: "Led cross-functional Scrum ceremonies including grooming, planning, sprint execution, and review.", th: "นำ Scrum Ceremony ร่วมกับทีม Cross-functional ทั้ง Grooming, Planning, Sprint และ Review" },
+      { en: "Led Scrum ceremonies for a cross-functional team of 10+, including grooming, planning, sprint execution, and review.", th: "นำ Scrum Ceremony ให้ทีม Cross-functional มากกว่า 10 คน ทั้ง Grooming, Planning, Sprint และ Review" },
       { en: "Improved delivery efficiency and cross-team communication between business, development, and QA teams.", th: "ช่วยให้การส่งมอบงานมีประสิทธิภาพขึ้น และทีม Business, Dev และ QA สื่อสารกันได้ดีขึ้น" },
     ],
   },
@@ -217,7 +218,7 @@ const experiences: Experience[] = [
     },
     type: 'Contractor',
     bullets: [
-      { en: "Analyzed requirements for an enterprise service-request system covering request submission and approval workflows.", th: "วิเคราะห์ Requirement ของระบบ Service Request ระดับองค์กร ครอบคลุมการยื่นคำขอและ Workflow การอนุมัติ" },
+      { en: "Analyzed requirements for an enterprise service-request system covering 10+ request types, from submission to approval workflows.", th: "วิเคราะห์ Requirement ของระบบ Service Request ระดับองค์กร ครอบคลุมคำขอมากกว่า 10 ประเภท ตั้งแต่การยื่นคำขอจนถึง Workflow การอนุมัติ" },
       { en: "Took on the Business Analyst role in presenting the proposed system scope and features to stakeholders.", th: "รับบทบาท Business Analyst ในการนำเสนอขอบเขตและฟีเจอร์ของระบบให้ผู้เกี่ยวข้อง" },
       { en: "Designed UI wireframes and presented them to business stakeholders to align on the design before development.", th: "ออกแบบ UI Wireframe และนำเสนอฝั่งธุรกิจเพื่อให้เห็นตรงกันก่อนเริ่มพัฒนา" },
       { en: "Drafted the high-level solution architecture on Angular and Spring Boot, and presented it to the security team for review.", th: "ร่าง High-level Solution Architecture บน Angular และ Spring Boot และนำเสนอให้ทีม Security พิจารณา" },
@@ -236,7 +237,7 @@ const experiences: Experience[] = [
     type: 'Contractor',
     bullets: [
       { en: "Developed the Lead, Quotation, and Policy .NET Core microservices for Arigator, a car-insurance broker platform.", th: "พัฒนา .NET Core Microservice ของ Lead, Quotation และ Policy ให้ Arigator แพลตฟอร์ม Broker ประกันรถยนต์" },
-      { en: "Built a quotation comparison flow that lets brokers pick suitable plans for each lead and present them to the customer side by side.", th: "พัฒนา Quotation Comparison ให้ Broker เลือกแผนประกันที่เหมาะกับแต่ละ Lead และนำเสนอเปรียบเทียบให้ลูกค้า" },
+      { en: "Built a quotation comparison flow that lets brokers pick up to 5 suitable plans for each lead, from the same or different insurers, and present them to the customer side by side.", th: "พัฒนา Quotation Comparison ให้ Broker เลือกแผนประกันที่เหมาะกับแต่ละ Lead ได้สูงสุด 5 แผน จากบริษัทประกันเดียวกันหรือต่างบริษัท และนำเสนอเปรียบเทียบให้ลูกค้า" },
       { en: "Implemented commission-based discounting: a broker can give up part of their own commission to offer the customer a discount.", th: "พัฒนาระบบส่วนลดจาก Commission ที่ Broker สามารถลด Commission ของตัวเองเพื่อเป็นส่วนลดให้ลูกค้า" },
     ],
   },
@@ -255,7 +256,7 @@ const experiences: Experience[] = [
       { en: "Gathered workflow requirements from internal users, including organizational structure, approval hierarchy, and approval logic (parallel vs sequential flows).", th: "เก็บ Requirement ด้าน Workflow จากผู้ใช้งานภายใน ทั้งโครงสร้างองค์กร ลำดับขั้นการอนุมัติ และ Logic การอนุมัติแบบ Parallel และ Sequential" },
       { en: "Designed SQL Server database schemas to support workflow state management, approval routing, and process tracking.", th: "ออกแบบ Database Schema บน SQL Server เพื่อรองรับการจัดการสถานะของ Workflow การส่งต่อการอนุมัติ และการติดตามกระบวนการ" },
       { en: "Designed stored procedures to support K2 BlackPearl integration, covering both query and command operations.", th: "ออกแบบ Stored Procedure สำหรับเชื่อมต่อกับ K2 BlackPearl ครอบคลุมทั้งฝั่ง Query และ Command" },
-      { en: "Developed and integrated workflow processes with K2 BlackPearl, ensuring correct execution of role-based approval flows.", th: "พัฒนาและเชื่อม Workflow เข้ากับ K2 BlackPearl ให้การอนุมัติตามบทบาททำงานได้ถูกต้อง" },
+      { en: "Developed and integrated 8 workflow processes with K2 BlackPearl, ensuring correct execution of role-based approval flows.", th: "พัฒนาและเชื่อม Workflow 8 ตัวเข้ากับ K2 BlackPearl ให้การอนุมัติตามบทบาททำงานได้ถูกต้อง" },
       { en: "Built and optimized full-stack applications using ASP.NET MVC and SQL Server to support workflow-driven business processes.", th: "พัฒนาและปรับปรุง Full-stack Application ด้วย ASP.NET MVC และ SQL Server เพื่อรองรับกระบวนการทางธุรกิจที่ขับเคลื่อนด้วย Workflow" },
       { en: "Created technical documentation covering workflow design, database schema, and system integration for development and support teams.", th: "จัดทำเอกสารทางเทคนิคครอบคลุม Workflow Design, Database Schema และ System Integration ให้ทีมพัฒนาและทีม Support" },
     ],
@@ -275,7 +276,7 @@ const experiences: Experience[] = [
       { en: "Built full-stack features for the asset module of an online Access Control system: an asset registry showing each item's location and contact person, repair requests for damaged assets, and asset claims.", th: "พัฒนา Full-stack ให้โมดูล Asset ของระบบ Access Control แบบออนไลน์ ทั้งทะเบียน Asset ที่บอกตำแหน่งและผู้ติดต่อ ระบบส่งซ่อม Asset ที่เสียหาย และระบบเคลม" },
       { en: "Developed the frontend with Bootstrap 4 and jQuery, calling ASP.NET MVC (C#) controllers as web APIs.", th: "พัฒนา Frontend ด้วย Bootstrap 4 และ jQuery เรียกใช้ Controller ของ ASP.NET MVC (C#) แบบ Web API" },
       { en: "Structured the backend into controller, service, and repository layers on MSSQL Server.", th: "วางโครงสร้าง Backend แบบ Controller, Service และ Repository Layer บน MSSQL Server" },
-      { en: "Introduced stored procedures to a team that had not used them yet, combining them with Entity Framework LINQ to improve database performance and keep application logic simpler.", th: "ริเริ่มนำ Stored Procedure มาใช้ในทีมที่ยังไม่เคยใช้ ควบคู่กับ Entity Framework LINQ เพื่อเพิ่ม Performance ของฐานข้อมูลและลดความซับซ้อนของ Logic ฝั่งแอป" },
+      { en: "Introduced stored procedures to a team that had not used them yet, combining them with Entity Framework LINQ and moving query logic out of application code, so queries can be tuned without code changes.", th: "ริเริ่มนำ Stored Procedure มาใช้ในทีมที่ยังไม่เคยใช้ ควบคู่กับ Entity Framework LINQ และย้าย Query Logic ออกจากโค้ดแอป ทำให้ปรับ Query ได้โดยไม่ต้องแก้โค้ด" },
       { en: "Worked with the System Analyst to clarify requirements and screen behavior, and supported UAT, defect fixing, and production releases.", th: "ทำงานร่วมกับ System Analyst เพื่อทำ Requirement และพฤติกรรมของหน้าจอให้ชัดเจน พร้อมสนับสนุน UAT แก้ Defect และ Release ขึ้น Production" },
     ],
   },
@@ -286,11 +287,11 @@ const experiences: Experience[] = [
     period: 'Jul 2016 – Jan 2019',
     current: false,
     keyNote: {
-      en: 'Built a factory Monitoring system that shows whether production is on schedule.',
-      th: 'พัฒนาระบบ Monitoring ในโรงงาน ที่แสดงว่าการผลิตเป็นไปตามแผนหรือไม่',
+      en: 'Built a factory Monitoring system that shows whether every production line is on schedule.',
+      th: 'พัฒนาระบบ Monitoring ในโรงงาน ที่แสดงว่าการผลิตทุกไลน์เป็นไปตามแผนหรือไม่',
     },
     bullets: [
-      { en: "Built a production Monitoring system with ASP.NET MVC (C#) and jQuery that tracks factory output against the production plan.", th: "พัฒนาระบบ Monitoring การผลิตด้วย ASP.NET MVC (C#) และ jQuery เพื่อติดตามยอดผลิตในโรงงานเทียบกับแผนการผลิต" },
+      { en: "Built a production Monitoring system with ASP.NET MVC (C#) and jQuery that tracks output on every production line against the production plan.", th: "พัฒนาระบบ Monitoring การผลิตด้วย ASP.NET MVC (C#) และ jQuery เพื่อติดตามยอดผลิตของทุกไลน์การผลิตเทียบกับแผน" },
       { en: "Developed internal service-request applications with task-based approval workflows on the intra-mart BPM platform.", th: "พัฒนาระบบ Service Request ภายในองค์กร พร้อม Workflow การอนุมัติแบบ Task บนแพลตฟอร์ม BPM ชื่อ intra-mart" },
       { en: "Developed a VB.NET web portal that brings the organization's internal web applications together in one entry point.", th: "พัฒนา Web Portal ด้วย VB.NET ที่รวมเว็บแอปภายในองค์กรไว้ในจุดเดียว" },
       { en: "Redesigned legacy web applications with a modern, responsive UI using W3.CSS.", th: "Redesign เว็บแอป Legacy ให้ทันสมัยและ Responsive ด้วย W3.CSS" },
@@ -299,11 +300,27 @@ const experiences: Experience[] = [
   },
 ]
 
-// Show the first few bullets so the timeline stays skimmable; the rest open on request.
-const VISIBLE_BULLETS = 4
+// The most recent roles start open; older ones show only the key contribution until opened.
+const OPEN_BY_DEFAULT = 5
 const EXPERIENCE_HIGHLIGHTS = {
   en: [
     'True Internet and entertainment',
+    '5 releases',
+    'product backlog and roadmap',
+    'BPMN workflows',
+    'event-driven architectures with message queues',
+    '10+ API specifications',
+    'Bangkok districts',
+    'team of 10+',
+    '10+ request types',
+    'up to 5 suitable plans',
+    '8 workflow processes',
+    'moving query logic out of application code',
+    'team of 13',
+    '10+ projects',
+    '4–5 prospective clients',
+    '3 SaaS products',
+    'every production line',
     'solution, database schema, and API specifications',
     'change request (CR)',
     'Change Advisory Board (CAB)',
@@ -364,6 +381,22 @@ const EXPERIENCE_HIGHLIGHTS = {
   ],
   th: [
     'True Internet',
+    '5 Release',
+    'Product Backlog กับ Roadmap',
+    'BPMN Workflow',
+    'Event-driven Architecture ที่ใช้ Message Queue',
+    'มากกว่า 10 ตัว',
+    'เขตในกรุงเทพฯ',
+    'มากกว่า 10 คน',
+    'คำขอมากกว่า 10 ประเภท',
+    'สูงสุด 5 แผน',
+    'Workflow 8 ตัว',
+    'ย้าย Query Logic ออกจากโค้ดแอป',
+    'ทีม 13 คน',
+    'มากกว่า 10 โปรเจกต์',
+    'ลูกค้า 4–5 ราย',
+    'SaaS 3 ตัว',
+    'ทุกไลน์การผลิต',
     'Solution, Database Schema และ API Specification',
     'Change Request (CR)',
     'Change Advisory Board (CAB)',
@@ -439,6 +472,7 @@ export default function Experience() {
   const { lang } = useLang()
   const T = i18n.experience
   const [expanded, setExpanded] = useState<Record<number, boolean>>({})
+  const isOpen = (i: number) => expanded[i] ?? i < OPEN_BY_DEFAULT
 
   return (
     <section id="experience" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -523,8 +557,9 @@ export default function Experience() {
                   </div>
                   )}
 
+                  {isOpen(i) && (
                   <ul className="space-y-2">
-                    {(expanded[i] ? exp.bullets : exp.bullets.slice(0, VISIBLE_BULLETS)).map((b, bi) => (
+                    {exp.bullets.map((b, bi) => (
                       <li key={bi} className="text-[0.875rem] text-theme2 flex gap-2.5 items-start leading-relaxed">
                         <span className="mt-2 w-1 h-1 rounded-full bg-violet-500/60 shrink-0" />
                         <span className="min-w-0 flex-1">
@@ -533,17 +568,18 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
-                  {exp.bullets.length > VISIBLE_BULLETS && (
+                  )}
+                  {exp.bullets.length > 0 && (
                     <button
                       type="button"
-                      onClick={() => setExpanded(e => ({ ...e, [i]: !e[i] }))}
-                      aria-expanded={!!expanded[i]}
+                      onClick={() => setExpanded(e => ({ ...e, [i]: !isOpen(i) }))}
+                      aria-expanded={isOpen(i)}
                       className="mt-3 inline-flex items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
                     >
-                      {expanded[i]
+                      {isOpen(i)
                         ? T.showLess[lang]
-                        : T.showMore[lang].replace('{n}', String(exp.bullets.length - VISIBLE_BULLETS))}
-                      <ChevronDown size={15} className={`transition-transform ${expanded[i] ? 'rotate-180' : ''}`} />
+                        : T.showMore[lang].replace('{n}', String(exp.bullets.length))}
+                      <ChevronDown size={15} className={`transition-transform ${isOpen(i) ? 'rotate-180' : ''}`} />
                     </button>
                   )}
                 </div>
