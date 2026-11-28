@@ -591,7 +591,8 @@ export default function Hero() {
                     alt={lang === 'th' ? `หน้า ${page} ของเรซูเม่` : `Resume page ${page}`}
                     width={1600}
                     height={2263}
-                    sizes="(max-width: 768px) calc(100vw - 48px), 900px"
+                    // already-optimized webp; skipping the optimizer keeps a rebuilt CV from showing a cached old page
+                    unoptimized
                     loading={page === 1 ? 'eager' : 'lazy'}
                     className="h-auto w-full rounded-sm bg-white shadow-[0_8px_28px_rgba(15,23,42,0.18)] ring-1 ring-black/10"
                   />
