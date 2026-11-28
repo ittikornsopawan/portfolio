@@ -300,8 +300,8 @@ const experiences: Experience[] = [
   },
 ]
 
-// The most recent roles start open; older ones show only the key contribution until opened.
-const OPEN_BY_DEFAULT = 5
+// Show the first few bullets so the timeline stays skimmable; the rest open on request.
+const VISIBLE_BULLETS = 4
 const EXPERIENCE_HIGHLIGHTS = {
   en: [
     'True Internet and entertainment',
@@ -472,7 +472,6 @@ export default function Experience() {
   const { lang } = useLang()
   const T = i18n.experience
   const [expanded, setExpanded] = useState<Record<number, boolean>>({})
-  const isOpen = (i: number) => expanded[i] ?? i < OPEN_BY_DEFAULT
 
   return (
     <section id="experience" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -557,9 +556,8 @@ export default function Experience() {
                   </div>
                   )}
 
-                  {isOpen(i) && (
                   <ul className="space-y-2">
-                    {exp.bullets.map((b, bi) => (
+                    {(expanded[i] ? exp.bullets : exp.bullets.slice(0, VISIBLE_BULLETS)).map((b, bi) => (
                       <li key={bi} className="text-[0.875rem] text-theme2 flex gap-2.5 items-start leading-relaxed">
                         <span className="mt-2 w-1 h-1 rounded-full bg-violet-500/60 shrink-0" />
                         <span className="min-w-0 flex-1">
@@ -568,18 +566,17 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
-                  )}
-                  {exp.bullets.length > 0 && (
+                  {exp.bullets.length > VISIBLE_BULLETS && (
                     <button
                       type="button"
-                      onClick={() => setExpanded(e => ({ ...e, [i]: !isOpen(i) }))}
-                      aria-expanded={isOpen(i)}
+                      onClick={() => setExpanded(e => ({ ...e, [i]: !e[i] }))}
+                      aria-expanded={!!expanded[i]}
                       className="mt-3 inline-flex items-center gap-1.5 rounded-lg px-2 py-2 -ml-2 text-[0.8rem] font-semibold text-violet-600 hover:bg-violet-500/[0.08] dark:text-violet-300"
                     >
-                      {isOpen(i)
+                      {expanded[i]
                         ? T.showLess[lang]
-                        : T.showMore[lang].replace('{n}', String(exp.bullets.length))}
-                      <ChevronDown size={15} className={`transition-transform ${isOpen(i) ? 'rotate-180' : ''}`} />
+                        : T.showMore[lang].replace('{n}', String(exp.bullets.length - VISIBLE_BULLETS))}
+                      <ChevronDown size={15} className={`transition-transform ${expanded[i] ? 'rotate-180' : ''}`} />
                     </button>
                   )}
                 </div>

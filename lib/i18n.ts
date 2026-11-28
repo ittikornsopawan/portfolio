@@ -346,7 +346,7 @@ export const i18n = {
     keyHighlight: { en: "Key contribution", th: "ผลงานเด่น" },
     contractor: { en: "Contractor", th: "Contractor" },
     fullTime: { en: "Full-time", th: "พนักงานประจำ" },
-    showMore: { en: "Show {n} details", th: "ดูรายละเอียด {n} ข้อ" },
+    showMore: { en: "Show {n} more", th: "ดูเพิ่มอีก {n} ข้อ" },
     showLess: { en: "Show less", th: "ย่อลง" },
   },
   projects: {
