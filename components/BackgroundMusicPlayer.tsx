@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 import { OPEN_TO_WORK_EVENT } from '@/lib/open-to-work'
-import { Briefcase, Pause, Phone, Play } from './PixelIcon'
+import { ArrowUp, Briefcase, Pause, Phone, Play } from './PixelIcon'
 
 const VOLUME = 0.05
 
@@ -293,6 +293,16 @@ export default function BackgroundMusicPlayer() {
             <Pause size={20} className={`music-icon ${isPlaying ? 'music-icon--shown' : 'music-icon--hidden'}`} />
           </span>
           {isPlaying && <span aria-hidden="true" className="absolute right-0.5 top-0.5 h-2 w-2 rounded-full bg-emerald-300 ring-2 ring-violet-700 motion-safe:animate-pulse" />}
+        </button>
+        {/* Back to top lives in the dock on phones so it never floats over the content */}
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label={i18n.scrollToTop[lang]}
+          title={i18n.scrollToTop[lang]}
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-violet-300/70 bg-white/95 text-violet-700 transition hover:scale-105 hover:bg-violet-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 active:scale-95 dark:border-violet-300/35 dark:bg-slate-950/95 dark:text-violet-200 dark:hover:bg-slate-900"
+        >
+          <ArrowUp size={20} aria-hidden="true" />
         </button>
       </div>
     </>
