@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import { Inter, Space_Grotesk, IBM_Plex_Sans_Thai } from 'next/font/google'
 import './globals.css'
 import { Providers } from './providers'
-import AnimatedDocumentTitle from '@/components/AnimatedDocumentTitle'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -46,7 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${inter.variable} ${spaceGrotesk.variable} ${plexThai.variable} font-sans antialiased`}>
-        <AnimatedDocumentTitle />
         <Providers>
           {children}
         </Providers>
