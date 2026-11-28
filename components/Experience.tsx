@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ChevronDown, ShieldCheck, Cloud, ShoppingCart, FileCode2, Building2, Code2, Briefcase, Sparkles } from './PixelIcon'
+import { ChevronDown, ShieldCheck, Cloud, ShoppingCart, FileCode2, Building2, Code2, Briefcase, Sparkles, Tv, Brain, Lock, FileText, Users, MapPin, Layers, Target, Factory } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
@@ -15,16 +15,53 @@ interface Experience {
   current: boolean
   keyNote: { en: string; th: string }
   type?: string
+  // Extra chip, e.g. a return to a previous employer.
+  badge?: { en: string; th: string }
+  // A career break renders as a compact card: no employment chip, no bullets.
+  isBreak?: boolean
   bullets: { en: string; th: string }[]
 }
 
 const experiences: Experience[] = [
   {
+    Icon: Tv,
+    role: 'Senior System Analyst',
+    company: 'True Universal Communication · via ASC Group',
+    period: 'Aug 2026 – Present',
+    current: true,
+    keyNote: {
+      en: 'Own non-telecom features end to end, from requirements through CAB approval to running the production deployment.',
+      th: 'ดูแลฟีเจอร์กลุ่ม Non-telecom แบบ End-to-End ตั้งแต่ Requirement ผ่านการอนุมัติจาก CAB ไปจนถึง Deploy ขึ้น Production เอง',
+    },
+    type: 'Contractor',
+    badge: { en: 'Returning · 2nd tenure at True', th: 'กลับมาร่วมงานกับ True รอบที่ 2' },
+    bullets: [
+      { en: "Own non-telecom products end to end, including True Internet and entertainment services.", th: "ดูแล Product กลุ่ม Non-telecom แบบ End-to-End ครอบคลุม True Internet และบริการด้าน Entertainment" },
+      { en: "Gather requirements, then design the solution, database schema, and API specifications, and support developers on requirements and specs throughout development.", th: "เก็บ Requirement แล้วออกแบบ Solution, Database Schema และ API Specification พร้อม Support ทีม Dev เรื่อง Requirement และ Spec ตลอดการพัฒนา" },
+      { en: "Raise the change request (CR) for every release and present it to the Change Advisory Board (CAB), with a deployment checklist and scripts prepared for each round.", th: "เป็นผู้เปิด Change Request (CR) ทุก Release และนำเสนอต่อ Change Advisory Board (CAB) พร้อมเตรียม Deployment Checklist และ Script ทุกรอบ" },
+      { en: "Lead production deployments step by step, directing DevOps to follow the runbook validated in pre-production.", th: "นำการ Deploy ขึ้น Production ด้วยตัวเองทุกขั้นตอน และควบคุมทีม DevOps ให้ทำตามขั้นตอนที่ผ่านการทดสอบบน Pre-Production แล้ว" },
+      { en: "Currently delivering The Voice video content inside the new unified True / dtac app, which serves both True and dtac customers.", th: "ปัจจุบันกำลังส่งมอบฟีเจอร์วิดีโอ The Voice บนแอปใหม่ที่รวม True และ dtac ไว้ในแอปเดียว (True app / dtac app)" },
+    ],
+  },
+  {
+    Icon: Brain,
+    role: 'Career Break',
+    company: 'AI Application Development',
+    period: 'Jul 2026',
+    current: false,
+    isBreak: true,
+    keyNote: {
+      en: 'Focused on hands-on AI application development: building RAG use cases and custom agent harnesses with LangGraph.',
+      th: 'ใช้เวลาลงมือพัฒนา AI Application ทั้ง Use Case แบบ RAG และ Agent Harness ที่สร้างเองด้วย LangGraph',
+    },
+    bullets: [],
+  },
+  {
     Icon: ShieldCheck,
     role: 'System Analyst, Supervisor',
     company: 'Socket9',
-    period: 'Jun 2024 – Present',
-    current: true,
+    period: 'Dec 2024 – Jun 2026',
+    current: false,
     keyNote: {
       en: 'Covered the full client journey—from finding and consulting clients through the sales process, SDLC, and deployment.',
       th: 'ดูแลครบตั้งแต่หาลูกค้า พูดคุยและนำเสนอขาย ไปจนถึงดำเนินงานตาม SDLC และ Deploy ระบบ',
@@ -41,9 +78,43 @@ const experiences: Experience[] = [
     ],
   },
   {
+    Icon: Lock,
+    role: 'System Analyst',
+    company: 'SCB TechX · via 3i-Infotech',
+    period: 'Sep 2024 – Nov 2024',
+    current: false,
+    keyNote: {
+      en: 'Co-designed a new loan-disbursement structure for the Bank for Agriculture and Agricultural Cooperatives (BAAC) and specified its APIs.',
+      th: 'ร่วมออกแบบโครงสร้างการเบิกจ่ายสินเชื่อใหม่ให้ ธ.ก.ส. และเขียน API Specification ของระบบนี้',
+    },
+    type: 'Contractor',
+    bullets: [
+      { en: "Co-designed the redesigned loan-disbursement structure in BAAC's lending system.", th: "ร่วมออกแบบโครงสร้าง Loan Disbursement ใหม่ในระบบสินเชื่อของ ธ.ก.ส." },
+      { en: "Wrote the API specifications for disbursement, covering how borrowers draw down approved loans.", th: "เขียน API Specification ของการเบิกจ่าย ครอบคลุมขั้นตอนที่ผู้กู้เบิกเงินกู้ที่ได้รับอนุมัติแล้ว" },
+      { en: "Defined the GraphQL fields each API needs to read.", th: "กำหนด Field ใน GraphQL ที่แต่ละ API ต้องดึงไปใช้" },
+      { en: "Documented every specification with a sequence diagram in PlantUML.", th: "จัดทำ Sequence Diagram ด้วย PlantUML ประกอบทุก Specification" },
+    ],
+  },
+  {
+    Icon: FileText,
+    role: 'Product Technical Solution (Pre-sales)',
+    company: 'NetBay',
+    period: 'Jun 2024 – Aug 2024',
+    current: false,
+    keyNote: {
+      en: "Led product presentations, demos, and pricing proposals for i-BOX, NetBay's document-management SaaS platform, across multiple clients.",
+      th: 'นำเสนอ Product, Demo และเสนอราคา i-BOX แพลตฟอร์ม SaaS จัดการเอกสารของ NetBay ให้ลูกค้าหลายราย',
+    },
+    bullets: [
+      { en: "Presented i-BOX (e-Tax Invoice, e-Contract / e-Signature, and document storage) to prospective clients, explaining how the platform fits their document workflows.", th: "นำเสนอ i-BOX (e-Tax Invoice, e-Contract / e-Signature และระบบจัดเก็บเอกสาร) ให้ลูกค้า พร้อมอธิบายว่าแพลตฟอร์มเข้ากับ Workflow เอกสารของลูกค้าอย่างไร" },
+      { en: "Ran live product demos and prepared pricing proposals for each client.", th: "ทำ Live Product Demo และจัดทำใบเสนอราคาให้ลูกค้าแต่ละราย" },
+      { en: "Handed qualified opportunities to the sales team for follow-up through to closing.", th: "ส่งต่อ Opportunity ที่มีศักยภาพให้ทีม Sales ติดตามจนปิดการขาย" },
+    ],
+  },
+  {
     Icon: Cloud,
     role: 'Senior System Analyst & Product Owner',
-    company: 'True Internet Data Center',
+    company: 'True IDC (AriseIDC)',
     period: 'Nov 2022 – May 2024',
     current: false,
     keyNote: {
@@ -62,9 +133,9 @@ const experiences: Experience[] = [
   },
   {
     Icon: ShoppingCart,
-    role: 'Solution Architect',
+    role: 'System Analyst & Solution Architect (Pre-sales)',
     company: 'Buzzebees',
-    period: 'Nov 2021 – Oct 2022',
+    period: 'Mar 2022 – Oct 2022',
     current: false,
     keyNote: {
       en: 'Reduced integration errors by 30%+ with standardized REST APIs.',
@@ -72,6 +143,7 @@ const experiences: Experience[] = [
     },
     bullets: [
       { en: "Consulted with clients to understand transaction flows and recommend the most suitable integration approach for feeding transaction data into the loyalty platform for points calculation.", th: "ให้คำปรึกษาลูกค้าเพื่อทำความเข้าใจ Transaction Flow และแนะนำวิธี Integration ที่เหมาะสมที่สุดในการส่งข้อมูลเข้า Loyalty Platform เพื่อคำนวณคะแนน" },
+      { en: "Supported pre-sales by shaping integration solutions and presenting them to prospective clients.", th: "ร่วมงาน Pre-sales ด้วยการออกแบบ Integration Solution และนำเสนอให้ลูกค้าที่สนใจ" },
       { en: "Translated business requirements into technical specifications, reducing rework and improving delivery efficiency.", th: "แปลง Business Requirement เป็น Technical Specification ที่ชัดเจน ช่วยลดงานแก้ซ้ำและทำให้ส่งมอบงานได้เร็วขึ้น" },
       { en: "Designed standardized integration interfaces and REST APIs, reducing integration errors by 30%+ and improving consistency across platforms.", th: "ออกแบบ Integration Interface และ REST API ให้เป็นมาตรฐานเดียวกัน ลด Integration Error ได้มากกว่า 30% และทำให้ทุกแพลตฟอร์มเชื่อมต่อกันได้สม่ำเสมอ" },
       { en: "Researched and evaluated e-commerce APIs to ensure security, performance, and compatibility with the platform ecosystem.", th: "ศึกษาและประเมิน E-commerce API ทั้งด้าน Security, Performance และความเข้ากันได้กับระบบที่มีอยู่" },
@@ -80,29 +152,99 @@ const experiences: Experience[] = [
     ],
   },
   {
-    Icon: FileCode2,
+    Icon: Users,
     role: 'System Analyst',
-    company: 'True Corporation (X10)',
-    period: 'Jan 2021 – Oct 2021',
+    company: 'GoFive',
+    period: 'Nov 2021 – Feb 2022',
     current: false,
     keyNote: {
-      en: 'Delivered a contract-renewal system with personalized offers.',
-      th: 'ส่งมอบระบบต่ออายุสัญญาพร้อมข้อเสนอโปรโมชันเฉพาะบุคคล',
+      en: "Championed the integration and migration that centralized data across GoFive's SaaS products into one shared source.",
+      th: 'เป็นแกนหลักในการ Integrate และ Migrate ข้อมูลของ SaaS ทุกตัวของ GoFive ให้รวมศูนย์และใช้ข้อมูลชุดเดียวกัน',
+    },
+    bullets: [
+      { en: "Served as the System Analyst for multiple SaaS product teams, including empeo, acting as the technical lead and main point of contact for developers.", th: "เป็น System Analyst ให้หลายทีม SaaS Product รวมถึง empeo ทำหน้าที่คล้าย Tech Lead และเป็น Contact Point หลักของทีม Dev" },
+      { en: "Championed the cross-product integration and data migration that centralized data so every SaaS product works from the same source.", th: "เป็นแกนหลักในการ Integrate และ Migrate ข้อมูลข้าม Product ให้ SaaS ทุกตัวใช้ข้อมูลจากแหล่งเดียวกัน" },
+      { en: "Designed the API specifications and database schemas for each feature end to end on Azure Cloud.", th: "ออกแบบ API Specification และ Database Schema ของแต่ละ Feature ครบทั้งหมด บน Azure Cloud" },
+      { en: "Reviewed solution designs with developers and revised them from their feedback, then confirmed the final spec before it entered the sprint.", th: "Review Solution Design ร่วมกับทีม Dev ปรับตาม Feedback แล้ว Confirm Spec สุดท้ายก่อนนำเข้า Sprint" },
+      { en: "Supported developers on requirements throughout each sprint.", th: "Support ทีม Dev เรื่อง Requirement ตลอดทุก Sprint" },
+    ],
+  },
+  {
+    Icon: MapPin,
+    role: 'System Analyst',
+    company: 'True e-Logistics · via X10',
+    period: 'Aug 2021 – Oct 2021',
+    current: false,
+    keyNote: {
+      en: 'Designed a last-mile dispatching system that assigns delivery jobs to drivers organized by cluster and zone.',
+      th: 'ออกแบบระบบ Dispatch งาน Last-mile ที่กระจายงานส่งให้คนขับตาม Cluster และ Zone',
+    },
+    type: 'Contractor',
+    bullets: [
+      { en: "Designed the system and operating solution for last-mile delivery dispatching.", th: "ออกแบบระบบและ Solution การทำงานของการ Dispatch งานส่ง Last-mile" },
+      { en: "Modeled the dispatch structure as a cluster → zone → driver hierarchy, so jobs reach the right driver in each area.", th: "วางโครงสร้างการ Dispatch แบบ Cluster → Zone → Driver ให้งานไปถึงคนขับที่ถูกต้องในแต่ละพื้นที่" },
+      { en: "Wrote complete, development-ready specifications and handed them to the development team.", th: "เขียน Specification ฉบับสมบูรณ์ที่พร้อมพัฒนาได้ทันที และส่งต่อให้ทีม Dev" },
+    ],
+  },
+  {
+    Icon: FileCode2,
+    role: 'System Analyst',
+    company: 'True Corporation · via X10',
+    period: 'Jan 2021 – Jul 2021',
+    current: false,
+    keyNote: {
+      en: 'Delivered a contract-renewal system with personalized offers for True Online and TrueMove H.',
+      th: 'ส่งมอบระบบต่ออายุสัญญาพร้อมข้อเสนอโปรโมชันเฉพาะบุคคล ให้ True Online และ TrueMove H',
     },
     type: 'Contractor',
     bullets: [
       { en: "Translated business requirements into actionable tickets and API specifications using Domain-Driven Design (DDD) and microservices architecture.", th: "แปลง Business Requirement เป็น Ticket และ API Specification ที่พร้อมนำไปพัฒนา โดยใช้แนวคิด DDD และ Microservices" },
-      { en: "Designed and delivered a contract renewal system with personalized, promotion-based offers.", th: "ออกแบบและส่งมอบระบบต่ออายุสัญญา ที่นำเสนอโปรโมชันให้เหมาะกับลูกค้าแต่ละราย" },
+      { en: "Designed and delivered a contract renewal system with personalized, promotion-based offers for True Online and TrueMove H.", th: "ออกแบบและส่งมอบระบบต่ออายุสัญญาของ True Online และ TrueMove H ที่นำเสนอโปรโมชันให้เหมาะกับลูกค้าแต่ละราย" },
       { en: "Defined API ownership and data mapping between frontend and service layers to ensure clear system boundaries.", th: "กำหนด API Ownership และ Data Mapping ระหว่าง Frontend กับ Service Layer เพื่อให้ขอบเขตของแต่ละระบบชัดเจน" },
       { en: "Led cross-functional Scrum ceremonies including grooming, planning, sprint execution, and review.", th: "นำ Scrum Ceremony ร่วมกับทีม Cross-functional ทั้ง Grooming, Planning, Sprint และ Review" },
       { en: "Improved delivery efficiency and cross-team communication between business, development, and QA teams.", th: "ช่วยให้การส่งมอบงานมีประสิทธิภาพขึ้น และทีม Business, Dev และ QA สื่อสารกันได้ดีขึ้น" },
     ],
   },
   {
+    Icon: Layers,
+    role: 'System Analyst & Solution Design',
+    company: 'PTG Energy · via APAR',
+    period: 'Aug 2020 – Jan 2021',
+    current: false,
+    keyNote: {
+      en: 'Defined the system scope, wireframes, and high-level architecture for an enterprise service-request platform, and presented them to the business and security teams.',
+      th: 'กำหนดขอบเขตระบบ Wireframe และ High-level Architecture ของแพลตฟอร์ม Service Request ระดับองค์กร และนำเสนอต่อทีมธุรกิจและทีม Security',
+    },
+    type: 'Contractor',
+    bullets: [
+      { en: "Analyzed requirements for an enterprise service-request system covering request submission and approval workflows.", th: "วิเคราะห์ Requirement ของระบบ Service Request ระดับองค์กร ครอบคลุมการยื่นคำขอและ Workflow การอนุมัติ" },
+      { en: "Took on the Business Analyst role in presenting the proposed system scope and features to stakeholders.", th: "รับบทบาท Business Analyst ในการนำเสนอขอบเขตและฟีเจอร์ของระบบให้ผู้เกี่ยวข้อง" },
+      { en: "Designed UI wireframes and presented them to business stakeholders to align on the design before development.", th: "ออกแบบ UI Wireframe และนำเสนอฝั่งธุรกิจเพื่อให้เห็นตรงกันก่อนเริ่มพัฒนา" },
+      { en: "Drafted the high-level solution architecture on Angular and Spring Boot, and presented it to the security team for review.", th: "ร่าง High-level Solution Architecture บน Angular และ Spring Boot และนำเสนอให้ทีม Security พิจารณา" },
+    ],
+  },
+  {
+    Icon: Target,
+    role: 'System Analyst & .NET Developer',
+    company: 'Ngern Tid Lor · via Innopia',
+    period: 'May 2020 – Jul 2020',
+    current: false,
+    keyNote: {
+      en: 'Built core microservices for Arigator, a car-insurance broker platform that matches each lead with the best-fit insurance plans.',
+      th: 'พัฒนา Microservice หลักของ Arigator แพลตฟอร์ม Broker ประกันรถยนต์ที่จับคู่ Lead กับแผนประกันที่เหมาะที่สุด',
+    },
+    type: 'Contractor',
+    bullets: [
+      { en: "Developed the Lead, Quotation, and Policy .NET Core microservices for Arigator, a car-insurance broker platform.", th: "พัฒนา .NET Core Microservice ของ Lead, Quotation และ Policy ให้ Arigator แพลตฟอร์ม Broker ประกันรถยนต์" },
+      { en: "Built a quotation comparison flow that lets brokers pick suitable plans for each lead and present them to the customer side by side.", th: "พัฒนา Quotation Comparison ให้ Broker เลือกแผนประกันที่เหมาะกับแต่ละ Lead และนำเสนอเปรียบเทียบให้ลูกค้า" },
+      { en: "Implemented commission-based discounting: a broker can give up part of their own commission to offer the customer a discount.", th: "พัฒนาระบบส่วนลดจาก Commission ที่ Broker สามารถลด Commission ของตัวเองเพื่อเป็นส่วนลดให้ลูกค้า" },
+    ],
+  },
+  {
     Icon: Building2,
-    role: 'System Analyst',
-    company: 'Pruksa Real Estate',
-    period: 'Aug 2019 – Dec 2020',
+    role: 'System Analyst & .NET Developer',
+    company: 'Pruksa Real Estate · via ADI',
+    period: 'Jul 2019 – Jun 2020',
     current: false,
     keyNote: {
       en: 'Designed and integrated role-based approval workflows with K2 BlackPearl.',
@@ -121,20 +263,38 @@ const experiences: Experience[] = [
   {
     Icon: Code2,
     role: '.NET Full-Stack Developer',
-    company: 'PTT Digital Solution (Infinite)',
-    period: 'Jul 2016 – Jul 2019',
+    company: 'PTT Digital · via Infinite',
+    period: 'Feb 2019 – Jul 2019',
     current: false,
     keyNote: {
-      en: 'Built .NET MVC access-control features and improved database performance.',
-      th: 'พัฒนา Feature ของระบบ Access Control ด้วย .NET MVC และปรับ Performance ฐานข้อมูล',
+      en: 'Introduced stored procedures to the team, improving database performance alongside Entity Framework.',
+      th: 'ริเริ่มนำ Stored Procedure มาใช้ในทีม ช่วยเพิ่ม Performance ของฐานข้อมูลควบคู่กับ Entity Framework',
     },
     type: 'Contractor',
     bullets: [
-      { en: "Worked with SA/BA to clarify requirements, defining screen-level functionality and expected user behavior for an online access control system.", th: "ทำงานร่วมกับ SA/BA เพื่อทำ Requirement ให้ชัดเจน กำหนดการทำงานของแต่ละหน้าจอและพฤติกรรมที่ผู้ใช้คาดหวัง สำหรับระบบ Access Control แบบออนไลน์" },
-      { en: "Developed the web application using .NET MVC, implementing required features and improving code efficiency.", th: "พัฒนา Web Application ด้วย .NET MVC ตาม Feature ที่กำหนด พร้อมปรับโค้ดให้ทำงานได้มีประสิทธิภาพขึ้น" },
-      { en: "Introduced and optimized stored procedures to improve database performance and reduce application-side logic complexity.", th: "นำ Stored Procedure มาใช้และปรับให้เหมาะสม เพื่อเพิ่ม Performance ของฐานข้อมูลและลดความซับซ้อนของ Logic ฝั่งแอปพลิเคชัน" },
-      { en: "Supported UAT and defect fixing, working closely with QA and stakeholders to keep the system stable.", th: "สนับสนุนการทำ UAT และแก้ไข Defect ร่วมกับทีม QA และผู้เกี่ยวข้อง เพื่อให้ระบบทำงานได้อย่างเสถียร" },
-      { en: "Deployed application updates and supported production release activities.", th: "Deploy อัปเดตของแอปพลิเคชัน และดูแลการ Release ขึ้น Production" },
+      { en: "Built full-stack features for the asset module of an online Access Control system: an asset registry showing each item's location and contact person, repair requests for damaged assets, and asset claims.", th: "พัฒนา Full-stack ให้โมดูล Asset ของระบบ Access Control แบบออนไลน์ ทั้งทะเบียน Asset ที่บอกตำแหน่งและผู้ติดต่อ ระบบส่งซ่อม Asset ที่เสียหาย และระบบเคลม" },
+      { en: "Developed the frontend with Bootstrap 4 and jQuery, calling ASP.NET MVC (C#) controllers as web APIs.", th: "พัฒนา Frontend ด้วย Bootstrap 4 และ jQuery เรียกใช้ Controller ของ ASP.NET MVC (C#) แบบ Web API" },
+      { en: "Structured the backend into controller, service, and repository layers on MSSQL Server.", th: "วางโครงสร้าง Backend แบบ Controller, Service และ Repository Layer บน MSSQL Server" },
+      { en: "Introduced stored procedures to a team that had not used them yet, combining them with Entity Framework LINQ to improve database performance and keep application logic simpler.", th: "ริเริ่มนำ Stored Procedure มาใช้ในทีมที่ยังไม่เคยใช้ ควบคู่กับ Entity Framework LINQ เพื่อเพิ่ม Performance ของฐานข้อมูลและลดความซับซ้อนของ Logic ฝั่งแอป" },
+      { en: "Worked with the System Analyst to clarify requirements and screen behavior, and supported UAT, defect fixing, and production releases.", th: "ทำงานร่วมกับ System Analyst เพื่อทำ Requirement และพฤติกรรมของหน้าจอให้ชัดเจน พร้อมสนับสนุน UAT แก้ Defect และ Release ขึ้น Production" },
+    ],
+  },
+  {
+    Icon: Factory,
+    role: '.NET Developer',
+    company: 'Hoya Lens Thailand',
+    period: 'Jul 2016 – Jan 2019',
+    current: false,
+    keyNote: {
+      en: 'Built a factory Monitoring system that shows whether production is on schedule.',
+      th: 'พัฒนาระบบ Monitoring ในโรงงาน ที่แสดงว่าการผลิตเป็นไปตามแผนหรือไม่',
+    },
+    bullets: [
+      { en: "Built a production Monitoring system with ASP.NET MVC (C#) and jQuery that tracks factory output against the production plan.", th: "พัฒนาระบบ Monitoring การผลิตด้วย ASP.NET MVC (C#) และ jQuery เพื่อติดตามยอดผลิตในโรงงานเทียบกับแผนการผลิต" },
+      { en: "Developed internal service-request applications with task-based approval workflows on the intra-mart BPM platform.", th: "พัฒนาระบบ Service Request ภายในองค์กร พร้อม Workflow การอนุมัติแบบ Task บนแพลตฟอร์ม BPM ชื่อ intra-mart" },
+      { en: "Developed a VB.NET web portal that brings the organization's internal web applications together in one entry point.", th: "พัฒนา Web Portal ด้วย VB.NET ที่รวมเว็บแอปภายในองค์กรไว้ในจุดเดียว" },
+      { en: "Redesigned legacy web applications with a modern, responsive UI using W3.CSS.", th: "Redesign เว็บแอป Legacy ให้ทันสมัยและ Responsive ด้วย W3.CSS" },
+      { en: "Wrote MSSQL stored procedures that serve data to other internal systems.", th: "เขียน MSSQL Stored Procedure เพื่อให้บริการข้อมูลแก่ระบบอื่นในองค์กร" },
     ],
   },
 ]
@@ -143,49 +303,124 @@ const experiences: Experience[] = [
 const VISIBLE_BULLETS = 4
 const EXPERIENCE_HIGHLIGHTS = {
   en: [
+    'True Internet and entertainment',
+    'solution, database schema, and API specifications',
+    'change request (CR)',
+    'Change Advisory Board (CAB)',
+    'production deployments',
+    'The Voice',
+    'unified True / dtac app',
     'system architecture, database schemas, and API specifications',
     'pre-sales',
     'manufacturing and logistics projects',
     'AI-assisted development tools',
+    'redesigned loan-disbursement structure',
+    'API specifications for disbursement',
+    'GraphQL',
+    'sequence diagram in PlantUML',
+    'i-BOX',
+    'live product demos',
+    'pricing proposals',
     'Product Owner role',
     'multi-cloud ELT data pipelines across AWS, GCP, and Huawei',
     'billing data accuracy from near-zero to over 90%',
     'standardized integration interfaces and REST APIs',
     'integration errors by 30%+',
     '.NET Framework to .NET',
+    'multiple SaaS product teams, including empeo',
+    'technical lead',
+    'cross-product integration and data migration',
+    'API specifications and database schemas',
+    'Azure Cloud',
+    'last-mile delivery dispatching',
+    'cluster → zone → driver',
+    'complete, development-ready specifications',
     'Domain-Driven Design (DDD) and microservices architecture',
     'contract renewal system with personalized, promotion-based offers',
     'API ownership and data mapping',
+    'service-request system',
+    'Business Analyst role',
+    'UI wireframes',
+    'solution architecture on Angular and Spring Boot',
+    'security team for review',
+    'Lead, Quotation, and Policy .NET Core microservices',
+    'quotation comparison',
+    'commission-based discounting',
     'SQL Server database schemas',
     'K2 BlackPearl integration',
     'role-based approval flows',
     'ASP.NET MVC and SQL Server',
     'online access control system',
-    '.NET MVC',
-    'stored procedures to improve database performance',
+    'Bootstrap 4 and jQuery',
+    'ASP.NET MVC (C#)',
+    'controller, service, and repository layers',
+    'Introduced stored procedures',
+    'Entity Framework LINQ',
+    'Monitoring system',
+    'intra-mart',
+    'VB.NET web portal',
+    'legacy web applications',
+    'MSSQL stored procedures',
   ],
   th: [
+    'True Internet',
+    'Solution, Database Schema และ API Specification',
+    'Change Request (CR)',
+    'Change Advisory Board (CAB)',
+    'Deploy ขึ้น Production ด้วยตัวเองทุกขั้นตอน',
+    'The Voice',
     'System Architecture, Database Schema และ API Specification',
     'Pre-sales',
     'Manufacturing และ Logistics',
     'Claude, Codex และ Hermes Agent',
+    'โครงสร้าง Loan Disbursement ใหม่',
+    'API Specification ของการเบิกจ่าย',
+    'GraphQL',
+    'Sequence Diagram ด้วย PlantUML',
+    'i-BOX',
+    'Live Product Demo',
+    'ใบเสนอราคา',
     'Product Owner',
     'Multi-cloud ELT Data Pipeline บน AWS, GCP และ Huawei',
     'ความแม่นยำของข้อมูล Billing จากแทบเป็นศูนย์ให้สูงกว่า 90%',
     'Integration Interface และ REST API ให้เป็นมาตรฐานเดียวกัน',
     'ลด Integration Error ได้มากกว่า 30%',
     '.NET Framework ไปสู่ .NET',
+    'หลายทีม SaaS Product รวมถึง empeo',
+    'Tech Lead',
+    'Integrate และ Migrate ข้อมูลข้าม Product',
+    'API Specification และ Database Schema ของแต่ละ Feature',
+    'Azure Cloud',
+    'Dispatch งานส่ง Last-mile',
+    'Cluster → Zone → Driver',
+    'Specification ฉบับสมบูรณ์',
     'DDD และ Microservices',
-    'ระบบต่ออายุสัญญา ที่นำเสนอโปรโมชันให้เหมาะกับลูกค้าแต่ละราย',
+    'ระบบต่ออายุสัญญาของ True Online และ TrueMove H',
     'API Ownership และ Data Mapping',
+    'ระบบ Service Request ระดับองค์กร',
+    'บทบาท Business Analyst',
+    'UI Wireframe',
+    'Solution Architecture บน Angular และ Spring Boot',
+    'ทีม Security',
+    '.NET Core Microservice ของ Lead, Quotation และ Policy',
+    'Quotation Comparison',
+    'ส่วนลดจาก Commission',
     'Database Schema บน SQL Server',
     'เชื่อมต่อกับ K2 BlackPearl',
     'การอนุมัติตามบทบาททำงานได้ถูกต้อง',
     'ASP.NET MVC และ SQL Server',
     'ระบบ Access Control แบบออนไลน์',
-    '.NET MVC',
-    'Stored Procedure มาใช้และปรับให้เหมาะสม',
+    'Bootstrap 4 และ jQuery',
+    'ASP.NET MVC (C#)',
+    'Controller, Service และ Repository Layer',
+    'ริเริ่มนำ Stored Procedure มาใช้',
+    'Entity Framework LINQ',
     'Performance ของฐานข้อมูล',
+    'ระบบ Monitoring การผลิต',
+    'intra-mart',
+    'Web Portal ด้วย VB.NET',
+    'เว็บแอป Legacy',
+    'MSSQL Stored Procedure',
   ],
 }
 
@@ -256,13 +491,21 @@ export default function Experience() {
                           {T.active[lang]}
                         </span>
                       )}
-                      <span className={`tag-chip ${exp.type ? 'tag-chip--contractor' : 'tag-chip--fulltime'}`}>
-                        <span className="employment-chip-dot" aria-hidden="true" />
-                        {exp.type ? T.contractor[lang] : T.fullTime[lang]}
-                      </span>
+                      {exp.badge && (
+                        <span className="tag-chip tag-chip--neutral">{exp.badge[lang]}</span>
+                      )}
+                      {!exp.isBreak && (
+                        <span className={`tag-chip ${exp.type ? 'tag-chip--contractor' : 'tag-chip--fulltime'}`}>
+                          <span className="employment-chip-dot" aria-hidden="true" />
+                          {exp.type ? T.contractor[lang] : T.fullTime[lang]}
+                        </span>
+                      )}
                     </div>
                   </div>
 
+                  {exp.isBreak ? (
+                    <p className="text-[0.875rem] text-theme2 leading-relaxed">{exp.keyNote[lang]}</p>
+                  ) : (
                   <div className="mb-4 flex items-start gap-2.5 rounded-xl border border-violet-500/20 bg-violet-500/[0.045] px-3.5 py-3">
                     <Sparkles
                       size={15}
@@ -278,6 +521,7 @@ export default function Experience() {
                       </p>
                     </div>
                   </div>
+                  )}
 
                   <ul className="space-y-2">
                     {(expanded[i] ? exp.bullets : exp.bullets.slice(0, VISIBLE_BULLETS)).map((b, bi) => (

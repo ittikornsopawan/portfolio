@@ -160,7 +160,7 @@ export const i18n = {
           evidence: [
             { company: "True Corporation (X10)", text: { en: "Delivered a contract-renewal product with personalized promotions; ran grooming, planning, sprint and review across business, dev and QA.", th: "ส่งมอบระบบต่ออายุสัญญาพร้อมโปรโมชันเฉพาะบุคคล นำ Grooming, Planning, Sprint และ Review ร่วมกับ Business, Dev และ QA" } },
             { company: "Buzzebees", text: { en: "Optimized core workflows and upgraded legacy .NET Framework to .NET for an e-commerce platform.", th: "ปรับ Core Workflow และอัปเกรด .NET Framework เป็น .NET ให้แพลตฟอร์ม E-Commerce" } },
-            { company: "Socket9", text: { en: "Shape key features with clients in pre-sales, then carry them through to delivery.", th: "กำหนด Key Features ร่วมกับลูกค้าตั้งแต่ Pre-sales และพาไปจนถึง Delivery" } },
+            { company: "Socket9", text: { en: "Shaped key features with clients in pre-sales, then carried them through to delivery.", th: "กำหนด Key Features ร่วมกับลูกค้าตั้งแต่ Pre-sales และพาไปจนถึง Delivery" } },
           ],
           toolkit: ["Scrum", "Backlog Prioritization", "User Story", "Roadmap", "Stakeholder Alignment", "API Product"],
           plan: [
@@ -188,12 +188,12 @@ export const i18n = {
           metrics: [
             { value: "90%+", label: { en: "Billing data accuracy (from near-zero)", th: "ความแม่นยำข้อมูล Billing (จากเกือบศูนย์)" } },
             { value: "−30%", label: { en: "Integration errors after API standards", th: "Integration Error หลังวาง API Standard" } },
-            { value: "Supervisor", label: { en: "Leading SA work at Socket9", th: "ดูแลงาน SA ที่ Socket9" } },
+            { value: "Supervisor", label: { en: "Led SA work at Socket9", th: "เคยดูแลงาน SA ที่ Socket9" } },
           ],
           evidence: [
-            { company: "True Internet Data Center", text: { en: "Redesigned billing workflows and validation logic across AWS, GCP and Huawei, lifting accuracy to 90%+.", th: "ออกแบบ Workflow และ Validation Logic ของ Billing ข้าม AWS, GCP และ Huawei ใหม่ จนแม่นยำกว่า 90%" } },
+            { company: "True IDC (AriseIDC)", text: { en: "Redesigned billing workflows and validation logic across AWS, GCP and Huawei, lifting accuracy to 90%+.", th: "ออกแบบ Workflow และ Validation Logic ของ Billing ข้าม AWS, GCP และ Huawei ใหม่ จนแม่นยำกว่า 90%" } },
             { company: "Buzzebees", text: { en: "Standardized integration interfaces and APIs, cutting integration errors by 30%+.", th: "วางมาตรฐาน Integration Interface และ API ลด Integration Error ได้มากกว่า 30%" } },
-            { company: "Socket9", text: { en: "Review technical solutions and keep documentation and knowledge bases that onboard new team members fast.", th: "Review Technical Solution และดูแล Documentation/Knowledge Base ที่ช่วย Onboard ทีมได้เร็ว" } },
+            { company: "Socket9", text: { en: "Reviewed technical solutions and kept documentation and knowledge bases that onboarded new team members fast.", th: "Review Technical Solution และดูแล Documentation/Knowledge Base ที่ช่วย Onboard ทีมได้เร็ว" } },
           ],
           toolkit: ["Use Case", "Sequence Diagram", "ERD / Data Model", "API Spec (OpenAPI)", "BPMN", "AI-assisted Analysis"],
           plan: [
@@ -225,8 +225,8 @@ export const i18n = {
             { value: "Pre-sales", label: { en: "Client-facing solution design", th: "ออกแบบ Solution ร่วมกับลูกค้า" } },
           ],
           evidence: [
-            { company: "True Internet Data Center", text: { en: "Designed multi-cloud ELT pipelines for unified billing insights across AWS, GCP and Huawei.", th: "ออกแบบ Multi-cloud ELT Pipeline เพื่อรวม Billing Insight จาก AWS, GCP และ Huawei" } },
-            { company: "Socket9", text: { en: "Lead system design for manufacturing and logistics — factory operations to distribution — and present solutions in pre-sales.", th: "นำการออกแบบระบบ Manufacturing และ Logistics ตั้งแต่ Factory Operation ถึง Distribution และนำเสนอ Solution ในงาน Pre-sales" } },
+            { company: "True IDC (AriseIDC)", text: { en: "Designed multi-cloud ELT pipelines for unified billing insights across AWS, GCP and Huawei.", th: "ออกแบบ Multi-cloud ELT Pipeline เพื่อรวม Billing Insight จาก AWS, GCP และ Huawei" } },
+            { company: "Socket9", text: { en: "Led system design for manufacturing and logistics — factory operations to distribution — and presented solutions in pre-sales.", th: "นำการออกแบบระบบ Manufacturing และ Logistics ตั้งแต่ Factory Operation ถึง Distribution และนำเสนอ Solution ในงาน Pre-sales" } },
             { company: "True Corporation (X10)", text: { en: "Defined API ownership and data mapping across services using DDD and microservices.", th: "กำหนด API Ownership และ Data Mapping ระหว่าง Service ด้วย DDD และ Microservices" } },
           ],
           toolkit: ["DDD", "Event-Driven", "Microservices", "Cloud Architecture", ".NET", "C4 Model"],
@@ -278,7 +278,7 @@ export const i18n = {
         years: { en: "Years experience", th: "ปีประสบการณ์" },
         companies: { en: "Companies", th: "บริษัท" },
         level: { en: "Current level", th: "ระดับปัจจุบัน" },
-        levelValue: { en: "Supervisor", th: "Supervisor" },
+        levelValue: { en: "Senior SA", th: "Senior SA" },
         notice: { en: "Notice period", th: "แจ้งล่วงหน้า" },
         noticeValue: { en: "30 days", th: "30 วัน" },
       },
@@ -301,8 +301,8 @@ export const i18n = {
       th: "Technical Product Owner, System Analyst, Solution Architect",
     },
     desc: {
-      en: "I design enterprise-scale systems that bridge business strategy with technical execution — across cloud, e-commerce, and logistics. 10 years in tech — 7 as a System Analyst, 3 as a developer — now leading at supervisor level.",
-      th: "ผมออกแบบระบบระดับ Enterprise ที่เชื่อมโยง Business Strategy กับ Technical Execution ครอบคลุม Cloud, E-Commerce และ Logistics ด้วยประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) ปัจจุบันทำงานในระดับ Supervisor",
+      en: "I design enterprise-scale systems that bridge business strategy with technical execution — across cloud, e-commerce, and logistics. 10 years in tech — 7 as a System Analyst, 3 as a developer — including a supervisor role leading SA work.",
+      th: "ผมออกแบบระบบระดับ Enterprise ที่เชื่อมโยง Business Strategy กับ Technical Execution ครอบคลุม Cloud, E-Commerce และ Logistics ด้วยประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) และเคยทำงานในระดับ Supervisor",
     },
     strengths: {
       s1label: { en: "End-to-End Architecture", th: "End-to-End Architecture" },
@@ -328,7 +328,7 @@ export const i18n = {
     companiesLabel: { en: "Companies", th: "บริษัท" },
     noticeLabel: { en: "Notice Period", th: "แจ้งล่วงหน้า" },
     specialties: { en: "Specialties", th: "ความเชี่ยวชาญ" },
-    supervisor: { en: "Supervisor @ Socket9", th: "Supervisor @ Socket9" },
+    supervisor: { en: "Senior System Analyst @ TUC", th: "Senior System Analyst @ TUC" },
     cta: {
       download: { en: "Download CV", th: "ดาวน์โหลด CV" },
       projects: { en: "View My Work", th: "ดูผลงาน" },

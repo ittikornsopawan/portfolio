@@ -19,7 +19,7 @@ const testimonials: {
   {
     name: 'Soopalerk Roddech',
     role: 'Head of Solution Design & Architect',
-    company: 'True Internet Data Center',
+    company: 'True IDC (AriseIDC)',
     relation: 'manager',
     text: "Aof has demonstrated exceptional diligence and dedication. His expertise in system analysis — particularly in developing billing systems for multi-cloud environments — is remarkable. His innovative thinking and proficiency have resulted in the accurate and efficient development of systems that meet clients' needs comprehensively. Aof possesses excellent communication skills and the ability to collaborate effectively with team members, invaluable for complex project work.",
     initials: 'SR',
@@ -30,7 +30,7 @@ const testimonials: {
   {
     name: 'Kan Utaipaisalwong',
     role: 'Strategic Partner Alliance',
-    company: 'True Internet Data Center',
+    company: 'True IDC (AriseIDC)',
     relation: 'stakeholder',
     text: "Khun Aof was instrumental in finding solutions for the project we worked on, even with its complex details. I also appreciated his ability to coordinate smoothly across departments. He took the lead to ensure the project was completed on time and explained technical knowledge clearly and politely. It was a pleasure working together.",
     initials: 'KU',
@@ -41,7 +41,7 @@ const testimonials: {
   {
     name: 'Thongtong Hanpongsachitt',
     role: 'Project Manager (Product Owner)',
-    company: 'True Internet Data Center',
+    company: 'True IDC (AriseIDC)',
     relation: 'productOwner',
     text: "I worked with him for years on web application development projects. His ability to break down complex issues into understandable solutions is exceptional. He is a trustworthy system analyst with an open mind, good teamwork skills, and fast learning.",
     initials: 'TH',

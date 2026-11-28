@@ -63,7 +63,7 @@ export default function Hero() {
     { num: '2', labelKey: 'languagesLabel' },
     { num: '5', labelKey: 'referencesLabel' },
     { num: '10', labelKey: 'yearsLabel' },
-    { num: '6', labelKey: 'companiesLabel' },
+    { num: '14', labelKey: 'companiesLabel' },
     { num: '30d', labelKey: 'noticeLabel' },
   ] as const
 
@@ -210,7 +210,7 @@ export default function Hero() {
                 <span className="tag-chip-dot" aria-hidden="true" />
                 <Sparkles size={10} strokeWidth={2.5} />
                 {T.supervisor[lang].split(' @ ')[0]}{' '}
-                <span className="supervisor-company">@ Socket9</span>
+                <span className="supervisor-company">@ {T.supervisor[lang].split(' @ ')[1]}</span>
               </div>
             </div>
 
@@ -354,7 +354,7 @@ export default function Hero() {
             <div className="mb-3 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
               {[
                 { value: '10', label: T.openToWork.facts.years[lang] },
-                { value: '6', label: T.openToWork.facts.companies[lang] },
+                { value: '14', label: T.openToWork.facts.companies[lang] },
                 { value: T.openToWork.facts.levelValue[lang], label: T.openToWork.facts.level[lang] },
                 { value: T.openToWork.facts.noticeValue[lang], label: T.openToWork.facts.notice[lang] },
               ].map(f => (
