@@ -54,8 +54,8 @@ export const i18n = {
     eyebrow: { en: "Beyond Work", th: "Beyond Work" },
     title: { en: "Life Outside the Desk", th: "Life Outside the Desk" },
     subtitle: {
-      en: "A little about me outside of work — the things that keep me curious, happy, and recharged.",
-      th: "ขอแนะนำอีกมุมหนึ่งของผมนอกเวลางาน กับสิ่งเล็ก ๆ ที่ช่วยเติมพลังและความสุขในแต่ละวันครับ",
+      en: "What I do outside of work.",
+      th: "สิ่งที่ผมชอบทำนอกเวลางานครับ",
     },
     items: [
       {
@@ -86,8 +86,8 @@ export const i18n = {
         icon: "heart",
         title: { en: "Family", th: "ครอบครัว" },
         desc: {
-          en: "My family means a great deal to me. I cherish the time we spend together and the moments we share.",
-          th: "ครอบครัวมีความหมายกับผมมากครับ ผมให้ความสำคัญกับเวลาที่ได้อยู่ด้วยกัน และช่วงเวลาดี ๆ ที่ได้แบ่งปันร่วมกัน",
+          en: "My family means a lot to me, and I like spending time with them.",
+          th: "ครอบครัวมีความหมายกับผมมากครับ และผมชอบใช้เวลาอยู่กับพวกเขา",
         },
         highlight: true,
       },
@@ -95,8 +95,8 @@ export const i18n = {
         icon: "game",
         title: { en: "Gamer Life", th: "ชีวิตเกมเมอร์" },
         desc: {
-          en: "I love playing games — it's my favorite way to unwind, and I enjoy the strategy and teamwork that a good game brings.",
-          th: "ผมชอบเล่นเกมมาก เป็นวิธีพักผ่อนที่ชอบที่สุด และสนุกกับการวางแผนและการเล่นเป็นทีมที่เกมดี ๆ มอบให้ครับ",
+          en: "Games are my favorite way to unwind. I like the strategy and the teamwork.",
+          th: "เกมคือวิธีพักผ่อนที่ผมชอบที่สุดครับ ผมสนุกกับการวางแผนและการเล่นเป็นทีม",
         },
         highlight: true,
       },
@@ -109,13 +109,13 @@ export const i18n = {
     pause: { en: "Pause background music", th: "หยุดเพลงพื้นหลัง" },
     autoplayBlocked: { en: "Click to start music", th: "คลิกเพื่อเริ่มเล่นเพลง" },
     promptTitle: { en: "This site has background music", th: "เว็บนี้มีเพลงประกอบ" },
-    promptBody: { en: "Your browser paused it. Turn it on for the full experience?", th: "เบราว์เซอร์หยุดเสียงไว้ เปิดเพลงฟังระหว่างดูเว็บไหม?" },
+    promptBody: { en: "Your browser paused it. Play it?", th: "เบราว์เซอร์หยุดเสียงไว้ เปิดเพลงฟังระหว่างดูเว็บไหม?" },
     promptAccept: { en: "Play music", th: "เปิดเพลง" },
     promptDismiss: { en: "Not now", th: "ไว้ก่อน" },
   },
   hero: {
     badge: {
-      en: "Actively Seeking Now",
+      en: "Actively Seeking",
       th: "กำลังหางานอย่างจริงจัง",
     },
     openToWork: {
@@ -123,7 +123,7 @@ export const i18n = {
       viewDetails: { en: "View Roles", th: "ดูตำแหน่งงาน" },
       title: { en: "Open to the right opportunity", th: "พร้อมรับโอกาสที่ใช่" },
       pitch: {
-        en: "A system analyst and solution architect who turns business goals into systems that ship — 10 years in tech (7 as a System Analyst, 3 as a developer) across enterprise, e-commerce, logistics and cloud.",
+        en: "A system analyst and solution architect who turns business goals into systems that ship, with 10 years in tech (7 as a System Analyst, 3 as a developer) across enterprise, e-commerce, logistics and cloud.",
         th: "System Analyst และ Solution Architect ที่เปลี่ยนเป้าหมายธุรกิจให้เป็นระบบที่ใช้งานได้จริง ประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) ใน Enterprise, E-Commerce, Logistics และ Cloud",
       },
       rolesTitle: { en: "Roles I'm looking for", th: "ตำแหน่งที่มองหา" },
@@ -144,12 +144,12 @@ export const i18n = {
         {
           name: "Technical Product Owner",
           tagline: {
-            en: "Turn business strategy into a product roadmap teams can actually ship",
+            en: "Turn business strategy into a product roadmap teams can ship",
             th: "เปลี่ยน Business Strategy ให้เป็น Product Roadmap ที่ทีมส่งมอบได้จริง",
           },
           why: {
-            en: "I've sat on both sides — writing specs as an SA and running Scrum for delivery teams — so the roadmap I own is one engineering can actually build.",
-            th: "ผมเคยอยู่ทั้งฝั่งเขียน Spec ในฐานะ SA และฝั่งนำ Scrum ให้ทีม Delivery เลยวาง Roadmap ที่ทีม Engineering ทำได้จริง ไม่ใช่แค่สวยบนกระดาษ",
+            en: "I've worked on both sides, writing specs as an SA and running Scrum for delivery teams, so the roadmap I own is one engineering can build.",
+            th: "ผมเคยอยู่ทั้งฝั่งเขียน Spec ในฐานะ SA และฝั่งนำ Scrum ให้ทีม Delivery เลยวาง Roadmap ที่ทีม Engineering ทำได้จริง",
           },
           metrics: [
             { value: "Scrum", label: { en: "Led full ceremonies at True (X10)", th: "นำ Scrum ครบทุก Ceremony ที่ True (X10)" } },
@@ -181,8 +181,8 @@ export const i18n = {
             th: "วาง Standard ของงาน SA ให้ทันยุค AI และเปลี่ยน Requirement ให้เป็น Spec ที่ทีมเชื่อมั่น",
           },
           why: {
-            en: "7 years as a System Analyst turning messy requirements into specs, APIs and data models — with measurable results, not just documents.",
-            th: "7 ปีในบทบาท System Analyst ที่เปลี่ยน Requirement ที่ยุ่งเหยิงให้เป็น Spec, API และ Data Model ที่ชัดเจน พร้อมผลลัพธ์ที่วัดได้ ไม่ใช่แค่เอกสาร",
+            en: "7 years as a System Analyst turning unclear requirements into specs, APIs and data models, with measurable results.",
+            th: "7 ปีในบทบาท System Analyst ที่เปลี่ยน Requirement ที่ยังไม่ชัดให้เป็น Spec, API และ Data Model พร้อมผลลัพธ์ที่วัดได้",
           },
           metrics: [
             { value: "90%+", label: { en: "Billing data accuracy (from near-zero)", th: "ความแม่นยำข้อมูล Billing (จากเกือบศูนย์)" } },
@@ -211,11 +211,11 @@ export const i18n = {
         {
           name: "Solution Architect",
           tagline: {
-            en: "Find new solutions that move the organization forward, from concept to production",
-            th: "หา Solution ใหม่ๆ ที่ช่วยพัฒนาองค์กร ตั้งแต่ Concept จนถึง Production",
+            en: "Find and evaluate new solutions, from concept to production",
+            th: "ค้นหาและประเมิน Solution ใหม่ๆ ตั้งแต่ Concept จนถึง Production",
           },
           why: {
-            en: "I design architecture with the delivery team in mind — from multi-cloud data pipelines to DDD microservices — and I can sell it to clients too.",
+            en: "I design architecture with the delivery team in mind, from multi-cloud data pipelines to DDD microservices, and I can present it to clients too.",
             th: "ผมออกแบบ Architecture โดยคิดถึงทีมที่ต้อง Delivery จริง ตั้งแต่ Multi-cloud Data Pipeline ไปจนถึง DDD Microservices และนำเสนอให้ลูกค้าเข้าใจได้",
           },
           metrics: [
@@ -275,7 +275,6 @@ export const i18n = {
       },
       facts: {
         years: { en: "Years experience", th: "ปีประสบการณ์" },
-        languages: { en: "Working languages", th: "ภาษาที่ใช้ทำงาน" },
         level: { en: "Current level", th: "ระดับปัจจุบัน" },
         levelValue: { en: "Senior SA", th: "Senior SA" },
         notice: { en: "Notice period", th: "แจ้งล่วงหน้า" },
@@ -295,12 +294,12 @@ export const i18n = {
     tagline: { en: "Turning Business Vision into Technology That Works.", th: "เปลี่ยนวิสัยทัศน์ทางธุรกิจให้เป็นเทคโนโลยีที่ใช้งานได้จริง" },
     intro: [
       {
-        en: "I work where business strategy meets technology delivery. I take complex business needs and turn them into practical solutions, systems that scale, and results the organization can see.",
-        th: "ผมทำงานตรงจุดที่กลยุทธ์ธุรกิจมาเจอกับการส่งมอบเทคโนโลยี รับโจทย์ธุรกิจที่ซับซ้อนมาเปลี่ยนเป็นทางออกที่ใช้ได้จริง ระบบที่รองรับการเติบโต และผลลัพธ์ที่องค์กรเห็นได้",
+        en: "I work where business strategy meets technology delivery, turning complex business needs into solutions that work and results the organization can see.",
+        th: "ผมทำงานตรงจุดที่กลยุทธ์ธุรกิจมาเจอกับการส่งมอบเทคโนโลยี รับโจทย์ธุรกิจที่ซับซ้อนมาเปลี่ยนเป็นทางออกที่ใช้ได้จริง และผลลัพธ์ที่องค์กรเห็นได้",
       },
       {
-        en: "With 10 years across software development, system analysis, solution architecture, product ownership, and technical leadership, I cover the whole solution lifecycle: understanding the business challenge, shaping the solution, aligning the teams, and delivering the system into production.",
-        th: "ด้วยประสบการณ์ 10 ปีทั้งงานพัฒนาซอฟต์แวร์ วิเคราะห์ระบบ ออกแบบ Solution Architecture ดูแล Product และนำทีมเทคนิค ผมทำงานได้ครบทั้งวงจร ตั้งแต่ทำความเข้าใจโจทย์ธุรกิจ ออกแบบทางออก ทำให้ทีมเห็นตรงกัน ไปจนถึงส่งระบบขึ้น Production",
+        en: "With 10 years across software development, system analysis, solution architecture, product ownership, and technical leadership, I work across the whole solution lifecycle.",
+        th: "ด้วยประสบการณ์ 10 ปีทั้งงานพัฒนาซอฟต์แวร์ วิเคราะห์ระบบ ออกแบบ Solution Architecture ดูแล Product และนำทีมเทคนิค ผมทำงานได้ครบทั้งวงจรของ Solution",
       },
     ],
     lifecycle: [
@@ -311,10 +310,8 @@ export const i18n = {
     ],
     lifecycleLabel: { en: "How I work across the solution lifecycle", th: "วิธีที่ผมทำงานตลอดวงจรของ Solution" },
     ageLabel: { en: "Years Old", th: "อายุ" },
-    languagesLabel: { en: "Working languages", th: "ภาษาที่ใช้ทำงาน" },
     referencesLabel: { en: "Testimonials", th: "คำรับรอง" },
     yearsLabel: { en: "Years Experience", th: "ปีประสบการณ์" },
-    teamLabel: { en: "Team Led", th: "คนในทีมที่ดูแล" },
     noticeLabel: { en: "Notice Period", th: "แจ้งล่วงหน้า" },
     specialties: { en: "Specialties", th: "ความเชี่ยวชาญ" },
     supervisor: { en: "Senior System Analyst @ TUC", th: "Senior System Analyst @ TUC" },
@@ -453,7 +450,7 @@ export const i18n = {
     eyebrow: { en: "Capabilities", th: "Capabilities" },
     title: { en: "What I Work With", th: "What I Work With" },
     subtitle: {
-      en: "A broad stack spanning enterprise architecture, cloud, backend, and AI tooling.",
+      en: "Architecture, backend, cloud, and AI tools I use in my work.",
       th: "ครอบคลุม Enterprise Architecture, Cloud, Backend และเครื่องมือ AI",
     },
     groups: {
@@ -482,8 +479,8 @@ export const i18n = {
     title: { en: "Education & Languages", th: "Education & Languages" },
     degreeLevel: { en: "Undergraduate Degree", th: "ปริญญาตรี" },
     subtitle: {
-      en: "Academic foundation and communication capabilities.",
-      th: "พื้นฐานทางวิชาการและความสามารถด้านการสื่อสาร",
+      en: "My degree and the languages I work in.",
+      th: "วุฒิการศึกษาและภาษาที่ใช้ทำงาน",
     },
     edLabel: { en: "Education", th: "การศึกษา" },
     degree: { en: "Bachelor of Science in Computer Engineering", th: "วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์" },
@@ -515,8 +512,8 @@ export const i18n = {
     eyebrow: { en: "Testimonials", th: "Testimonials" },
     title: { en: "What People Say", th: "What People Say" },
     subtitle: {
-      en: "Feedback from managers, colleagues, and stakeholders across three companies.",
-      th: "ความคิดเห็นจากผู้จัดการ เพื่อนร่วมงาน และ Stakeholder จากสามบริษัท",
+      en: "Feedback from managers, colleagues, and stakeholders at two companies.",
+      th: "ความคิดเห็นจากผู้จัดการ เพื่อนร่วมงาน และ Stakeholder จากสองบริษัท",
     },
     references: {
       en: "5 references from 2 companies",

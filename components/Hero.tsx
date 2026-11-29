@@ -65,10 +65,8 @@ export default function Hero() {
 
   const stats = [
     { num: age?.toString() ?? '—', labelKey: 'ageLabel' },
-    { num: 'TH / EN', labelKey: 'languagesLabel' },
     { num: '5', labelKey: 'referencesLabel' },
     { num: '10', labelKey: 'yearsLabel' },
-    { num: '13', labelKey: 'teamLabel' },
     { num: '30d', labelKey: 'noticeLabel' },
   ] as const
 
@@ -192,7 +190,7 @@ export default function Hero() {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-2.5">
+            <div className="grid grid-cols-2 gap-2.5">
               {stats.map(s => (
                 <div
                   key={s.labelKey}
@@ -328,10 +326,9 @@ export default function Hero() {
             </p>
 
             {/* Quick facts */}
-            <div className="mb-3 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
+            <div className="mb-3 grid grid-cols-3 gap-2">
               {[
                 { value: '10', label: T.openToWork.facts.years[lang] },
-                { value: 'TH / EN', label: T.openToWork.facts.languages[lang] },
                 { value: T.openToWork.facts.levelValue[lang], label: T.openToWork.facts.level[lang] },
                 { value: T.openToWork.facts.noticeValue[lang], label: T.openToWork.facts.notice[lang] },
               ].map(f => (
