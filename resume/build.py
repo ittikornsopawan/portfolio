@@ -1,7 +1,7 @@
 """Build resume/cv.html from the website's work history (components/Experience.tsx).
 
 Bullets, key notes and bold phrases come from the site, so the CV stays in sync with it.
-Tech stacks are CV-only and live in STACKS below.
+Tech stacks come from each role's `stack` field there too.
 """
 import html
 import re
@@ -11,23 +11,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = (ROOT / 'components/Experience.tsx').read_text()
 
-STACKS = {
-    'True Universal Communication': 'Spring Boot, PostgreSQL, MongoDB, Redis, Microservices',
-    'AI Application Development': 'Python, LangGraph, LangChain, Next.js',
-    'Socket9': 'Agile (Scrum), Microservices, REST APIs, .NET (C#), Python, React, Angular, Flutter, React Native, PostgreSQL, MySQL, AWS, Git, CI/CD, Claude, Codex, Docker, Kubernetes (k8s)',
-    'SCB TechX': 'Agile (Scrum), REST APIs, GraphQL, PlantUML',
-    'True IDC (AriseIDC)': 'Agile (Scrum), Data Pipeline, ELT/ETL, REST APIs, Python, Go, NestJS, Next.js, MySQL, AWS, Google Cloud Platform (GCP), Huawei Cloud, Git, CI/CD, Docker, Kubernetes (k8s)',
-    'Buzzebees': 'Agile (Scrum), Waterfall, REST APIs, .NET (C#), MySQL, Azure Table Storage, Microsoft Azure, Git, CI/CD',
-    'GoFive': 'Waterfall design phase, Scrum sprints, REST APIs, Microsoft Azure',
-    'True e-Logistics': 'Node.js, MongoDB, Swift, Kotlin',
-    'True Corporation': 'Agile (Scrum), REST APIs, Node.js, React, Kotlin, Swift, MySQL, Redis',
-    'PTG Energy': 'Angular, Spring Boot, Wireframing',
-    'Ngern Tid Lor': '.NET Core, Microservices, REST APIs',
-    'Pruksa Real Estate': 'Waterfall, REST APIs, .NET C#, ASP.NET MVC, .NET Framework, K2 BlackPearl, SQL Server',
-    'PTT Digital': 'Waterfall, REST APIs, .NET C#, ASP.NET MVC, Entity Framework (LINQ), SQL Server, Bootstrap 4, jQuery',
-    'Hoya Lens Thailand': '.NET C#, VB.NET, ASP.NET MVC, jQuery, W3.CSS, intra-mart, SQL Server',
-}
-PRODUCT_LINE = {'NetBay': 'Product: i-BOX (e-Tax Invoice, e-Contract / e-Signature, Drive)'}
 
 
 MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
@@ -82,9 +65,8 @@ for block in blocks:
         name, role = role, name
         bullets = [field(block.split('keyNote:')[1], 'en')]
     when = f'{period} ({duration(period)})' + (' · Contract' if "type: 'Contractor'" in block else '')
-    stack = STACKS.get(name) or STACKS.get(role)
-    extra = (f'<p class="stack"><b>Tech Stack:</b> {html.escape(stack)}</p>' if stack
-             else f'<p class="stack">{html.escape(PRODUCT_LINE[name])}</p>')
+    stack = ', '.join(re.findall(r"'([^']+)'", re.search(r'stack: \[(.*?)\]', block).group(1)))
+    extra = f'<p class="stack"><b>Tech Stack:</b> {html.escape(stack)}</p>'
     via_html = f'<span class="via"> (via {html.escape(via)})</span>' if via else ''
     items = ''.join(f'<li>{emphasize(b)}</li>' for b in bullets)
     jobs.append(f'<div class="job"><div class="job-co">{html.escape(name)}{via_html}</div>'

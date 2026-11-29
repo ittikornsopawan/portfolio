@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ChevronDown, ShieldCheck, Cloud, ShoppingCart, FileCode2, Building2, Code2, Briefcase, Sparkles, Tv, Brain, Lock, FileText, Users, MapPin, Layers, Target, Factory } from './PixelIcon'
+import { ChevronDown, ShieldCheck, Cloud, ShoppingCart, FileCode2, Building2, Code2, Briefcase, Sparkles, Tv, Brain, Lock, FileText, Users, MapPin, Layers, Target, Factory, Clock } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
@@ -17,9 +17,11 @@ interface Experience {
   type?: string
   // Extra chip, e.g. a return to a previous employer.
   badge?: { en: string; th: string }
-  // A career break renders as a compact card: no employment chip, no bullets.
+  // A career break renders as a compact card with a Career Break chip and no bullets.
   isBreak?: boolean
   bullets: { en: string; th: string }[]
+  // Tools and methods used in this role; resume/build.py reads these for the CV.
+  stack: string[]
 }
 
 const experiences: Experience[] = [
@@ -28,6 +30,7 @@ const experiences: Experience[] = [
     role: 'Senior System Analyst',
     company: 'True Universal Communication · via ASC Group',
     period: 'Aug 2026 – Present',
+    stack: ['Spring Boot', 'PostgreSQL', 'MongoDB', 'Redis', 'Microservices'],
     current: true,
     keyNote: {
       en: 'Own non-telecom features end to end, from requirements through CAB approval to running the production deployment.',
@@ -48,6 +51,7 @@ const experiences: Experience[] = [
     role: 'Career Break',
     company: 'AI Application Development',
     period: 'Jul 2026',
+    stack: ['Python', 'LangGraph', 'LangChain', 'Next.js'],
     current: false,
     isBreak: true,
     keyNote: {
@@ -61,6 +65,7 @@ const experiences: Experience[] = [
     role: 'System Analyst, Supervisor',
     company: 'Socket9',
     period: 'Dec 2024 – Jun 2026',
+    stack: ['Agile (Scrum)', 'Microservices', 'REST APIs', '.NET (C#)', 'Python', 'React', 'Angular', 'Flutter', 'React Native', 'PostgreSQL', 'MySQL', 'AWS', 'Git', 'CI/CD', 'Claude', 'Codex', 'Docker', 'Kubernetes (k8s)'],
     current: false,
     keyNote: {
       en: 'Covered the full client journey—from finding and consulting clients through the sales process, SDLC, and deployment.',
@@ -84,6 +89,7 @@ const experiences: Experience[] = [
     role: 'System Analyst',
     company: 'SCB TechX · via 3i-Infotech',
     period: 'Sep 2024 – Nov 2024',
+    stack: ['Agile (Scrum)', 'REST APIs', 'GraphQL', 'PlantUML'],
     current: false,
     keyNote: {
       en: 'Co-designed a new loan-disbursement structure for the Bank for Agriculture and Agricultural Cooperatives (BAAC) and specified its APIs.',
@@ -102,6 +108,7 @@ const experiences: Experience[] = [
     role: 'Product Technical Solution (Pre-sales)',
     company: 'NetBay',
     period: 'Jun 2024 – Aug 2024',
+    stack: ['Java Spring Boot', 'Angular', 'PostgreSQL', 'Pre-sales', 'Solution Architect'],
     current: false,
     keyNote: {
       en: "Led product presentations, demos, and pricing proposals for i-BOX, NetBay's document-management SaaS platform, across 4–5 clients.",
@@ -118,6 +125,7 @@ const experiences: Experience[] = [
     role: 'Senior System Analyst & Product Owner',
     company: 'True IDC (AriseIDC)',
     period: 'Nov 2022 – May 2024',
+    stack: ['Agile (Scrum)', 'Data Pipeline', 'ELT/ETL', 'REST APIs', 'Python', 'Go', 'NestJS', 'Next.js', 'MySQL', 'AWS', 'Google Cloud Platform (GCP)', 'Huawei Cloud', 'Git', 'CI/CD', 'Docker', 'Kubernetes (k8s)'],
     current: false,
     keyNote: {
       en: 'Raised billing data accuracy from near-zero to over 90%, making 190+ of 200+ accounts billable.',
@@ -137,6 +145,7 @@ const experiences: Experience[] = [
     role: 'System Analyst & Solution Architect (Pre-sales)',
     company: 'Buzzebees',
     period: 'Mar 2022 – Oct 2022',
+    stack: ['Agile (Scrum)', 'Waterfall', 'REST APIs', '.NET (C#)', 'MySQL', 'Azure Table Storage', 'Microsoft Azure', 'Git', 'CI/CD'],
     current: false,
     keyNote: {
       en: 'Reduced integration errors by 30%+ with standardized REST APIs.',
@@ -156,6 +165,7 @@ const experiences: Experience[] = [
     role: 'System Analyst',
     company: 'GoFive',
     period: 'Nov 2021 – Feb 2022',
+    stack: ['Waterfall design phase', 'Scrum sprints', 'REST APIs', 'Microsoft Azure'],
     current: false,
     keyNote: {
       en: "Led the integration and migration that centralized data across GoFive's 3 SaaS products into one shared source.",
@@ -173,6 +183,7 @@ const experiences: Experience[] = [
     role: 'System Analyst',
     company: 'True e-Logistics · via X10',
     period: 'Aug 2021 – Oct 2021',
+    stack: ['Node.js', 'MongoDB', 'Swift', 'Kotlin'],
     current: false,
     keyNote: {
       en: 'Designed a last-mile dispatching system that assigns delivery jobs to drivers organized by cluster and zone.',
@@ -190,6 +201,7 @@ const experiences: Experience[] = [
     role: 'System Analyst',
     company: 'True Corporation · via X10',
     period: 'Jan 2021 – Jul 2021',
+    stack: ['Agile (Scrum)', 'REST APIs', 'Node.js', 'React', 'Kotlin', 'Swift', 'MySQL', 'Redis'],
     current: false,
     keyNote: {
       en: 'Delivered a contract-renewal system with personalized offers for True Online and TrueMove H.',
@@ -208,6 +220,7 @@ const experiences: Experience[] = [
     role: 'System Analyst & Solution Design',
     company: 'PTG Energy · via APAR',
     period: 'Aug 2020 – Jan 2021',
+    stack: ['Angular', 'Spring Boot', 'Wireframing'],
     current: false,
     keyNote: {
       en: 'Defined the system scope, wireframes, and high-level architecture for an enterprise service-request platform, and presented them to the business and security teams.',
@@ -226,6 +239,7 @@ const experiences: Experience[] = [
     role: 'System Analyst & .NET Developer',
     company: 'Ngern Tid Lor · via Innopia',
     period: 'May 2020 – Jul 2020',
+    stack: ['.NET Core', 'Microservices', 'REST APIs'],
     current: false,
     keyNote: {
       en: 'Built core microservices for Arigator, a car-insurance broker platform that matches each lead with the best-fit insurance plans.',
@@ -243,6 +257,7 @@ const experiences: Experience[] = [
     role: 'System Analyst & .NET Developer',
     company: 'Pruksa Real Estate · via ADI',
     period: 'Jul 2019 – Jun 2020',
+    stack: ['Waterfall', 'REST APIs', '.NET C#', 'ASP.NET MVC', '.NET Framework', 'K2 BlackPearl', 'SQL Server'],
     current: false,
     keyNote: {
       en: 'Designed and integrated role-based approval workflows with K2 BlackPearl.',
@@ -263,6 +278,7 @@ const experiences: Experience[] = [
     role: '.NET Full-Stack Developer',
     company: 'PTT Digital · via Infinite',
     period: 'Feb 2019 – Jul 2019',
+    stack: ['Waterfall', 'REST APIs', '.NET C#', 'ASP.NET MVC', 'Entity Framework (LINQ)', 'SQL Server', 'Bootstrap 4', 'jQuery'],
     current: false,
     keyNote: {
       en: 'Introduced stored procedures to the team, improving database performance alongside Entity Framework.',
@@ -282,6 +298,7 @@ const experiences: Experience[] = [
     role: '.NET Developer',
     company: 'Hoya Lens Thailand',
     period: 'Jul 2016 – Jan 2019',
+    stack: ['.NET C#', 'VB.NET', 'ASP.NET MVC', 'jQuery', 'W3.CSS', 'intra-mart', 'SQL Server'],
     current: false,
     keyNote: {
       en: 'Built a factory Monitoring system that shows whether every production line is on schedule.',
@@ -462,7 +479,7 @@ const EXPERIENCE_HIGHLIGHTS = {
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
-// Inclusive month count, as LinkedIn shows it: "Nov 2022 – May 2024" is 1 year 7 months.
+// Inclusive month count, as LinkedIn shows it: "Nov 2022 – May 2024" is 1Y 7M.
 function duration(period: string, lang: 'en' | 'th') {
   const monthIndex = (s: string) => {
     const [m, y] = s.split(' ')
@@ -474,10 +491,8 @@ function duration(period: string, lang: 'en' | 'th') {
   const total = end - monthIndex(from) + 1
   const years = Math.floor(total / 12)
   const months = total % 12
-  const parts = lang === 'th'
-    ? [years && `${years} ปี`, months && `${months} เดือน`]
-    : [years && `${years} year${years > 1 ? 's' : ''}`, months && `${months} month${months > 1 ? 's' : ''}`]
-  return parts.filter(Boolean).join(' ')
+  const [y, m] = lang === 'th' ? ['ป', 'ด'] : ['Y', 'M']
+  return [years && `${years}${y}`, months && `${months}${m}`].filter(Boolean).join(' ')
 }
 
 function HighlightedExperienceText({ text, lang }: { text: string; lang: 'en' | 'th' }) {
@@ -538,9 +553,11 @@ export default function Experience() {
                       <span className="text-sm font-semibold gradient-text">{exp.company}</span>
                     </div>
                     <div className="flex items-center gap-2 flex-wrap shrink-0">
+                      <span className="tag-chip tag-chip--neutral">{exp.period}</span>
                       {/* "Present" counts to today, so the server-rendered month may differ */}
                       <span className="tag-chip tag-chip--neutral" suppressHydrationWarning>
-                        {exp.period} ({duration(exp.period, lang)})
+                        <Clock size={12} aria-hidden="true" />
+                        {duration(exp.period, lang)}
                       </span>
                       {exp.current && (
                         <span className="tag-chip tag-chip--highlight">
@@ -551,12 +568,10 @@ export default function Experience() {
                       {exp.badge && (
                         <span className="tag-chip tag-chip--neutral">{exp.badge[lang]}</span>
                       )}
-                      {!exp.isBreak && (
-                        <span className={`tag-chip ${exp.type ? 'tag-chip--contractor' : 'tag-chip--fulltime'}`}>
-                          <span className="employment-chip-dot" aria-hidden="true" />
-                          {exp.type ? T.contractor[lang] : T.fullTime[lang]}
-                        </span>
-                      )}
+                      <span className={`tag-chip ${exp.isBreak ? 'tag-chip--break' : exp.type ? 'tag-chip--contractor' : 'tag-chip--fulltime'}`}>
+                        <span className="employment-chip-dot" aria-hidden="true" />
+                        {exp.isBreak ? 'Career Break' : exp.type ? T.contractor[lang] : T.fullTime[lang]}
+                      </span>
                     </div>
                   </div>
 
@@ -603,6 +618,11 @@ export default function Experience() {
                       <ChevronDown size={15} className={`transition-transform ${expanded[i] ? 'rotate-180' : ''}`} />
                     </button>
                   )}
+                  <ul aria-label="Stack" className="mt-4 flex flex-wrap gap-1.5 border-t border-[var(--border2)] pt-4">
+                    {exp.stack.map(item => (
+                      <li key={item} className="tag-chip tag-chip--neutral">{item}</li>
+                    ))}
+                  </ul>
                 </div>
               </div>
             </RevealWrapper>

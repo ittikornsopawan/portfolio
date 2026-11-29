@@ -76,6 +76,18 @@
   color: #bfdbfe;
 }
 
+.tag-chip--break {
+  border-color: rgba(13, 148, 136, 0.3);
+  background: rgba(20, 184, 166, 0.1);
+  color: #115e59;
+}
+
+.dark .tag-chip--break {
+  border-color: rgba(45, 212, 191, 0.35);
+  background: rgba(20, 184, 166, 0.16);
+  color: #99f6e4;
+}
+
 .employment-chip-dot {
   width: 0.4rem;
   height: 0.4rem;
