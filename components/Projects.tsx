@@ -55,7 +55,7 @@ const projects: Project[] = [
   {
     Icon: Lock,
     accent: 'indigo',
-    impact: { en: 'Performance+', th: 'เพิ่มประสิทธิภาพ' },
+    impact: { en: 'DB Performance', th: 'เพิ่มประสิทธิภาพ' },
     name: { en: 'Online Access Control System', th: 'ระบบควบคุมการเข้าใช้งานออนไลน์' },
     desc: { en: 'Built the asset module of an online access control system with .NET MVC, and introduced stored procedures that improved database performance.', th: 'พัฒนาโมดูล Asset ของระบบควบคุมการเข้าใช้งานออนไลน์ด้วย .NET MVC และริเริ่มใช้ Stored Procedure ที่ช่วยเพิ่ม Performance ของฐานข้อมูล' },
     tags: ['.NET MVC', 'SQL Server', 'Database Design', 'Stored Procedures', 'Waterfall'],

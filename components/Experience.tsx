@@ -68,7 +68,7 @@ const experiences: Experience[] = [
     stack: ['Agile (Scrum)', 'Microservices', 'REST APIs', '.NET (C#)', 'Python', 'React', 'Angular', 'Flutter', 'React Native', 'PostgreSQL', 'MySQL', 'AWS', 'Git', 'CI/CD', 'Claude', 'Codex', 'Docker', 'Kubernetes (k8s)'],
     current: false,
     keyNote: {
-      en: 'Covered the full client journey—from finding and consulting clients through the sales process, SDLC, and deployment.',
+      en: 'Covered the full client cycle: finding and consulting clients, the sales process, SDLC, and deployment.',
       th: 'ดูแลครบตั้งแต่หาลูกค้า พูดคุยและนำเสนอขาย ไปจนถึงดำเนินงานตาม SDLC และ Deploy ระบบ',
     },
     bullets: [

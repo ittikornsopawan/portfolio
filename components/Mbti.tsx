@@ -12,11 +12,11 @@ export default function Mbti() {
   const T = i18n.mbti
 
   const traits = [
-    { Icon: Heart,    label: T.traits.empathetic[lang],    desc: T.traits.empatheticDesc[lang]    },
-    { Icon: Lightbulb,label: T.traits.idealistic[lang],    desc: T.traits.idealisticDesc[lang]    },
-    { Icon: Compass,  label: T.traits.principled[lang],    desc: T.traits.principledDesc[lang]    },
-    { Icon: Users,    label: T.traits.collaborative[lang], desc: T.traits.collaborativeDesc[lang] },
-    { Icon: Leaf,     label: T.traits.adaptive[lang],      desc: T.traits.adaptiveDesc[lang]      },
+    { Icon: Heart,    label: T.traits.empathetic[lang]    },
+    { Icon: Lightbulb,label: T.traits.idealistic[lang]    },
+    { Icon: Compass,  label: T.traits.principled[lang]    },
+    { Icon: Users,    label: T.traits.collaborative[lang] },
+    { Icon: Leaf,     label: T.traits.adaptive[lang]      },
   ]
 
   return (
@@ -67,15 +67,12 @@ export default function Mbti() {
                 {traits.map(t => (
                   <li
                     key={t.label}
-                    className="group flex items-start gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface2)] p-3 transition-all duration-200 hover:border-violet-500/25 hover:bg-violet-500/[0.06]"
+                    className="group flex items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface2)] p-3 transition-all duration-200 hover:border-violet-500/25 hover:bg-violet-500/[0.06]"
                   >
                     <div className="icon-box flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-violet-500/20 bg-gradient-to-br from-violet-600/15 to-blue-500/15 transition-all duration-200 group-hover:from-violet-600 group-hover:to-blue-500">
                       <t.Icon size={15} className="text-violet-500 transition-colors group-hover:text-white dark:text-violet-400" strokeWidth={2} />
                     </div>
-                    <div>
-                      <div className="text-[0.85rem] font-bold leading-tight text-theme">{t.label}</div>
-                      <div className="mt-0.5 text-[0.75rem] leading-snug text-theme3">{t.desc}</div>
-                    </div>
+                    <div className="text-[0.85rem] font-bold leading-tight text-theme">{t.label}</div>
                   </li>
                 ))}
               </ul>

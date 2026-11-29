@@ -139,7 +139,7 @@ export const i18n = {
         },
       ],
       lookingFor: { en: "Looking for", th: "กำลังมองหา" },
-      celebrate: { en: "🎉 Officially open to work · 30-day notice", th: "🎉 เปิดหางานแล้วจ้า · แจ้งล่วงหน้า 30 วัน" },
+      celebrate: { en: "Open to work · 30-day notice", th: "เปิดรับงาน · แจ้งล่วงหน้า 30 วัน" },
       roles: [
         {
           name: "Technical Product Owner",
@@ -177,8 +177,8 @@ export const i18n = {
         {
           name: "System Analyst",
           tagline: {
-            en: "Set the SA standard for the AI era and turn requirements into specs teams trust",
-            th: "วาง Standard ของงาน SA ให้ทันยุค AI และเปลี่ยน Requirement ให้เป็น Spec ที่ทีมเชื่อมั่น",
+            en: "Set SA standards that use AI and turn requirements into specs teams trust",
+            th: "วาง Standard ของงาน SA ที่ใช้ AI ช่วย และเปลี่ยน Requirement ให้เป็น Spec ที่ทีมเชื่อมั่น",
           },
           why: {
             en: "7 years as a System Analyst turning unclear requirements into specs, APIs and data models, with measurable results.",
@@ -201,7 +201,7 @@ export const i18n = {
             { en: "Month 3: measurably faster spec turnaround with less rework", th: "เดือนที่ 3: ทำ Spec ได้เร็วขึ้นและลด Rework อย่างวัดผลได้" },
           ],
           focus: [
-            { title: "SA Standards for the AI Era", desc: { en: "Define SA standards and workflows that use AI to boost productivity", th: "วาง Standard และ Workflow ของ SA ที่ใช้ AI ช่วยเพิ่ม Productivity" } },
+            { title: "AI-assisted SA Standards", desc: { en: "Define SA standards and workflows that use AI to boost productivity", th: "วาง Standard และ Workflow ของ SA ที่ใช้ AI ช่วยเพิ่ม Productivity" } },
             { title: "Requirement → Spec", desc: { en: "Gather requirements into specs, flows, use cases and data models", th: "เก็บ Requirement แล้วเขียน Spec, Flow, Use Case และ Data Model" } },
             { title: "Integration Design", desc: { en: "Design APIs and integrations between systems, including third parties", th: "ออกแบบ API และ Integration ระหว่างระบบ รวมถึง Third-party" } },
             { title: "Lead SA Team", desc: { en: "Lead a team of analysts and review specs at supervisor level", th: "ดูแลทีม SA และ Review Spec ในระดับ Supervisor" } },
@@ -291,7 +291,7 @@ export const i18n = {
     },
     name: { en: "Ittikorn (Aof) Sopawan", th: "อิทธิกร (อ๊อฟ) โสภาวรรณ" },
     headline: { en: "Business & Technology Solution Leader", th: "Business & Technology Solution Leader" },
-    tagline: { en: "Turning Business Vision into Technology That Works.", th: "เปลี่ยนวิสัยทัศน์ทางธุรกิจให้เป็นเทคโนโลยีที่ใช้งานได้จริง" },
+    tagline: { en: "From business need to system in production.", th: "จากโจทย์ธุรกิจสู่ระบบที่ใช้งานจริงบน Production" },
     intro: [
       {
         en: "I work where business strategy meets technology delivery, turning complex business needs into solutions that work and results the organization can see.",
@@ -543,8 +543,8 @@ export const i18n = {
     title1: { en: "Get in", th: "Get in" },
     title2: { en: "Touch", th: "Touch" },
     subtitle: {
-      en: "Open to new projects, leadership roles, and consulting opportunities.",
-      th: "พร้อมรับโปรเจคใหม่ บทบาทผู้นำ และโอกาสให้คำปรึกษา",
+      en: "Open to full-time Technical Product Owner, System Analyst, and Solution Architect roles.",
+      th: "พร้อมรับตำแหน่งงานประจำด้าน Technical Product Owner, System Analyst และ Solution Architect",
     },
     notice: { en: "30 days notice", th: "แจ้งล่วงหน้า 30 วัน" },
     resume: { en: "Resume", th: "เรซูเม่" },
@@ -564,33 +564,27 @@ export const i18n = {
     principles: [
       { title: { en: "Everyone owns the product", th: "ทุกคนเป็นเจ้าของ Product" }, desc: { en: "Product decisions aren't only the Product Owner's job. I own mine from the technology side.", th: "การตัดสินใจเรื่อง Product ไม่ใช่หน้าที่ของ PO คนเดียว ผมรับผิดชอบส่วนของผมจากฝั่งเทคโนโลยี" } },
       { title: { en: "Start from the business outcome", th: "เริ่มจากผลลัพธ์ทางธุรกิจ" }, desc: { en: "I ask what should change for the business before I design anything.", th: "ก่อนออกแบบอะไร ผมถามก่อนว่าธุรกิจควรเปลี่ยนไปอย่างไร" } },
-      { title: { en: "Make a difference that improves the organization", th: "สร้างความเปลี่ยนแปลงที่ทำให้องค์กรดีขึ้น" }, desc: { en: "Doing my part isn't enough. The work should leave the organization better.", th: "แค่ทำส่วนของตัวเองให้เสร็จยังไม่พอ งานควรทำให้องค์กรดีขึ้นจริง" } },
       { title: { en: "Listen first", th: "ฟังก่อน" }, desc: { en: "I listen to users, teams, and stakeholders before proposing a solution.", th: "ผมฟังผู้ใช้ ทีม และ Stakeholder ก่อนเสนอทางออก" } },
     ],
   },  mbti: {
     eyebrow:  { en: 'Personality',           th: 'บุคลิกภาพ'         },
     title:    { en: 'INFP-T · The Mediator', th: 'INFP-T · ผู้ไกล่เกลี่ย' },
     subtitle: {
-      en: 'Driven by values, empathy, and a genuine desire to make a meaningful difference.',
-      th: 'ขับเคลื่อนด้วยค่านิยม ความเห็นอกเห็นใจ และความปรารถนาที่จะสร้างความแตกต่างอย่างแท้จริง',
+      en: 'How I tend to work on a team.',
+      th: 'วิธีที่ผมมักทำงานในทีม',
     },
     type:     { en: 'MBTI Personality Type', th: 'ประเภทบุคลิกภาพ MBTI' },
     mediator: { en: 'The Mediator',          th: 'ผู้ไกล่เกลี่ย'       },
     desc: {
-      en: 'INFPs are driven by deeply held values and a genuine desire to make a positive difference. As a Turbulent Mediator, I bring thoughtfulness, creativity, and strong empathy to every team and project, always seeking meaningful impact over surface results.',
-      th: 'INFP ขับเคลื่อนด้วยค่านิยมที่ยึดมั่นและความปรารถนาที่จะสร้างความแตกต่างที่ดี ในฐานะ Turbulent Mediator ผมนำความคิดรอบคอบ ความคิดสร้างสรรค์ และ Empathy สูงมาสู่ทุกทีมและโปรเจค โดยมุ่งสู่ผลลัพธ์ที่มีความหมายเสมอ',
+      en: 'INFP-T. I care why the work matters, I listen before I decide, and I work best toward a shared goal.',
+      th: 'INFP-T ผมใส่ใจว่างานนี้สำคัญเพราะอะไร ฟังก่อนตัดสินใจ และทำงานได้ดีที่สุดเมื่อมีเป้าหมายร่วมกัน',
     },
     traits: {
       empathetic:    { en: 'Empathetic',    th: 'เข้าอกเข้าใจ'   },
-      empatheticDesc:{ en: 'Deeply values the feelings and needs of those around them.', th: 'ใส่ใจความรู้สึกและความต้องการของคนรอบข้างอย่างลึกซึ้ง' },
       idealistic:    { en: 'Idealistic',    th: 'มีอุดมการณ์'     },
-      idealisticDesc:{ en: 'Driven by a personal vision and desire to make things better.', th: 'ขับเคลื่อนด้วยวิสัยทัศน์และความต้องการที่จะทำให้สิ่งต่าง ๆ ดีขึ้น' },
       principled:    { en: 'Principled',    th: 'มีหลักการ'       },
-      principledDesc:{ en: 'Makes decisions guided by strong personal values and ethics.', th: 'ตัดสินใจโดยยึดค่านิยมและจริยธรรมส่วนตัวที่แข็งแกร่ง' },
       collaborative: { en: 'Collaborative', th: 'ทำงานร่วมกัน'    },
-      collaborativeDesc: { en: 'Thrives when working toward a shared goal with a team.', th: 'เติบโตได้ดีเมื่อทำงานมุ่งสู่เป้าหมายร่วมกับทีม' },
       adaptive:      { en: 'Adaptive',      th: 'ปรับตัวได้'      },
-      adaptiveDesc:  { en: 'Open to growth, feedback, and new ways of thinking.', th: 'เปิดรับการเติบโต ความคิดเห็น และแนวทางใหม่ ๆ' },
     },
   },
 
