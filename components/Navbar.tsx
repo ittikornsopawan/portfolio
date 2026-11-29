@@ -12,7 +12,7 @@ export default function Navbar() {
   const [mounted, setMounted]   = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
-  const [active, setActive] = useState('#about')
+  const [active, setActive] = useState('#about-me')
 
   useEffect(() => {
     setMounted(true)
@@ -21,7 +21,8 @@ export default function Navbar() {
       // scroll-spy: the last section whose top has passed just under the navbar
       const sections = [...document.querySelectorAll<HTMLElement>('main section[id]')]
       const current = sections.filter(s => s.getBoundingClientRect().top <= 120).pop()
-      if (current) setActive(`#${current.id === 'about-me' ? 'about' : current.id}`)
+      // the hero and What I Bring sit under the About link
+      if (current) setActive(`#${['about', 'what-i-bring'].includes(current.id) ? 'about-me' : current.id}`)
     }
     fn()
     // the browser jumps to #hash before client sections have their final height; jump again once they do
@@ -45,17 +46,19 @@ export default function Navbar() {
   const isDark = resolvedTheme === 'dark'
 
   const links = [
-    { href: '#about',          label: T.about[lang]        },
-    { href: '#experience',     label: T.experience[lang]   },
-    { href: '#projects',       label: T.projects[lang]     },
-    { href: '#github',         label: T.github[lang]       , secondary: true },
-    { href: '#skills',         label: T.skills[lang]       },
-    { href: '#testimonials',   label: T.testimonials[lang] },
-    { href: '#certifications', label: T.education[lang]    , secondary: true },
-    { href: '#careerpath',     label: T.careerPath[lang]   , secondary: true },
-    { href: '#personality',    label: T.personality[lang]  , secondary: true },
-    { href: '#hobbies',        label: T.hobbies[lang]      , secondary: true },
-    { href: '#contact',        label: T.contact[lang]      },
+    { href: '#about-me',       label: T.about[lang]         },
+    { href: '#business-value', label: T.businessValue[lang] , secondary: true },
+    { href: '#experience',     label: T.experience[lang]    },
+    { href: '#projects',       label: T.projects[lang]      },
+    { href: '#github',         label: T.github[lang]        , secondary: true },
+    { href: '#skills',         label: T.skills[lang]        },
+    { href: '#testimonials',   label: T.testimonials[lang]  , secondary: true },
+    { href: '#certifications', label: T.education[lang]     , secondary: true },
+    { href: '#opportunities',  label: T.opportunities[lang] },
+    { href: '#careerpath',     label: T.careerPath[lang]    , secondary: true },
+    { href: '#personality',    label: T.personality[lang]   , secondary: true },
+    { href: '#hobbies',        label: T.hobbies[lang]       , secondary: true },
+    { href: '#contact',        label: T.contact[lang]       },
   ]
 
   return (

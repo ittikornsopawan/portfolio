@@ -16,6 +16,8 @@ export const i18n = {
     personality: { en: 'Personality', th: 'บุคลิกภาพ' },
     hobbies: { en: 'Hobbies', th: 'งานอดิเรก' },
     github: { en: "GitHub", th: "GitHub" },
+    businessValue: { en: "Approach", th: "แนวทาง" },
+    opportunities: { en: "Opportunities", th: "ตำแหน่งที่มองหา" },
     contact: { en: "Contact", th: "ติดต่อ" },
     hireMe: { en: "Contact", th: "ติดต่อ" },
   },
@@ -48,8 +50,8 @@ export const i18n = {
     role: { en: "Technical Product Owner · System Analyst · Solution Architect", th: "Technical Product Owner · System Analyst · Solution Architect" },
   },
   hobbies: {
-    eyebrow: { en: "Beyond the Desk", th: "นอกเวลางาน" },
-    title: { en: "Hobbies & Interests", th: "งานอดิเรกและความสนใจ" },
+    eyebrow: { en: "Beyond Work", th: "Beyond Work" },
+    title: { en: "Life Outside the Desk", th: "Life Outside the Desk" },
     subtitle: {
       en: "A little about me outside of work — the things that keep me curious, happy, and recharged.",
       th: "ขอแนะนำอีกมุมหนึ่งของผมนอกเวลางาน กับสิ่งเล็ก ๆ ที่ช่วยเติมพลังและความสุขในแต่ละวันครับ",
@@ -288,35 +290,25 @@ export const i18n = {
       close: { en: "Close dialog", th: "ปิดหน้าต่าง" },
     },
     name: { en: "Ittikorn (Aof) Sopawan", th: "อิทธิกร (อ๊อฟ) โสภาวรรณ" },
-    h1a: {
-      en: "Your Next",
-      th: "Your Next",
-    },
-    h1b: {
-      en: "Technical Product Owner, System Analyst, Solution Architect",
-      th: "Technical Product Owner, System Analyst, Solution Architect",
-    },
-    desc: {
-      en: "I design enterprise-scale systems that bridge business strategy with technical execution — across cloud, e-commerce, and logistics. 10 years in tech — 7 as a System Analyst, 3 as a developer — including a supervisor role leading SA work.",
-      th: "ผมออกแบบระบบระดับ Enterprise ที่เชื่อมโยง Business Strategy กับ Technical Execution ครอบคลุม Cloud, E-Commerce และ Logistics ด้วยประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) และเคยทำงานในระดับ Supervisor",
-    },
-    strengths: {
-      s1label: { en: "End-to-End Architecture", th: "End-to-End Architecture" },
-      s1desc: {
-        en: "From concept to production delivery",
-        th: "ตั้งแต่ Concept จนถึง Production",
+    headline: { en: "Business & Technology Solution Leader", th: "Business & Technology Solution Leader" },
+    tagline: { en: "Turning Business Vision into Technology That Works.", th: "เปลี่ยนวิสัยทัศน์ทางธุรกิจให้เป็นเทคโนโลยีที่ใช้งานได้จริง" },
+    intro: [
+      {
+        en: "I work where business strategy meets technology delivery. I take complex business needs and turn them into practical solutions, systems that scale, and results the organization can see.",
+        th: "ผมทำงานตรงจุดที่กลยุทธ์ธุรกิจมาเจอกับการส่งมอบเทคโนโลยี รับโจทย์ธุรกิจที่ซับซ้อนมาเปลี่ยนเป็นทางออกที่ใช้ได้จริง ระบบที่รองรับการเติบโต และผลลัพธ์ที่องค์กรเห็นได้",
       },
-      s2label: { en: "Cross-team Leadership", th: "Cross-team Leadership" },
-      s2desc: {
-        en: "Business & technical alignment",
-        th: "เชื่อมโยงธุรกิจกับเทคนิค",
+      {
+        en: "With 10 years across software development, system analysis, solution architecture, product ownership, and technical leadership, I cover the whole solution lifecycle: understanding the business challenge, shaping the solution, aligning the teams, and delivering the system into production.",
+        th: "ด้วยประสบการณ์ 10 ปีทั้งงานพัฒนาซอฟต์แวร์ วิเคราะห์ระบบ ออกแบบ Solution Architecture ดูแล Product และนำทีมเทคนิค ผมทำงานได้ครบทั้งวงจร ตั้งแต่ทำความเข้าใจโจทย์ธุรกิจ ออกแบบทางออก ทำให้ทีมเห็นตรงกัน ไปจนถึงส่งระบบขึ้น Production",
       },
-      s3label: { en: "Pre-Sales Consulting", th: "Pre-Sales Consulting" },
-      s3desc: {
-        en: "Client-facing solution design",
-        th: "ออกแบบ Solution ฝั่ง Client",
-      },
-    },
+    ],
+    lifecycle: [
+      { label: { en: "Understand", th: "เข้าใจโจทย์" }, desc: { en: "the business challenge", th: "ปัญหาของธุรกิจ" } },
+      { label: { en: "Shape", th: "ออกแบบ" }, desc: { en: "the solution", th: "ทางออกที่ใช้ได้จริง" } },
+      { label: { en: "Align", th: "ให้ทีมเห็นตรงกัน" }, desc: { en: "the teams", th: "ธุรกิจและทีมพัฒนา" } },
+      { label: { en: "Deliver", th: "ส่งมอบ" }, desc: { en: "into production", th: "ขึ้น Production" } },
+    ],
+    lifecycleLabel: { en: "How I work across the solution lifecycle", th: "วิธีที่ผมทำงานตลอดวงจรของ Solution" },
     ageLabel: { en: "Years Old", th: "อายุ" },
     languagesLabel: { en: "Languages", th: "ภาษา" },
     referencesLabel: { en: "Testimonials", th: "คำรับรอง" },
@@ -326,18 +318,50 @@ export const i18n = {
     specialties: { en: "Specialties", th: "ความเชี่ยวชาญ" },
     supervisor: { en: "Senior System Analyst @ TUC", th: "Senior System Analyst @ TUC" },
     cta: {
-      download: { en: "Download CV", th: "ดาวน์โหลด CV" },
-      projects: { en: "View My Work", th: "ดูผลงาน" },
-      contact: { en: "Let's Talk", th: "คุยกัน" },
+      download: { en: "Download Resume", th: "ดาวน์โหลดเรซูเม่" },
+      projects: { en: "Explore My Work", th: "ดูผลงาน" },
+      contact: { en: "Let's Connect", th: "คุยกัน" },
     },
     resumePreview: {
       title: { en: "Resume preview", th: "ตัวอย่างเรซูเม่" },
       openInNewTab: { en: "Open PDF in a new tab", th: "เปิด PDF ในแท็บใหม่" },
     },
   },
+  whatIBring: {
+    eyebrow: { en: "My Value", th: "My Value" },
+    title: { en: "What I Bring", th: "What I Bring" },
+    items: [
+      { title: { en: "Business Perspective", th: "Business Perspective" }, desc: { en: "Understanding business goals, processes, and opportunities.", th: "เข้าใจเป้าหมาย กระบวนการ และโอกาสทางธุรกิจ" } },
+      { title: { en: "Technology Perspective", th: "Technology Perspective" }, desc: { en: "Designing systems, architectures, data models, and integrations.", th: "ออกแบบระบบ Architecture, Data Model และการเชื่อมต่อระหว่างระบบ" } },
+      { title: { en: "Leadership Perspective", th: "Leadership Perspective" }, desc: { en: "Aligning stakeholders, guiding teams, and moving solutions toward delivery.", th: "ทำให้ Stakeholder เห็นตรงกัน นำทีม และพาทางออกไปจนถึงการส่งมอบ" } },
+    ],
+  },
+  businessValue: {
+    eyebrow: { en: "Approach", th: "Approach" },
+    title: { en: "How I Create Business Value", th: "How I Create Business Value" },
+    intro: {
+      en: "Everyone on a product team owns the product. I own it from the technology side, with hands-on Product Owner experience at True IDC.",
+      th: "ทุกคนในทีมเป็นเจ้าของ Product ร่วมกัน ผมเป็นเจ้าของจากฝั่งเทคโนโลยี และเคยทำหน้าที่ Product Owner จริงที่ True IDC",
+    },
+    steps: [
+      { title: { en: "Start from the business outcome", th: "เริ่มจากผลลัพธ์ทางธุรกิจ" }, desc: { en: "What has to change for the business, and how we'll know it worked.", th: "ธุรกิจต้องเปลี่ยนอะไร และเราจะรู้ได้อย่างไรว่าสำเร็จ" } },
+      { title: { en: "Shape the smallest solution that works", th: "ออกแบบทางออกที่เล็กที่สุดแต่ใช้ได้จริง" }, desc: { en: "Requirements, architecture, and data designed for that outcome, not for completeness.", th: "Requirement, Architecture และข้อมูล ออกแบบเพื่อผลลัพธ์นั้น ไม่ใช่เพื่อให้ครบทุกอย่าง" } },
+      { title: { en: "Keep business and engineering on the same page", th: "ให้ฝั่งธุรกิจกับทีมพัฒนาเข้าใจตรงกัน" }, desc: { en: "Specs, reviews, and decisions both sides can read.", th: "Spec, การ Review และการตัดสินใจที่ทั้งสองฝั่งอ่านแล้วเข้าใจ" } },
+      { title: { en: "Check the result after go-live", th: "ตรวจผลหลังขึ้นระบบจริง" }, desc: { en: "At True IDC, that meant 190+ of 200+ accounts billing correctly, up from none.", th: "ที่ True IDC ผลคือออกบิลได้ถูกต้องมากกว่า 190 จาก 200+ บัญชี จากเดิมที่ออกไม่ได้เลย" } },
+    ],
+  },
+  opportunities: {
+    eyebrow: { en: "Open to Work", th: "Open to Work" },
+    title: { en: "Career Opportunities", th: "Career Opportunities" },
+    subtitle: {
+      en: "The roles I'm looking for and the results I'd bring to each.",
+      th: "ตำแหน่งที่ผมมองหา และผลงานที่ผมนำไปได้ในแต่ละบทบาท",
+    },
+    details: { en: "See role details", th: "ดูรายละเอียดตำแหน่ง" },
+  },
   experience: {
-    eyebrow: { en: "Career Timeline", th: "ไทม์ไลน์อาชีพ" },
-    title: { en: "Work Experience", th: "ประสบการณ์การทำงาน" },
+    eyebrow: { en: "Career Journey", th: "Career Journey" },
+    title: { en: "Where I've Delivered", th: "Where I've Delivered" },
     active: { en: "Active", th: "ปัจจุบัน" },
     keyHighlight: { en: "Key contribution", th: "ผลงานเด่น" },
     contractor: { en: "Contractor", th: "Contractor" },
@@ -357,36 +381,36 @@ export const i18n = {
     billingCaption: { en: "Billing data accuracy across AWS, GCP and Huawei", th: "ความแม่นยำของข้อมูล Billing บน AWS, GCP และ Huawei" },
   },
   skills: {
-    eyebrow: { en: "Technical Arsenal", th: "ความสามารถด้านเทคนิค" },
-    title: { en: "Skills & Technologies", th: "ทักษะและเทคโนโลยี" },
+    eyebrow: { en: "Capabilities", th: "Capabilities" },
+    title: { en: "What I Work With", th: "What I Work With" },
     subtitle: {
       en: "A broad stack spanning enterprise architecture, cloud, backend, and AI tooling.",
       th: "ครอบคลุม Enterprise Architecture, Cloud, Backend และเครื่องมือ AI",
     },
     groups: {
       skills: {
-        title: { en: "Skills", th: "Skills" },
+        title: { en: "Analysis & Architecture", th: "Analysis & Architecture" },
         desc: { en: "How I design and shape systems", th: "แนวคิดและวิธีที่ผมใช้ออกแบบระบบ" },
       },
       stacks: {
-        title: { en: "Stacks", th: "Stacks" },
+        title: { en: "Development", th: "Development" },
         desc: { en: "Languages, frameworks and databases I build with", th: "ภาษา Framework และ Database ที่ผมใช้พัฒนา" },
       },
       technologies: {
-        title: { en: "Technologies", th: "Technologies" },
+        title: { en: "Cloud & Delivery", th: "Cloud & Delivery" },
         desc: { en: "Cloud, DevOps and the tools around delivery", th: "Cloud, DevOps และเครื่องมือที่ใช้ส่งมอบงาน" },
       },
       ai: {
-        title: { en: "AI", th: "AI" },
+        title: { en: "AI-assisted Work", th: "AI-assisted Work" },
         desc: { en: "AI tools and practices in my daily workflow", th: "เครื่องมือและแนวทาง AI ที่ผมใช้ในงานทุกวัน" },
       },
     },
     core: { en: "Core", th: "ถนัดที่สุด" },
-    softTitle: { en: "Soft Skills", th: "Soft Skills" },
+    softTitle: { en: "Leadership & Collaboration", th: "Leadership & Collaboration" },
   },
   certifications: {
-    eyebrow: { en: "Credentials", th: "คุณวุฒิ" },
-    title: { en: "Education & Languages", th: "การศึกษาและภาษา" },
+    eyebrow: { en: "Credentials", th: "Credentials" },
+    title: { en: "Education & Languages", th: "Education & Languages" },
     degreeLevel: { en: "Undergraduate Degree", th: "ปริญญาตรี" },
     subtitle: {
       en: "Academic foundation and communication capabilities.",
@@ -416,8 +440,8 @@ export const i18n = {
     },
   },
   testimonials: {
-    eyebrow: { en: "What They Say", th: "คำพูดจากคนรู้จัก" },
-    title: { en: "Testimonials", th: "คำรับรอง" },
+    eyebrow: { en: "Testimonials", th: "Testimonials" },
+    title: { en: "What People Say", th: "What People Say" },
     subtitle: {
       en: "Feedback from managers, colleagues, and stakeholders across three companies.",
       th: "ความคิดเห็นจากผู้จัดการ เพื่อนร่วมงาน และ Stakeholder จากสามบริษัท",
@@ -438,8 +462,8 @@ export const i18n = {
     },
   },
   github: {
-    eyebrow: { en: "Open Source", th: "Open Source" },
-    title: { en: "GitHub Showcase", th: "ผลงานบน GitHub" },
+    eyebrow: { en: "Open Work", th: "Open Work" },
+    title: { en: "Templates & Tools I Share", th: "Templates & Tools I Share" },
     subtitle: {
       en: "Selected repositories and personal projects available on GitHub.",
       th: "Repository ที่คัดสรรและโปรเจคส่วนตัวบน GitHub",
@@ -448,9 +472,9 @@ export const i18n = {
     samples: { en: "Selected spec samples", th: "ตัวอย่างเอกสารออกแบบระบบ" },
   },
   contact: {
-    eyebrow: { en: "Get in Touch", th: "ติดต่อ" },
-    title1: { en: "Let's Build Something", th: "มาสร้างสิ่งที่" },
-    title2: { en: "Great Together", th: "ยิ่งใหญ่ร่วมกัน" },
+    eyebrow: { en: "Let's Connect", th: "Let's Connect" },
+    title1: { en: "Get in", th: "Get in" },
+    title2: { en: "Touch", th: "Touch" },
     subtitle: {
       en: "Open to new projects, leadership roles, and consulting opportunities.",
       th: "พร้อมรับโปรเจคใหม่ บทบาทผู้นำ และโอกาสให้คำปรึกษา",

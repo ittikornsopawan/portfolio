@@ -3,6 +3,9 @@ import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import BackgroundMusicPlayer from '@/components/BackgroundMusicPlayer'
 import AboutQuote from '@/components/AboutQuote'
+import WhatIBring from '@/components/WhatIBring'
+import BusinessValue from '@/components/BusinessValue'
+import CareerOpportunities from '@/components/CareerOpportunities'
 import Experience from '@/components/Experience'
 import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
@@ -27,6 +30,10 @@ export default function Home() {
         <hr className="section-divider" />
         <AboutQuote />
         <hr className="section-divider" />
+        <WhatIBring />
+        <hr className="section-divider" />
+        <BusinessValue />
+        <hr className="section-divider" />
         <Experience />
         <hr className="section-divider" />
         <Projects />
@@ -38,6 +45,8 @@ export default function Home() {
         <Testimonials />
         <hr className="section-divider" />
         <Certifications />
+        <hr className="section-divider" />
+        <CareerOpportunities />
         <hr className="section-divider" />
         <CareerPath />
         <hr className="section-divider" />

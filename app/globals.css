@@ -1056,3 +1056,22 @@
 @media (prefers-reduced-motion: reduce) {
   .music-icon { transition: none; }
 }
+
+/* Typing caret after the hero role line */
+.role-caret {
+  display: inline-block;
+  width: 2px;
+  height: 0.9em;
+  margin-left: 3px;
+  vertical-align: -0.08em;
+  background: #8b5cf6;
+  animation: role-caret-blink 1s steps(1) infinite;
+}
+
+@keyframes role-caret-blink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-caret { display: none; }
+}

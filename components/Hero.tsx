@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, ArrowUpRight, Sparkles, Download, FileText, Layers, Users, Briefcase, X, CheckCircle2, MapPin } from './PixelIcon'
+import { ArrowRight, ArrowUpRight, Sparkles, Download, FileText, Users, X, CheckCircle2, MapPin, Target, Compass, Rocket } from './PixelIcon'
 import Image from 'next/image'
 import RevealWrapper from './RevealWrapper'
 import Fireworks from './Fireworks'
@@ -67,12 +67,6 @@ export default function Hero() {
     { num: '30d', labelKey: 'noticeLabel' },
   ] as const
 
-  const strengths = [
-    { Icon: Layers,   label: T.strengths.s1label[lang], desc: T.strengths.s1desc[lang] },
-    { Icon: Users,    label: T.strengths.s2label[lang], desc: T.strengths.s2desc[lang] },
-    { Icon: Briefcase,label: T.strengths.s3label[lang], desc: T.strengths.s3desc[lang] },
-  ]
-
   return (
     <section id="about" className="flex items-center pt-6 sm:pt-12 pb-8 sm:pb-12 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-8 items-stretch w-full">
@@ -106,72 +100,50 @@ export default function Hero() {
                   {T.name[lang]}
                 </p>
 
-                {/* Hero headline — hiring pitch */}
                 <h1 className="font-display font-extrabold leading-[1.08] tracking-tight mb-3">
                   <span className="block text-theme text-[clamp(1.8rem,4vw,2.8rem)]">
-                    {T.h1a[lang]}
+                    {T.headline[lang]}
                   </span>
-                  <span className="block gradient-text text-balance text-[clamp(1.15rem,1.8vw,1.6rem)] leading-[1.2]">
-                    {T.h1b[lang]}
-                  </span>
+                  <RoleTyper />
                 </h1>
               </div>
             </div>
 
-            {/* Description */}
-            <p className="text-[0.97rem] text-theme2 leading-[1.85] mb-8 max-w-[560px]">
-              {T.desc[lang]}
+            <p className="mb-4 font-display text-[1.1rem] font-bold leading-snug text-theme">
+              {T.tagline[lang]}
             </p>
+            {T.intro.map(p => (
+              <p key={p.en} className="mb-4 max-w-[600px] text-[0.97rem] leading-[1.85] text-theme2">
+                {p[lang]}
+              </p>
+            ))}
 
-            {/* 3 strength highlights */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-9">
-              {strengths.map(s => (
-                <div key={s.label} className="flex items-start gap-3 bg-[var(--surface2)] border border-[var(--border)] rounded-xl p-3.5">
-                  <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-violet-600/20 to-blue-500/20 border border-violet-500/20 flex items-center justify-center shrink-0 icon-box">
-                    <s.Icon size={14} className="text-violet-500 dark:text-violet-400" strokeWidth={2} />
-                  </div>
-                  <div>
-                    <div className="text-[0.75rem] font-bold text-theme leading-tight">{s.label}</div>
-                    <div className="text-[0.75rem] text-theme3 mt-0.5 leading-snug">{s.desc}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <Lifecycle lang={lang} />
 
             {/* CTAs */}
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-              <button
-                type="button"
-                onClick={openModal}
-                aria-haspopup="dialog"
-                aria-label={T.openToWork.viewDetails[lang]}
-                className="otw-shine otw-attract group relative inline-flex h-12 w-full items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-violet-700 via-fuchsia-600 to-blue-600 px-4 text-left text-white shadow-[0_8px_24px_rgba(124,58,237,0.36)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(124,58,237,0.48)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 sm:h-14 sm:w-[168px]"
+              <a
+                href="#projects"
+                className="otw-shine group relative inline-flex h-12 w-full items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r from-violet-700 via-fuchsia-600 to-blue-600 px-5 text-white shadow-[0_8px_24px_rgba(124,58,237,0.36)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(124,58,237,0.48)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 sm:h-14 sm:w-auto"
               >
-                <span className="text-center text-[0.95rem] font-extrabold">{T.openToWork.viewDetails[lang]}</span>
-                <ArrowUpRight size={17} className="ml-1 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </button>
+                <span className="text-[0.95rem] font-extrabold">{T.cta.projects[lang]}</span>
+                <ArrowUpRight size={17} className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
               <button
                 type="button"
                 onClick={openResumePreview}
                 aria-haspopup="dialog"
-                aria-label={T.resumePreview.title[lang]}
-                className="group inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-xl border border-violet-500/30 bg-violet-500/[0.06] px-4 text-[0.85rem] font-semibold text-violet-800 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/55 hover:bg-violet-500/[0.12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 sm:h-14 sm:w-[168px] dark:text-violet-200"
+                className="group inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-xl border border-violet-500/30 bg-violet-500/[0.06] px-5 text-[0.85rem] font-semibold text-violet-800 backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-500/55 hover:bg-violet-500/[0.12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 sm:h-14 sm:w-auto dark:text-violet-200"
               >
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-violet-500/10 transition-transform group-hover:translate-y-0.5">
                   <Download size={14} strokeWidth={2.5} />
                 </span>
                 {T.cta.download[lang]}
               </button>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 px-1 text-[0.82rem] font-medium text-theme3 sm:ml-1">
-                <a href="#projects" className="group inline-flex min-h-11 items-center gap-1.5 rounded-lg transition-colors hover:text-violet-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 dark:hover:text-violet-300">
-                  {T.cta.projects[lang]}
-                  <ArrowRight size={14} strokeWidth={2.5} className="transition-transform group-hover:translate-x-1" />
-                </a>
-                <a href="#contact" className="group inline-flex min-h-11 items-center gap-1.5 rounded-lg transition-colors hover:text-violet-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 dark:hover:text-violet-300">
-                  {T.cta.contact[lang]}
-                  <ArrowRight size={14} strokeWidth={2.5} className="transition-transform group-hover:translate-x-1" />
-                </a>
-              </div>
+              <a href="#contact" className="group inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg px-1 text-[0.85rem] font-semibold text-theme3 transition-colors hover:text-violet-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 sm:ml-1 dark:hover:text-violet-300">
+                {T.cta.contact[lang]}
+                <ArrowRight size={14} strokeWidth={2.5} className="transition-transform group-hover:translate-x-1" />
+              </a>
             </div>
           </div>
         </div>
@@ -616,5 +588,88 @@ export default function Hero() {
         </div>
       </dialog>
     </section>
+  )
+}
+
+const ROLES = ['Technical Product Owner', 'System Analyst', 'Solution Architect']
+
+const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/** Types each role in turn; screen readers and reduced-motion users get all three at once. */
+function RoleTyper() {
+  const [text, setText] = useState(ROLES[0])
+
+  useEffect(() => {
+    if (prefersReducedMotion()) {
+      setText(ROLES.join(' · '))
+      return
+    }
+    let role = 0
+    let chars = ROLES[0].length
+    let step = -1
+    let pause = 30
+    const id = window.setInterval(() => {
+      if (pause > 0) { pause--; return }
+      chars += step
+      if (chars === 0) {
+        role = (role + 1) % ROLES.length
+        step = 1
+      } else if (chars === ROLES[role].length) {
+        step = -1
+        pause = 30
+      }
+      setText(ROLES[role].slice(0, chars))
+    }, 55)
+    return () => window.clearInterval(id)
+  }, [])
+
+  return (
+    <span className="block min-h-[1.2em] gradient-text text-[clamp(1.15rem,1.8vw,1.6rem)] leading-[1.2]">
+      <span className="sr-only">{ROLES.join(', ')}</span>
+      <span aria-hidden="true">
+        {text}
+        <span className="role-caret" />
+      </span>
+    </span>
+  )
+}
+
+const LIFECYCLE_ICONS = [Target, Compass, Users, Rocket]
+
+/** Understand → Shape → Align → Deliver, lit one step at a time; all lit when motion is reduced. */
+function Lifecycle({ lang }: { lang: 'en' | 'th' }) {
+  const T = i18n.hero
+  const [active, setActive] = useState(0)
+
+  useEffect(() => {
+    if (prefersReducedMotion()) {
+      setActive(-1)
+      return
+    }
+    const id = window.setInterval(() => setActive(a => (a + 1) % T.lifecycle.length), 1800)
+    return () => window.clearInterval(id)
+  }, [T.lifecycle.length])
+
+  return (
+    <ol aria-label={T.lifecycleLabel[lang]} className="mb-8 mt-6 grid grid-cols-2 gap-2.5 xl:grid-cols-4">
+      {T.lifecycle.map((step, i) => {
+        const Icon = LIFECYCLE_ICONS[i]
+        const lit = active === -1 || active === i
+        return (
+          <li
+            key={step.label.en}
+            className={`lifecycle-step relative flex items-center gap-2.5 rounded-xl border p-3 transition-all duration-500 ${lit ? 'border-violet-500/45 bg-violet-500/[0.1] shadow-[0_6px_20px_rgba(124,58,237,0.18)]' : 'border-[var(--border)] bg-[var(--surface2)]'}`}
+          >
+            <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg transition-colors duration-500 ${lit ? 'bg-gradient-to-br from-violet-600 to-blue-500 text-white' : 'bg-violet-500/10 text-violet-600 dark:text-violet-300'}`}>
+              <Icon size={15} strokeWidth={2} aria-hidden="true" />
+            </span>
+            <span className="min-w-0">
+              <span className="block text-[0.78rem] font-bold leading-tight text-theme">{step.label[lang]}</span>
+              <span className="block text-[0.75rem] leading-snug text-theme3">{step.desc[lang]}</span>
+            </span>
+          </li>
+        )
+      })}
+    </ol>
   )
 }
