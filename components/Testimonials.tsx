@@ -1,7 +1,6 @@
 'use client'
 
-import { Star, MessageSquare } from './PixelIcon'
-import { useState } from 'react'
+import { MessageSquare } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
@@ -88,7 +87,6 @@ function Highlighted({ text, phrases }: { text: string; phrases: string[] }) {
 export default function Testimonials() {
   const { lang } = useLang()
   const T = i18n.testimonials
-  const [showAll, setShowAll] = useState(false)
 
   return (
     <section id="testimonials" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -108,7 +106,7 @@ export default function Testimonials() {
       {/* Star rating bar */}
       <RevealWrapper className="flex items-center justify-center gap-1.5 mb-12">
         {Array.from({ length: 5 }).map((_, i) => (
-          <Star key={i} size={20} className="text-amber-400 fill-amber-400" />
+          <SolidStar key={i} size={20} />
         ))}
         <span className="text-sm font-semibold text-theme2 ml-2">{T.references[lang]}</span>
       </RevealWrapper>
@@ -116,7 +114,7 @@ export default function Testimonials() {
       <p className="mb-5 text-center text-xs text-theme3">{T.originalQuote[lang]}</p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        {testimonials.slice(0, showAll ? testimonials.length : 3).map((t, i) => (
+        {testimonials.map((t, i) => (
           <RevealWrapper key={t.name} delay={i * 75} className={i === 4 ? 'md:col-span-2' : ''}>
             <div className={`testimonial-card glass-card group relative flex h-full flex-col gap-5 overflow-hidden p-5 sm:p-7 ${i === 4 ? 'md:p-9' : ''}`}>
               {/* Accent bar in the author's colour */}
@@ -132,7 +130,7 @@ export default function Testimonials() {
               <div className="flex items-center justify-between gap-3">
                 <div className="flex gap-1">
                   {Array.from({ length: 5 }).map((_, j) => (
-                    <Star key={j} size={14} className="text-amber-400 fill-amber-400 drop-shadow-[0_0_6px_rgba(251,191,36,0.45)]" />
+                    <SolidStar key={j} size={14} className="drop-shadow-[0_0_6px_rgba(251,191,36,0.45)]" />
                   ))}
                 </div>
                 <span className={`mr-14 rounded-full bg-gradient-to-r ${t.gradient} px-2.5 py-0.5 text-[0.75rem] font-bold uppercase tracking-wider text-white shadow-sm`}>
@@ -162,16 +160,18 @@ export default function Testimonials() {
           </RevealWrapper>
         ))}
       </div>
-      <div className="mt-6 text-center">
-        <button
-          type="button"
-          onClick={() => setShowAll(value => !value)}
-          aria-expanded={showAll}
-          className="min-h-11 rounded-full border border-violet-500/25 px-5 py-2 text-sm font-semibold text-violet-700 transition-colors hover:bg-violet-500/[0.08] dark:text-violet-300"
-        >
-          {showAll ? T.showLess[lang] : T.showAll[lang]}
-        </button>
-      </div>
     </section>
+  )
+}
+
+// Filled pixel star: [row, firstCol, lastCol] runs on a 12×11 grid. The outline glyph read as an empty rating.
+const STAR_ROWS = [[0, 5, 6], [1, 5, 6], [2, 4, 7], [3, 0, 11], [4, 1, 10], [5, 2, 9], [6, 3, 8], [7, 2, 9], [8, 2, 4], [8, 7, 9], [9, 1, 3], [9, 8, 10], [10, 1, 2], [10, 9, 10]]
+const STAR_PATH = STAR_ROWS.map(([y, a, b]) => `M${a} ${y}h${b - a + 1}v1h-${b - a + 1}z`).join('')
+
+function SolidStar({ size, className = '' }: { size: number; className?: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 12 11" aria-hidden="true" shapeRendering="crispEdges" className={`text-amber-400 ${className}`}>
+      <path d={STAR_PATH} fill="currentColor" />
+    </svg>
   )
 }

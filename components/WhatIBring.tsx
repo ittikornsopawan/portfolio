@@ -8,6 +8,7 @@ import { i18n } from '@/lib/i18n'
 
 const ICONS = [Briefcase, Layers, Users]
 
+/** Each perspective opens with a real number and where it came from, so it reads as proof, not a claim. */
 export default function WhatIBring() {
   const { lang } = useLang()
   const T = i18n.whatIBring
@@ -20,12 +21,26 @@ export default function WhatIBring() {
           const Icon = ICONS[i]
           return (
             <RevealWrapper key={item.title.en} delay={i * 80}>
-              <div className="glass-card h-full p-6">
-                <span className="icon-box mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 text-white shadow-[0_6px_16px_rgba(124,58,237,0.32)]">
-                  <Icon size={20} strokeWidth={2} aria-hidden="true" />
-                </span>
-                <h3 className="mb-2 font-display text-[1.1rem] font-bold text-theme">{item.title[lang]}</h3>
-                <p className="text-[0.92rem] leading-relaxed text-theme2">{item.desc[lang]}</p>
+              <div className="glass-card flex h-full flex-col p-6">
+                <div className="mb-5 flex items-center gap-3">
+                  <span className="icon-box flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-blue-500 text-white shadow-[0_6px_16px_rgba(124,58,237,0.32)]">
+                    <Icon size={18} strokeWidth={2} aria-hidden="true" />
+                  </span>
+                  <h3 className="font-display text-[1.05rem] font-bold text-theme">{item.title[lang]}</h3>
+                </div>
+
+                <div className="mb-5 rounded-2xl border border-violet-500/20 bg-violet-500/[0.06] p-4">
+                  <p className="font-display text-[2.4rem] font-extrabold leading-none gradient-text">{item.metric}</p>
+                  <p className="mt-2 text-[0.85rem] font-semibold leading-snug text-theme">{item.proof[lang]}</p>
+                  <p className="mt-1 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-700 dark:text-violet-300">{item.source}</p>
+                </div>
+
+                <p className="mb-5 text-[0.92rem] leading-relaxed text-theme2">{item.desc[lang]}</p>
+                <ul className="mt-auto flex flex-wrap gap-1.5">
+                  {item.chips.map(chip => (
+                    <li key={chip} className="tag-chip tag-chip--neutral">{chip}</li>
+                  ))}
+                </ul>
               </div>
             </RevealWrapper>
           )

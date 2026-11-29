@@ -1,6 +1,6 @@
 'use client'
 
-import { Cloud, Factory, ShoppingCart, FileCode2, Building2, Lock, FolderKanban, CheckCircle2 } from './PixelIcon'
+import { Cloud, Factory, ShoppingCart, FileCode2, Building2, Lock, FolderKanban, CheckCircle2, MapPin } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
@@ -25,7 +25,7 @@ const projects: Project[] = [
     impact: { en: 'Multi-Platform', th: 'หลายแพลตฟอร์ม' },
     name: { en: 'Manufacturing & Logistics System', th: 'ระบบการผลิตและโลจิสติกส์' },
     desc: { en: 'Led system design for manufacturing and logistics projects covering factory operations and distribution workflows. Designed architecture, database schemas, and API specifications.', th: 'นำการออกแบบระบบการผลิตและโลจิสติกส์ ครอบคลุมการปฏิบัติงานในโรงงานและกระบวนการกระจายสินค้า พร้อมออกแบบ Architecture, Database Schema และ API Spec' },
-    tags: ['System Architecture', 'Workflow Design', 'API Design', 'Pre-Sales'],
+    tags: ['System Architecture', 'Database Design', 'Workflow Design', 'API Design', 'Pre-Sales'],
   },
   {
     Icon: ShoppingCart,
@@ -42,7 +42,7 @@ const projects: Project[] = [
     impact: { en: 'DDD + Microservices', th: 'DDD + Microservices' },
     name: { en: 'Contract Renewal System', th: 'ระบบต่ออายุสัญญา' },
     desc: { en: 'Designed and delivered a contract renewal system with personalized promotion-based offers. Translated business requirements into API specs using DDD and microservices.', th: 'ออกแบบและส่งมอบระบบต่ออายุสัญญาพร้อมโปรโมชันเฉพาะบุคคล แปลงความต้องการธุรกิจเป็น API Spec ด้วย DDD และ Microservices' },
-    tags: ['DDD', 'Microservices', 'API Spec', 'Scrum', 'Event-Driven'],
+    tags: ['DDD', 'Microservices', 'Database Design', 'API Spec', 'Scrum', 'Event-Driven'],
   },
   {
     Icon: Building2,
@@ -50,7 +50,7 @@ const projects: Project[] = [
     impact: { en: 'Role-Based Workflow', th: 'Workflow ตามบทบาท' },
     name: { en: 'Approval Workflow', th: 'ระบบอนุมัติงาน' },
     desc: { en: 'Designed and implemented role-based approval workflows using K2 Black Pearl. Developed full-stack solutions using ASP.NET MVC and SQL Server.', th: 'ออกแบบและพัฒนา Approval Workflow ตามบทบาทผู้ใช้ด้วย K2 Black Pearl พร้อมพัฒนา Full-stack ด้วย ASP.NET MVC และ SQL Server' },
-    tags: ['ASP.NET MVC', 'SQL Server', 'K2 Black Pearl', 'Workflow Design'],
+    tags: ['ASP.NET MVC', 'SQL Server', 'Database Design', 'K2 Black Pearl', 'Workflow Design'],
   },
   {
     Icon: Lock,
@@ -58,7 +58,15 @@ const projects: Project[] = [
     impact: { en: 'Performance+', th: 'เพิ่มประสิทธิภาพ' },
     name: { en: 'Online Access Control System', th: 'ระบบควบคุมการเข้าใช้งานออนไลน์' },
     desc: { en: 'Built the asset module of an online access control system with .NET MVC, and introduced stored procedures that improved database performance.', th: 'พัฒนาโมดูล Asset ของระบบควบคุมการเข้าใช้งานออนไลน์ด้วย .NET MVC และริเริ่มใช้ Stored Procedure ที่ช่วยเพิ่ม Performance ของฐานข้อมูล' },
-    tags: ['.NET MVC', 'SQL Server', 'Stored Procedures', 'Waterfall'],
+    tags: ['.NET MVC', 'SQL Server', 'Database Design', 'Stored Procedures', 'Waterfall'],
+  },
+  {
+    Icon: MapPin,
+    accent: 'violet',
+    impact: { en: 'Cluster → Zone → Driver', th: 'Cluster → Zone → Driver' },
+    name: { en: 'Last-mile Dispatch System', th: 'ระบบ Dispatch งานส่ง Last-mile' },
+    desc: { en: 'Designed a last-mile dispatching system that assigns delivery jobs to drivers by cluster and zone, with zones mapped to Bangkok districts, and wrote the specifications for the developers.', th: 'ออกแบบระบบ Dispatch งานส่ง Last-mile ที่กระจายงานให้คนขับตาม Cluster และ Zone โดยแบ่ง Zone ตามเขตในกรุงเทพฯ และเขียน Specification ให้ทีมพัฒนา' },
+    tags: ['System Design', 'Logistics', 'Specification', 'Node.js', 'MongoDB'],
   },
 ]
 
@@ -213,7 +221,7 @@ function CaseStudy({ lang }: { lang: 'en' | 'th' }) {
                 {C.outcome[lang]}
               </p>
               <div className="mt-auto flex flex-wrap gap-1.5">
-                {['AWS', 'GCP', 'Huawei', 'ELT', 'Data Pipeline', 'Proof of Concept'].map(tag => (
+                {['AWS', 'GCP', 'Huawei', 'ELT', 'Data Pipeline', 'Database Design', 'Proof of Concept'].map(tag => (
                   <span key={tag} className="tag-chip tag-chip--neutral">{tag}</span>
                 ))}
               </div>
@@ -224,3 +232,4 @@ function CaseStudy({ lang }: { lang: 'en' | 'th' }) {
     </RevealWrapper>
   )
 }
+

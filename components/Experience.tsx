@@ -618,7 +618,8 @@ export default function Experience() {
                       <ChevronDown size={15} className={`transition-transform ${expanded[i] ? 'rotate-180' : ''}`} />
                     </button>
                   )}
-                  <ul aria-label="Stack" className="mt-4 flex flex-wrap gap-1.5 border-t border-[var(--border2)] pt-4">
+                  <p className="mt-4 border-t border-[var(--border2)] pt-4 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-theme3">Tech Stack</p>
+                  <ul aria-label="Tech Stack" className="mt-2 flex flex-wrap gap-1.5">
                     {exp.stack.map(item => (
                       <li key={item} className="tag-chip tag-chip--neutral">{item}</li>
                     ))}

@@ -13,6 +13,7 @@ import Certifications from '@/components/Certifications'
 import CareerPath from '@/components/CareerPath'
 import Testimonials from '@/components/Testimonials'
 import Personality from '@/components/Personality'
+import Mbti from '@/components/Mbti'
 import Hobbies from '@/components/Hobbies'
 import GitHubRepos from '@/components/GitHubRepos'
 import Contact from '@/components/Contact'
@@ -51,6 +52,8 @@ export default function Home() {
         <CareerPath />
         <hr className="section-divider" />
         <Personality />
+        <hr className="section-divider" />
+        <Mbti />
         <hr className="section-divider" />
         <Hobbies />
         <hr className="section-divider" />

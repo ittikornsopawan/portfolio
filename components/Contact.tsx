@@ -1,10 +1,11 @@
 'use client'
 
-import { Mail, Phone, Link2, MapPin, Clock, ArrowUpRight } from './PixelIcon'
+import { Mail, Phone, Link2, MapPin, Clock, ArrowUpRight, Download } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
+import { RESUME_PREVIEW_EVENT } from '@/lib/open-to-work'
 
 interface ContactLink { Icon: PixelIconComponent; key: keyof typeof i18n.contact.details; sub: keyof typeof i18n.contact.details | 'emailValue' | 'phoneValue' | 'linkedinValue'; href?: string }
 
@@ -111,6 +112,22 @@ export default function Contact() {
                     </Row>
                   )
                 })}
+                {/* Resume sits last, after availability; opens the same preview as the hero button */}
+                <button
+                  type="button"
+                  onClick={() => window.dispatchEvent(new Event(RESUME_PREVIEW_EVENT))}
+                  aria-haspopup="dialog"
+                  className="group flex items-center gap-4 rounded-xl border border-[var(--border2)] p-4 text-left transition-all duration-200 surface-2 hover:translate-x-1 hover:border-violet-500/40 hover:bg-violet-500/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
+                >
+                  <div className="icon-box flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-500/20 bg-gradient-to-br from-violet-600/15 to-blue-500/15 transition-all duration-200 group-hover:from-violet-600 group-hover:to-blue-500">
+                    <Download size={16} strokeWidth={2} className="text-violet-500 transition-colors group-hover:text-white dark:text-violet-400" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="text-xs font-semibold uppercase tracking-wider text-theme3">{T.resume[lang]}</div>
+                    <div className="mt-0.5 truncate text-sm font-semibold text-theme2 transition-colors group-hover:text-theme">{i18n.hero.cta.download[lang]}</div>
+                  </div>
+                  <ArrowUpRight size={18} className="shrink-0 text-theme3 opacity-0 transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-violet-500 group-hover:opacity-100" />
+                </button>
               </div>
             </div>
           </RevealWrapper>

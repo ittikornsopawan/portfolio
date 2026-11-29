@@ -7,7 +7,7 @@ import { i18n } from '@/lib/i18n'
 
 const ICONS = [Users, Target, Heart, MessageSquare]
 
-/** Working principles first; the MBTI type stays as a small badge. */
+/** Working principles; the INFP-T type has its own section right after. */
 export default function Personality() {
   const { lang } = useLang()
   const T = i18n.personality
@@ -24,13 +24,6 @@ export default function Personality() {
           <h2 className="font-display text-[clamp(1.4rem,2.2vw,1.8rem)] font-extrabold leading-tight tracking-tight text-theme">
             {T.title[lang]}
           </h2>
-        </div>
-        <div className="w-full sm:w-auto">
-          <span className="tag-chip tag-chip--highlight">
-            <span className="tag-chip-dot" aria-hidden="true" />
-            {T.mbti[lang]}
-          </span>
-          <p className="mt-1.5 text-[0.78rem] text-theme3">{T.mbtiNote[lang]}</p>
         </div>
       </RevealWrapper>
 

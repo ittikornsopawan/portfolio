@@ -65,9 +65,13 @@ export default function CareerPath() {
         </div>
       </RevealWrapper>
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+      {/* Timeline: a vertical rail on phones, a horizontal one on wide screens, one dot per phase */}
+      <ol className="relative grid grid-cols-1 gap-5 pl-9 lg:grid-cols-3 lg:pl-0 lg:pt-10">
+        <span aria-hidden="true" className="absolute bottom-6 left-[11px] top-6 w-0.5 rounded-full bg-gradient-to-b from-violet-600 via-blue-500 to-fuchsia-500 lg:bottom-auto lg:left-6 lg:right-6 lg:top-[11px] lg:h-0.5 lg:w-auto lg:bg-gradient-to-r" />
         {phases.map((phase, i) => (
-          <RevealWrapper key={phase.years} delay={i * 120}>
+          <li key={phase.years} className="relative">
+            <span aria-hidden="true" className={`absolute -left-9 top-6 z-10 h-6 w-6 rounded-full bg-gradient-to-br ${phase.gradient} ring-4 ring-[var(--surface)] lg:-top-10 lg:left-6`} />
+          <RevealWrapper delay={i * 120} className="h-full">
             <div className="glass-card flex h-full flex-col p-5 sm:p-6">
               <div className="mb-4 flex items-center justify-between gap-3">
                 <div className={`icon-box flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${phase.gradient} text-white`}>
@@ -91,8 +95,9 @@ export default function CareerPath() {
               </ul>
             </div>
           </RevealWrapper>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   )
 }

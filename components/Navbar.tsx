@@ -57,6 +57,7 @@ export default function Navbar() {
     { href: '#opportunities',  label: T.opportunities[lang] },
     { href: '#careerpath',     label: T.careerPath[lang]    , secondary: true },
     { href: '#personality',    label: T.personality[lang]   , secondary: true },
+    { href: '#mbti',           label: T.mbti[lang]          , secondary: true },
     { href: '#hobbies',        label: T.hobbies[lang]       , secondary: true },
     { href: '#contact',        label: T.contact[lang]       },
   ]

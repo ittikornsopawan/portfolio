@@ -8,6 +8,8 @@ import { i18n } from '@/lib/i18n'
 
 // Brand logos from devicon (pinned); items without one fall back to a lucide icon
 const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons'
+// AI brand logos devicon lacks (DeepSeek, Ollama), pinned like devicon
+const LOBEHUB = 'https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.40.0/icons'
 
 interface Tech {
   name: string
@@ -33,7 +35,7 @@ const practices: Tech[] = [
   { name: 'Microservices', core: true },
   { name: 'RESTful API Design', core: true },
   { name: 'Event-Driven Architecture' },
-  { name: 'Database Design' },
+  { name: 'Database Design', core: true },
   { name: 'Requirement Analysis' },
 ]
 
@@ -119,6 +121,9 @@ const groups: Group[] = [
           { name: 'Claude', logoSrc: '/ai/anthropic.svg', darkClass: 'dark:invert', core: true },
           { name: 'Codex', logoSrc: '/ai/openai.svg', darkClass: 'dark:invert', core: true },
           { name: 'Hermes Agent', logoSrc: '/ai/hermes.png' },
+          { name: 'ChatGPT', logoSrc: '/ai/openai.svg', darkClass: 'dark:invert' },
+          { name: 'DeepSeek', logoSrc: `${LOBEHUB}/deepseek-color.svg` },
+          { name: 'Ollama', logoSrc: `${LOBEHUB}/ollama.svg`, darkClass: 'dark:invert' },
         ],
       },
       {

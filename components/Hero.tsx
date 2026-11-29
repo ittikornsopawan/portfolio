@@ -7,7 +7,7 @@ import RevealWrapper from './RevealWrapper'
 import Fireworks from './Fireworks'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
-import { OPEN_TO_WORK_EVENT } from '@/lib/open-to-work'
+import { OPEN_TO_WORK_EVENT, RESUME_PREVIEW_EVENT } from '@/lib/open-to-work'
 
 const T = i18n.hero
 
@@ -51,7 +51,12 @@ export default function Hero() {
       setModalOpen(true)
     }
     window.addEventListener(OPEN_TO_WORK_EVENT, handleOpenToWorkRequest)
-    return () => window.removeEventListener(OPEN_TO_WORK_EVENT, handleOpenToWorkRequest)
+    // other sections (Contact) open the same resume preview
+    window.addEventListener(RESUME_PREVIEW_EVENT, openResumePreview)
+    return () => {
+      window.removeEventListener(OPEN_TO_WORK_EVENT, handleOpenToWorkRequest)
+      window.removeEventListener(RESUME_PREVIEW_EVENT, openResumePreview)
+    }
   }, [])
 
   useEffect(() => {
@@ -60,10 +65,10 @@ export default function Hero() {
 
   const stats = [
     { num: age?.toString() ?? '—', labelKey: 'ageLabel' },
-    { num: '2', labelKey: 'languagesLabel' },
+    { num: 'TH / EN', labelKey: 'languagesLabel' },
     { num: '5', labelKey: 'referencesLabel' },
     { num: '10', labelKey: 'yearsLabel' },
-    { num: '14', labelKey: 'companiesLabel' },
+    { num: '13', labelKey: 'teamLabel' },
     { num: '30d', labelKey: 'noticeLabel' },
   ] as const
 
@@ -326,7 +331,7 @@ export default function Hero() {
             <div className="mb-3 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
               {[
                 { value: '10', label: T.openToWork.facts.years[lang] },
-                { value: '14', label: T.openToWork.facts.companies[lang] },
+                { value: 'TH / EN', label: T.openToWork.facts.languages[lang] },
                 { value: T.openToWork.facts.levelValue[lang], label: T.openToWork.facts.level[lang] },
                 { value: T.openToWork.facts.noticeValue[lang], label: T.openToWork.facts.notice[lang] },
               ].map(f => (
