@@ -13,7 +13,7 @@ export const i18n = {
     education: { en: "Education", th: "การศึกษา" },
     careerPath: { en: "Career Path", th: "เส้นทางอาชีพ" },
     testimonials: { en: "Testimonials", th: "คำรับรอง" },
-    personality: { en: 'Personality', th: 'บุคลิกภาพ' },
+    personality: { en: 'How I Work', th: 'วิธีทำงาน' },
     hobbies: { en: 'Hobbies', th: 'งานอดิเรก' },
     github: { en: "GitHub", th: "GitHub" },
     businessValue: { en: "Approach", th: "แนวทาง" },
@@ -370,16 +370,42 @@ export const i18n = {
     showLess: { en: "Show less", th: "ย่อลง" },
   },
   projects: {
-    eyebrow: { en: "Selected Work", th: "ผลงานที่คัดสรร" },
-    title: { en: "Key Projects", th: "โปรเจคสำคัญ" },
+    eyebrow: { en: "Case Studies", th: "Case Studies" },
+    title: { en: "Problems I've Solved", th: "Problems I've Solved" },
     subtitle: {
-      en: "Real-world systems delivered across industries.",
-      th: "ระบบจริงที่ส่งมอบครอบคลุมหลายอุตสาหกรรม",
+      en: "One problem told in full, then more systems I've delivered.",
+      th: "เล่าเต็ม ๆ หนึ่งปัญหา ตามด้วยระบบอื่นที่ผมส่งมอบ",
     },
-    before: { en: "Before", th: "ก่อนปรับปรุง" },
-    after: { en: "After", th: "หลังปรับปรุง" },
-    billingCaption: { en: "Billing data accuracy across AWS, GCP and Huawei", th: "ความแม่นยำของข้อมูล Billing บน AWS, GCP และ Huawei" },
+    caseStudy: {
+      title: { en: "Making a billing system bill again", th: "ทำให้ระบบ Billing ออกบิลได้อีกครั้ง" },
+      context: { en: "True IDC (AriseIDC) · Senior System Analyst & Product Owner · 2–3 months", th: "True IDC (AriseIDC) · Senior System Analyst & Product Owner · 2–3 เดือน" },
+      problemLabel: { en: "Problem", th: "Problem" },
+      problem: {
+        en: "A multi-cloud billing system was already running, but its numbers couldn't be used for invoices: the calculation method and the data sources were wrong. None of the 200+ customer accounts could be billed from it.",
+        th: "มีระบบ Billing หลาย Cloud ใช้งานอยู่แล้ว แต่ตัวเลขเอาไปออก Invoice ไม่ได้ เพราะวิธีคำนวณและแหล่งข้อมูลผิด ลูกค้ามากกว่า 200 บัญชีออกบิลจากระบบนี้ไม่ได้เลย",
+      },
+      roleLabel: { en: "My Role", th: "My Role" },
+      role: {
+        en: "I traced how the numbers were calculated before they became invoices, then built a proof of concept on the correct data sources to show the figures came out right.",
+        th: "ไล่ดูวิธีคำนวณตัวเลขก่อนที่จะกลายเป็น Invoice แล้วทำ Proof of Concept ด้วยแหล่งข้อมูลที่ถูกต้อง เพื่อพิสูจน์ว่าได้ตัวเลขที่ถูก",
+      },
+      approachLabel: { en: "Approach", th: "Approach" },
+      approach: [
+        { en: "Picked the correct data sources.", th: "เลือกแหล่งข้อมูลที่ถูกต้อง" },
+        { en: "Built the data pipeline to load and transform data the way the proof of concept did.", th: "สร้าง Data Pipeline ให้ Load และ Transform ข้อมูลตามแบบที่ PoC พิสูจน์แล้ว" },
+        { en: "Verified the figures with stakeholders.", th: "ตรวจตัวเลขร่วมกับ Stakeholder" },
+      ],
+      outcomeLabel: { en: "Outcome", th: "Outcome" },
+      outcome: {
+        en: "Within 2–3 months, 190+ of 200+ accounts billed correctly, and billing data accuracy rose from near-zero to over 90%. The remaining accounts need a manual monthly setting, such as how much of a pooled discount a customer applies and to which products.",
+        th: "ภายใน 2–3 เดือน ออกบิลได้ถูกต้องมากกว่า 190 จาก 200+ บัญชี และความแม่นยำของข้อมูล Billing เพิ่มจากแทบเป็นศูนย์เป็นมากกว่า 90% ส่วนบัญชีที่เหลือต้องตั้งค่าเองทุกเดือน เช่น ลูกค้าจะใช้ส่วนลดจาก Pool เท่าไหร่ และกับ Product ไหน",
+      },
+      before: { en: "Before: 0 of 200+ accounts billable", th: "ก่อน: ออกบิลได้ 0 จาก 200+ บัญชี" },
+      after: { en: "After: 190+ of 200+ accounts billable", th: "หลัง: ออกบิลได้ 190+ จาก 200+ บัญชี" },
+    },
+    moreTitle: { en: "More Projects", th: "More Projects" },
   },
+
   skills: {
     eyebrow: { en: "Capabilities", th: "Capabilities" },
     title: { en: "What I Work With", th: "What I Work With" },
@@ -432,13 +458,16 @@ export const i18n = {
     },
   },
   careerPath: {
-    eyebrow: { en: "Vision", th: "วิสัยทัศน์" },
-    title: { en: "Career Path", th: "เส้นทางอาชีพ" },
+    eyebrow: { en: "Professional Vision", th: "Professional Vision" },
+    title: { en: "Where I'm Heading", th: "Where I'm Heading" },
     subtitle: {
-      en: "A clear roadmap from Architecture Owner toward enterprise technology leadership.",
-      th: "แผนที่ชัดเจนจาก Architecture Owner สู่ผู้นำด้านเทคโนโลยีระดับองค์กร",
+      en: "Five years going deep as a specialist, then five years running the function.",
+      th: "ห้าปีแรกลงลึกในสาย Specialist อีกห้าปีถัดไปขึ้นไปบริหารทั้งสายงาน",
     },
+    specialist: { en: "Specialist", th: "Specialist" },
+    management: { en: "Management", th: "Management" },
   },
+
   testimonials: {
     eyebrow: { en: "Testimonials", th: "Testimonials" },
     title: { en: "What People Say", th: "What People Say" },
@@ -491,31 +520,18 @@ export const i18n = {
     },
   },
   personality: {
-    eyebrow:  { en: 'Personality',           th: 'บุคลิกภาพ'         },
-    title:    { en: 'INFP-T · The Mediator', th: 'INFP-T · ผู้ไกล่เกลี่ย' },
-    subtitle: {
-      en: 'Driven by values, empathy, and a genuine desire to make a meaningful difference.',
-      th: 'ขับเคลื่อนด้วยค่านิยม ความเห็นอกเห็นใจ และความปรารถนาที่จะสร้างความแตกต่างอย่างแท้จริง',
-    },
-    type:     { en: 'MBTI Personality Type', th: 'ประเภทบุคลิกภาพ MBTI' },
-    mediator: { en: 'The Mediator',          th: 'ผู้ไกล่เกลี่ย'       },
-    desc: {
-      en: 'INFPs are driven by deeply held values and a genuine desire to make a positive difference. As a Turbulent Mediator, I bring thoughtfulness, creativity, and strong empathy to every team and project — always seeking meaningful impact over surface results.',
-      th: 'INFP ขับเคลื่อนด้วยค่านิยมที่ยึดมั่นและความปรารถนาที่จะสร้างความแตกต่างที่ดี ในฐานะ Turbulent Mediator ผมนำความคิดรอบคอบ ความคิดสร้างสรรค์ และ Empathy สูงมาสู่ทุกทีมและโปรเจค โดยมุ่งสู่ผลลัพธ์ที่มีความหมายเสมอ',
-    },
-    traits: {
-      empathetic:    { en: 'Empathetic',    th: 'เข้าอกเข้าใจ'   },
-      empatheticDesc:{ en: 'Deeply values the feelings and needs of those around them.', th: 'ใส่ใจความรู้สึกและความต้องการของคนรอบข้างอย่างลึกซึ้ง' },
-      idealistic:    { en: 'Idealistic',    th: 'มีอุดมการณ์'     },
-      idealisticDesc:{ en: 'Driven by a personal vision and desire to make things better.', th: 'ขับเคลื่อนด้วยวิสัยทัศน์และความต้องการที่จะทำให้สิ่งต่าง ๆ ดีขึ้น' },
-      principled:    { en: 'Principled',    th: 'มีหลักการ'       },
-      principledDesc:{ en: 'Makes decisions guided by strong personal values and ethics.', th: 'ตัดสินใจโดยยึดค่านิยมและจริยธรรมส่วนตัวที่แข็งแกร่ง' },
-      collaborative: { en: 'Collaborative', th: 'ทำงานร่วมกัน'    },
-      collaborativeDesc: { en: 'Thrives when working toward a shared goal with a team.', th: 'เติบโตได้ดีเมื่อทำงานมุ่งสู่เป้าหมายร่วมกับทีม' },
-      adaptive:      { en: 'Adaptive',      th: 'ปรับตัวได้'      },
-      adaptiveDesc:  { en: 'Open to growth, feedback, and new ways of thinking.', th: 'เปิดรับการเติบโต ความคิดเห็น และแนวทางใหม่ ๆ' },
-    },
+    title: { en: "How I Work", th: "How I Work" },
+    subtitle: { en: "Working Philosophy", th: "Working Philosophy" },
+    mbti: { en: "INFP-T · The Mediator", th: "INFP-T · The Mediator" },
+    mbtiNote: { en: "Values-driven and empathetic: I listen before I design.", th: "ยึดคุณค่าและเข้าใจคนอื่น ผมฟังก่อนแล้วค่อยออกแบบ" },
+    principles: [
+      { title: { en: "Everyone owns the product", th: "ทุกคนเป็นเจ้าของ Product" }, desc: { en: "Product decisions aren't only the Product Owner's job. I own mine from the technology side.", th: "การตัดสินใจเรื่อง Product ไม่ใช่หน้าที่ของ PO คนเดียว ผมรับผิดชอบส่วนของผมจากฝั่งเทคโนโลยี" } },
+      { title: { en: "Start from the business outcome", th: "เริ่มจากผลลัพธ์ทางธุรกิจ" }, desc: { en: "I ask what should change for the business before I design anything.", th: "ก่อนออกแบบอะไร ผมถามก่อนว่าธุรกิจควรเปลี่ยนไปอย่างไร" } },
+      { title: { en: "Make a difference that improves the organization", th: "สร้างความเปลี่ยนแปลงที่ทำให้องค์กรดีขึ้น" }, desc: { en: "Doing my part isn't enough. The work should leave the organization better.", th: "แค่ทำส่วนของตัวเองให้เสร็จยังไม่พอ งานควรทำให้องค์กรดีขึ้นจริง" } },
+      { title: { en: "Listen first", th: "ฟังก่อน" }, desc: { en: "I listen to users, teams, and stakeholders before proposing a solution.", th: "ผมฟังผู้ใช้ ทีม และ Stakeholder ก่อนเสนอทางออก" } },
+    ],
   },
+
   footer: {
     name: { en: "Ittikorn (Aof) Sopawan", th: "อิทธิกร (อ๊อฟ) โสภาวรรณ" },
   },

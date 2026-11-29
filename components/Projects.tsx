@@ -1,6 +1,6 @@
 'use client'
 
-import { Cloud, Factory, ShoppingCart, FileCode2, Building2, Lock, FolderKanban } from './PixelIcon'
+import { Cloud, Factory, ShoppingCart, FileCode2, Building2, Lock, FolderKanban, CheckCircle2 } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
@@ -19,15 +19,6 @@ interface Project {
 }
 
 const projects: Project[] = [
-  {
-    Icon: Cloud,
-    accent: 'blue',
-    impact: { en: '90%+ Accuracy', th: 'ความแม่นยำ 90%+' },
-    metric: { value: '90%+', label: { en: 'billing data accuracy, up from near-zero', th: 'ความแม่นยำของข้อมูล Billing จากเกือบ 0%' } },
-    name: { en: 'Multi-Cloud Billing ELT Platform', th: 'แพลตฟอร์ม ELT สำหรับ Billing หลาย Cloud' },
-    desc: { en: 'Designed ELT pipelines across AWS, GCP, and Huawei for unified billing insights. Improved billing data accuracy from near-zero to over 90% through workflow redesign and validation logic.', th: 'ออกแบบ ELT Pipeline บน AWS, GCP และ Huawei เพื่อรวมข้อมูล Billing พร้อมปรับ Workflow และ Validation จนเพิ่มความแม่นยำจากเกือบ 0% เป็นมากกว่า 90%' },
-    tags: ['AWS', 'GCP', 'Huawei', 'ELT', 'Database Design', 'API Spec'],
-  },
   {
     Icon: Factory,
     accent: 'violet',
@@ -102,17 +93,19 @@ export default function Projects() {
         </p>
       </RevealWrapper>
 
+      <CaseStudy lang={lang} />
+
+      <RevealWrapper>
+        <h3 className="mb-5 mt-12 font-display text-[1.3rem] font-bold text-theme">{T.moreTitle[lang]}</h3>
+      </RevealWrapper>
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-        {projects.map((p, i) => {
-          // the first project is the strongest proof: give it a 2×2 tile on wide screens
-          const featured = i === 0
-          return (
-          <RevealWrapper key={p.name.en} delay={i * 65} className={`flex ${featured ? 'xl:col-span-2 xl:row-span-2' : ''}`}>
+        {projects.map((p, i) => (
+          <RevealWrapper key={p.name.en} delay={i * 65} className="flex">
             <div className="glass-card flex flex-col w-full overflow-hidden group">
               {/* Top gradient bar */}
               <div className={`h-0.5 bg-gradient-to-r ${accentIcon[p.accent]}`} />
 
-              <div className={`flex flex-1 flex-col ${featured ? 'p-6 sm:p-8' : 'p-6'}`}>
+              <div className="flex flex-1 flex-col p-6">
                 {/* Icon + impact */}
                 <div className="flex items-start justify-between mb-4">
                   <div
@@ -131,58 +124,103 @@ export default function Projects() {
 
                 {p.metric && (
                   <div className="mb-4">
-                    <div className={`font-display font-extrabold leading-none gradient-text ${featured ? 'text-[clamp(3rem,6vw,4.5rem)]' : 'text-[2.4rem]'}`}>
-                      {p.metric.value}
-                    </div>
+                    <div className="font-display text-[2.4rem] font-extrabold leading-none gradient-text">{p.metric.value}</div>
                     <div className="mt-1 text-[0.8rem] font-medium text-theme2">{p.metric.label[lang]}</div>
                   </div>
                 )}
 
-                {/* Title */}
-                <h3 className={`font-display font-bold text-theme mb-1 group-hover:gradient-text transition-all duration-200 ${featured ? 'text-[1.35rem]' : 'text-[1rem]'}`}>
+                <h4 className="mb-1 font-display text-[1rem] font-bold text-theme transition-all duration-200 group-hover:gradient-text">
                   {p.name[lang]}
-                </h3>
-                {/* Desc */}
-                <p className={`text-theme2 leading-relaxed mb-5 ${featured ? 'text-[0.98rem] max-w-xl' : 'flex-1 text-[0.875rem]'}`}>{p.desc[lang]}</p>
+                </h4>
+                <p className="mb-5 flex-1 text-[0.875rem] leading-relaxed text-theme2">{p.desc[lang]}</p>
 
-                {/* Featured tile: before/after of its headline number fills the extra height */}
-                {featured && (
-                  <div className="mb-6 flex flex-1 flex-col justify-center gap-4 rounded-2xl border border-[var(--border2)] bg-[var(--surface2)] p-5">
-                    {[
-                      { label: T.before[lang], value: '≈ 0%', pct: 3, bar: 'bg-[var(--border)]' },
-                      { label: T.after[lang], value: '90%+', pct: 92, bar: 'bg-gradient-to-r from-violet-600 to-blue-500' },
-                    ].map(row => (
-                      <div key={row.label}>
-                        <div className="mb-1.5 flex items-baseline justify-between text-[0.8rem]">
-                          <span className="font-semibold text-theme2">{row.label}</span>
-                          <span className="font-display font-bold text-theme">{row.value}</span>
-                        </div>
-                        <div className="h-2.5 overflow-hidden rounded-full surface-3">
-                          <div className={`h-full rounded-full ${row.bar}`} style={{ width: `${row.pct}%` }} />
-                        </div>
-                      </div>
-                    ))}
-                    <p className="text-[0.75rem] text-theme3">{T.billingCaption[lang]}</p>
-                  </div>
-                )}
-
-                {/* Tags */}
                 <div className="flex flex-wrap gap-1.5">
                   {p.tags.map(tag => (
-                    <span
-                      key={tag}
-                      className="tag-chip tag-chip--neutral"
-                    >
-                      {tag}
-                    </span>
+                    <span key={tag} className="tag-chip tag-chip--neutral">{tag}</span>
                   ))}
                 </div>
               </div>
             </div>
           </RevealWrapper>
-          )
-        })}
+        ))}
       </div>
     </section>
+  )
+}
+
+/** The True IDC billing story told as Problem → My Role → Approach → Outcome. */
+function CaseStudy({ lang }: { lang: 'en' | 'th' }) {
+  const C = i18n.projects.caseStudy
+  const label = 'mb-2 text-[0.75rem] font-bold uppercase tracking-[1.5px] text-violet-700 dark:text-violet-300'
+
+  return (
+    <RevealWrapper>
+      <article className="glass-card overflow-hidden">
+        <div className="h-0.5 bg-gradient-to-r from-blue-600 to-violet-500" />
+        <div className="p-6 sm:p-8">
+          <div className="mb-6 flex items-start gap-4">
+            <div className="icon-box flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-blue-500" style={{ boxShadow: accentGlow.blue }}>
+              <Cloud size={22} className="text-white" strokeWidth={2} />
+            </div>
+            <div>
+              <h3 className="font-display text-[1.4rem] font-bold leading-tight text-theme">{C.title[lang]}</h3>
+              <p className="mt-1 text-[0.82rem] text-theme3">{C.context[lang]}</p>
+            </div>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            <div className="space-y-5">
+              <div>
+                <p className={label}>{C.problemLabel[lang]}</p>
+                <p className="text-[0.92rem] leading-relaxed text-theme2">{C.problem[lang]}</p>
+              </div>
+              <div>
+                <p className={label}>{C.roleLabel[lang]}</p>
+                <p className="text-[0.92rem] leading-relaxed text-theme2">{C.role[lang]}</p>
+              </div>
+              <div>
+                <p className={label}>{C.approachLabel[lang]}</p>
+                <ol className="space-y-2">
+                  {C.approach.map((step, i) => (
+                    <li key={step.en} className="flex items-start gap-3 text-[0.92rem] leading-relaxed text-theme2">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-500/15 text-[0.75rem] font-bold text-violet-700 dark:text-violet-300">{i + 1}</span>
+                      {step[lang]}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-5 rounded-2xl border border-[var(--border2)] bg-[var(--surface2)] p-5">
+              <div>
+                <p className={label}>{C.outcomeLabel[lang]}</p>
+                <div className="font-display text-[clamp(2.6rem,5vw,3.6rem)] font-extrabold leading-none gradient-text">190+ / 200+</div>
+                <p className="mt-1 text-[0.85rem] font-medium text-theme2">{C.after[lang].split(': ')[1]}</p>
+              </div>
+              {[
+                { text: C.before[lang], pct: 1, bar: 'bg-[var(--border)]' },
+                { text: C.after[lang], pct: 95, bar: 'bg-gradient-to-r from-violet-600 to-blue-500' },
+              ].map(row => (
+                <div key={row.text}>
+                  <div className="mb-1.5 text-[0.8rem] font-semibold text-theme2">{row.text}</div>
+                  <div className="h-2.5 overflow-hidden rounded-full surface-3">
+                    <div className={`h-full rounded-full ${row.bar}`} style={{ width: `${row.pct}%` }} />
+                  </div>
+                </div>
+              ))}
+              <p className="flex items-start gap-2 text-[0.85rem] leading-relaxed text-theme2">
+                <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-violet-600 dark:text-violet-300" aria-hidden="true" />
+                {C.outcome[lang]}
+              </p>
+              <div className="mt-auto flex flex-wrap gap-1.5">
+                {['AWS', 'GCP', 'Huawei', 'ELT', 'Data Pipeline', 'Proof of Concept'].map(tag => (
+                  <span key={tag} className="tag-chip tag-chip--neutral">{tag}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </RevealWrapper>
   )
 }
