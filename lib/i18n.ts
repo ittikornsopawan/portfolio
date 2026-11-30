@@ -8,7 +8,7 @@ export const i18n = {
     closeMenu: { en: "Close menu", th: "ปิดเมนู" },
     about: { en: "About", th: "เกี่ยวกับ" },
     experience: { en: "Experience", th: "ประสบการณ์" },
-    projects: { en: "Projects", th: "โปรเจค" },
+    projects: { en: "Projects", th: "โปรเจกต์" },
     skills: { en: "Skills", th: "ทักษะ" },
     education: { en: "Education", th: "การศึกษา" },
     careerPath: { en: "Career Path", th: "เส้นทางอาชีพ" },
@@ -37,14 +37,14 @@ export const i18n = {
         ["Technical Product Owner", true],
         [" ให้ Enterprise Product กำหนด Product Requirement และออกแบบ Solution ร่วมกับทีมธุรกิจ ทีมพัฒนา และทีม QA มีความเชี่ยวชาญด้าน System Design, API, Database และ ", false],
         ["Microservices Architecture", true], [" พร้อม", false],
-        ["ประสบการณ์ลงมือทำ RAG", true], [" ตั้งแต่ Proof of Concept ให้ลูกค้าที่ Socket9 ไปจนถึงโปรเจกต์ Agent ด้วย LangGraph ครับ", false],
+        ["ประสบการณ์ลงมือทำ RAG", true], [" ตั้งแต่ Proof of Concept ให้ลูกค้าที่ Socket9 ไปจนถึงโปรเจกต์ Agent ด้วย LangGraph", false],
       ],
     },
     motto: {
       label: { en: "My Motto", th: "คติประจำใจ" },
       quote: {
-        en: "I believe work isn't just about doing my part — it's about making a difference that truly improves the organization.",
-        th: "ผมเชื่อว่างานที่ดีไม่ใช่แค่ทำหน้าที่ของตัวเอง แต่คือการสร้างความเปลี่ยนแปลงที่ทำให้องค์กรดีขึ้นอย่างแท้จริง",
+        en: "I believe good work has to leave the organization better off. Doing my own part is only the starting point.",
+        th: "ผมเชื่อว่างานที่ดีต้องทำให้องค์กรดีขึ้น การทำหน้าที่ของตัวเองให้ครบเป็นแค่จุดเริ่มต้น",
       },
     },
     by: { en: "Ittikorn (Aof) Sopawan", th: "อิทธิกร (อ๊อฟ) โสภาวรรณ" },
@@ -54,40 +54,40 @@ export const i18n = {
     eyebrow: { en: "Beyond Work", th: "Beyond Work" },
     title: { en: "Life Outside the Desk", th: "Life Outside the Desk" },
     subtitle: {
-      en: "What I do outside of work.",
-      th: "สิ่งที่ผมชอบทำนอกเวลางานครับ",
+      en: "Anime, football, dogs, food, family and games.",
+      th: "อนิเมะ ฟุตบอล น้องหมา อาหาร ครอบครัว และเกม",
     },
     items: [
       {
         icon: "tv",
         title: { en: "Anime & Manhwa", th: "อนิเมะและมังฮวา" },
-        desc: { en: "I enjoy unwinding with Japanese anime, and I'm always happy to talk about a good manhwa.", th: "ผมชอบผ่อนคลายด้วยการดูอนิเมะญี่ปุ่น และยินดีมากครับถ้าได้คุยเรื่องมังฮวาเรื่องโปรด" },
+        desc: { en: "I enjoy unwinding with Japanese anime, and I'm always happy to talk about a good manhwa.", th: "ผมชอบผ่อนคลายด้วยการดูอนิเมะญี่ปุ่น และยินดีมากถ้าได้คุยเรื่องมังฮวาที่ชอบ" },
         tagsLabel: { en: "Manhwa favorites", th: "มังฮวาเรื่องโปรด" },
         tags: ["Mercenary Enrollment", "Solo Leveling", "Omniscient Reader"],
       },
       {
         icon: "sport",
         title: { en: "Football & Basketball", th: "ฟุตบอลและบาสเกตบอล" },
-        desc: { en: "I'm a proud Liverpool FC supporter, and I love getting out to play football and basketball.", th: "ผมเป็นแฟนลิเวอร์พูล และชอบออกไปเล่นฟุตบอลกับบาสเกตบอลเพื่อขยับร่างกายและพบปะเพื่อน ๆ ครับ" },
+        desc: { en: "I'm a proud Liverpool FC supporter, and I love getting out to play football and basketball.", th: "ผมเป็นแฟนลิเวอร์พูล และชอบออกไปเล่นฟุตบอลกับบาสเกตบอล" },
         tagsLabel: { en: "Team", th: "ทีมที่เชียร์" },
         tags: ["Liverpool FC"],
       },
       {
         icon: "paw",
         title: { en: "Dogs & Cats", th: "น้องหมาและน้องแมว" },
-        desc: { en: "I'm a dog lover at heart, and I have a soft spot for cats as well.", th: "ผมรักน้องหมาเป็นพิเศษ และก็เอ็นดูน้องแมวไม่แพ้กันครับ" },
+        desc: { en: "I'm a dog lover at heart, and I have a soft spot for cats as well.", th: "ผมรักน้องหมาเป็นพิเศษ และเอ็นดูน้องแมวด้วย" },
       },
       {
         icon: "food",
         title: { en: "Food & Drink", th: "อาหารและเครื่องดื่ม" },
-        desc: { en: "I enjoy discovering good food. I don't drink beer or alcohol, but I'm always up for a nice meal together.", th: "ผมชอบตามหาร้านอร่อย ๆ แม้จะไม่ดื่มเบียร์หรือแอลกอฮอล์ แต่ยินดีร่วมโต๊ะทานข้าวด้วยกันเสมอครับ" },
+        desc: { en: "I enjoy discovering good food. I don't drink beer or alcohol, but I'm always up for a nice meal together.", th: "ผมชอบตามหาร้านอร่อย ๆ แม้จะไม่ดื่มเบียร์หรือแอลกอฮอล์ แต่ยินดีร่วมโต๊ะทานข้าวด้วยกันเสมอ" },
       },
       {
         icon: "heart",
         title: { en: "Family", th: "ครอบครัว" },
         desc: {
           en: "My family means a lot to me, and I like spending time with them.",
-          th: "ครอบครัวมีความหมายกับผมมากครับ และผมชอบใช้เวลาอยู่กับพวกเขา",
+          th: "ครอบครัวมีความหมายกับผมมาก และผมชอบใช้เวลาอยู่กับพวกเขา",
         },
         highlight: true,
       },
@@ -96,7 +96,7 @@ export const i18n = {
         title: { en: "Gamer Life", th: "ชีวิตเกมเมอร์" },
         desc: {
           en: "Games are my favorite way to unwind. I like the strategy and the teamwork.",
-          th: "เกมคือวิธีพักผ่อนที่ผมชอบที่สุดครับ ผมสนุกกับการวางแผนและการเล่นเป็นทีม",
+          th: "เกมคือวิธีพักผ่อนที่ผมชอบที่สุด ผมสนุกกับการวางแผนและการเล่นเป็นทีม",
         },
         highlight: true,
       },
@@ -121,21 +121,21 @@ export const i18n = {
     openToWork: {
       badge: { en: "Open to Work", th: "Open to Work" },
       viewDetails: { en: "View Roles", th: "ดูตำแหน่งงาน" },
-      title: { en: "Open to the right opportunity", th: "พร้อมรับโอกาสที่ใช่" },
+      title: { en: "Open to the right opportunity", th: "เปิดรับโอกาสที่เหมาะสม" },
       pitch: {
         en: "A system analyst and solution architect who turns business goals into systems that ship, with 10 years in tech (7 as a System Analyst, 3 as a developer) across enterprise, e-commerce, logistics and cloud.",
-        th: "System Analyst และ Solution Architect ที่เปลี่ยนเป้าหมายธุรกิจให้เป็นระบบที่ใช้งานได้จริง ประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) ใน Enterprise, E-Commerce, Logistics และ Cloud",
+        th: "System Analyst และ Solution Architect ที่เปลี่ยนเป้าหมายธุรกิจให้เป็นระบบที่ส่งมอบได้ ประสบการณ์ 10 ปี (System Analyst 7 ปี และ Developer 3 ปี) ใน Enterprise, E-Commerce, Logistics และ Cloud",
       },
       rolesTitle: { en: "Roles I'm looking for", th: "ตำแหน่งที่มองหา" },
       cultureTitle: { en: "We're a great match if you…", th: "เราเหมาะกันถ้าคุณ…" },
       culture: [
         {
-          en: "Value people who stay focused and deliver under pressure.",
-          th: "ให้คุณค่ากับคนที่ทำงานภายใต้แรงกดดันได้ โดยยังโฟกัสกับการส่งมอบงาน",
+          en: "Value people who stay focused and get things done under pressure.",
+          th: "เห็นคุณค่าของคนที่ยังโฟกัสและส่งงานได้แม้อยู่ใต้แรงกดดัน",
         },
         {
           en: "Encourage ideas beyond anyone's formal role when they can improve the work.",
-          th: "เปิดพื้นที่ให้ทุกคนเสนอไอเดียเกินขอบเขตหน้าที่ หากช่วยพัฒนางาน",
+          th: "ให้ทุกคนเสนอไอเดียได้แม้เกินขอบเขตหน้าที่ ถ้าช่วยให้งานดีขึ้น",
         },
       ],
       lookingFor: { en: "Looking for", th: "กำลังมองหา" },
@@ -145,11 +145,11 @@ export const i18n = {
           name: "Technical Product Owner",
           tagline: {
             en: "Turn business strategy into a product roadmap teams can ship",
-            th: "เปลี่ยน Business Strategy ให้เป็น Product Roadmap ที่ทีมส่งมอบได้จริง",
+            th: "เปลี่ยน Business Strategy ให้เป็น Product Roadmap ที่ทีมส่งมอบได้",
           },
           why: {
             en: "I've worked on both sides, writing specs as an SA and running Scrum for delivery teams, so the roadmap I own is one engineering can build.",
-            th: "ผมเคยอยู่ทั้งฝั่งเขียน Spec ในฐานะ SA และฝั่งนำ Scrum ให้ทีม Delivery เลยวาง Roadmap ที่ทีม Engineering ทำได้จริง",
+            th: "ผมเคยอยู่ทั้งฝั่งเขียน Spec ในฐานะ SA และฝั่งนำ Scrum ให้ทีม Delivery เลยวาง Roadmap ที่ทีม Engineering ทำตามได้",
           },
           metrics: [
             { value: "Scrum", label: { en: "Led full ceremonies at True (X10)", th: "นำ Scrum ครบทุก Ceremony ที่ True (X10)" } },
@@ -157,9 +157,9 @@ export const i18n = {
             { value: "10 yrs", label: { en: "From developer to supervisor", th: "จาก Developer สู่ Supervisor" } },
           ],
           evidence: [
-            { company: "True Corporation (X10)", text: { en: "Delivered a contract-renewal product with personalized promotions; ran grooming, planning, sprint and review across business, dev and QA.", th: "ส่งมอบระบบต่ออายุสัญญาพร้อมโปรโมชันเฉพาะบุคคล นำ Grooming, Planning, Sprint และ Review ร่วมกับ Business, Dev และ QA" } },
+            { company: "True Corporation (X10)", text: { en: "Shipped a contract-renewal product with personalized promotions; ran grooming, planning, sprint and review across business, dev and QA.", th: "ส่งมอบระบบต่ออายุสัญญาพร้อมโปรโมชันเฉพาะบุคคล นำ Grooming, Planning, Sprint และ Review ร่วมกับ Business, Dev และ QA" } },
             { company: "Buzzebees", text: { en: "Optimized core workflows and upgraded legacy .NET Framework to .NET for an e-commerce platform.", th: "ปรับ Core Workflow และอัปเกรด .NET Framework เป็น .NET ให้แพลตฟอร์ม E-Commerce" } },
-            { company: "Socket9", text: { en: "Shaped key features with clients in pre-sales, then carried them through to delivery.", th: "กำหนด Key Features ร่วมกับลูกค้าตั้งแต่ Pre-sales และพาไปจนถึง Delivery" } },
+            { company: "Socket9", text: { en: "Shaped the main features with clients in pre-sales, then carried them through to delivery.", th: "กำหนด Key Features ร่วมกับลูกค้าตั้งแต่ Pre-sales และพาไปจนถึง Delivery" } },
           ],
           toolkit: ["Scrum", "Backlog Prioritization", "User Story", "Roadmap", "Stakeholder Alignment", "API Product"],
           plan: [
@@ -212,11 +212,11 @@ export const i18n = {
           name: "Solution Architect",
           tagline: {
             en: "Find and evaluate new solutions, from concept to production",
-            th: "ค้นหาและประเมิน Solution ใหม่ๆ ตั้งแต่ Concept จนถึง Production",
+            th: "ค้นหาและประเมิน Solution ใหม่ ๆ ตั้งแต่ Concept จนถึง Production",
           },
           why: {
             en: "I design architecture with the delivery team in mind, from multi-cloud data pipelines to DDD microservices, and I can present it to clients too.",
-            th: "ผมออกแบบ Architecture โดยคิดถึงทีมที่ต้อง Delivery จริง ตั้งแต่ Multi-cloud Data Pipeline ไปจนถึง DDD Microservices และนำเสนอให้ลูกค้าเข้าใจได้",
+            th: "ผมออกแบบ Architecture โดยคิดถึงทีมที่ต้อง Delivery ตั้งแต่ Multi-cloud Data Pipeline ไปจนถึง DDD Microservices และนำเสนอให้ลูกค้าเข้าใจได้",
           },
           metrics: [
             { value: "3 Clouds", label: { en: "AWS · GCP · Huawei pipelines", th: "Pipeline บน AWS · GCP · Huawei" } },
@@ -225,17 +225,17 @@ export const i18n = {
           ],
           evidence: [
             { company: "True IDC (AriseIDC)", text: { en: "Designed multi-cloud ELT pipelines for unified billing insights across AWS, GCP and Huawei.", th: "ออกแบบ Multi-cloud ELT Pipeline เพื่อรวม Billing Insight จาก AWS, GCP และ Huawei" } },
-            { company: "Socket9", text: { en: "Led system design for manufacturing and logistics — factory operations to distribution — and presented solutions in pre-sales.", th: "นำการออกแบบระบบ Manufacturing และ Logistics ตั้งแต่ Factory Operation ถึง Distribution และนำเสนอ Solution ในงาน Pre-sales" } },
+            { company: "Socket9", text: { en: "Led system design for manufacturing and logistics, from factory operations to distribution, and presented solutions in pre-sales.", th: "นำการออกแบบระบบ Manufacturing และ Logistics ตั้งแต่ Factory Operation ถึง Distribution และนำเสนอ Solution ในงาน Pre-sales" } },
             { company: "True Corporation (X10)", text: { en: "Defined API ownership and data mapping across services using DDD and microservices.", th: "กำหนด API Ownership และ Data Mapping ระหว่าง Service ด้วย DDD และ Microservices" } },
           ],
           toolkit: ["DDD", "Event-Driven", "Microservices", "Cloud Architecture", ".NET", "C4 Model"],
           plan: [
-            { en: "Week 1–4: map the current architecture, risks and tech debt", th: "สัปดาห์ 1–4: ทำ Map ของ Architecture ปัจจุบัน ความเสี่ยง และ Tech Debt" },
+            { en: "Week 1–4: map the current architecture, risks and tech debt", th: "สัปดาห์ 1–4: ทำแผนผัง Architecture ปัจจุบัน ความเสี่ยง และ Tech Debt" },
             { en: "Month 2: propose a target architecture and a phased roadmap", th: "เดือนที่ 2: เสนอ Target Architecture และ Roadmap แบบเป็น Phase" },
-            { en: "Month 3: prove it with a first slice in production", th: "เดือนที่ 3: พิสูจน์ด้วย Slice แรกที่ขึ้น Production จริง" },
+            { en: "Month 3: prove it with a first slice in production", th: "เดือนที่ 3: พิสูจน์ด้วยส่วนแรกที่ขึ้น Production" },
           ],
           focus: [
-            { title: "Explore New Solutions", desc: { en: "Research and evaluate new solutions and technologies for the organization", th: "ค้นหาและประเมิน Solution/Technology ใหม่ๆ เพื่อพัฒนาองค์กร" } },
+            { title: "Explore New Solutions", desc: { en: "Research and evaluate new solutions and technologies for the organization", th: "ค้นหาและประเมิน Solution/Technology ใหม่ ๆ เพื่อพัฒนาองค์กร" } },
             { title: "Microservices / EDA / DDD", desc: { en: "Design microservices and event-driven systems with DDD", th: "ออกแบบระบบแบบ Microservices และ Event-Driven ด้วย DDD" } },
             { title: "Pre-sales Solution", desc: { en: "Shape solutions with clients and present proposals", th: "ออกแบบ Solution ร่วมกับลูกค้าและนำเสนอ Proposal" } },
           ],
@@ -247,7 +247,7 @@ export const i18n = {
       ],
       tabLabels: {
         focus: { en: "What I'll focus on", th: "สิ่งที่ผมจะทำให้" },
-        proof: { en: "Proof from real work", th: "ผลงานจริงที่พิสูจน์แล้ว" },
+        proof: { en: "Proof from real work", th: "หลักฐานจากงานที่ทำมา" },
         toolkit: { en: "Toolkit", th: "เครื่องมือที่ใช้" },
         plan: { en: "My first 90 days", th: "90 วันแรกของผม" },
       },
@@ -256,7 +256,7 @@ export const i18n = {
         { title: "Hybrid", desc: { en: "e.g. 2 days office / 3 days online", th: "เช่น เข้า Office 2 วัน / Online 3 วัน" } },
         { title: "Remote", desc: { en: "Open to fully remote", th: "ทำงาน Remote ได้" } },
       ],
-      fitTitle: { en: "Where I can add value", th: "บริบทที่ผมช่วยสร้างคุณค่าได้" },
+      fitTitle: { en: "Where I can help", th: "งานที่ผมช่วยได้" },
       fit: {
         en: [
           "Are building or modernizing an enterprise platform",
@@ -270,7 +270,7 @@ export const i18n = {
           "ต้องการคนที่สื่อสารได้ทั้งฝั่งธุรกิจและเทคนิค",
           "ทำงานในโดเมนซับซ้อน เช่น E-Commerce, Logistics หรือ Cloud",
           "กำลังขยับไปสู่ DDD, Event-Driven หรือ Microservices",
-          "ต้องการคนนำออกแบบ Solution ที่คุยกับลูกค้าได้",
+          "ต้องการคนที่ลงมือออกแบบ Solution และคุยกับลูกค้าเองได้",
         ],
       },
       facts: {
@@ -282,8 +282,8 @@ export const i18n = {
       },
       location: { en: "Based in Thailand", th: "อยู่ที่ประเทศไทย" },
       packageNote: {
-        en: "Package discussed based on role & scope",
-        th: "แพ็กเกจพิจารณาตามตำแหน่งและขอบเขตงาน",
+        en: "Package depends on role and scope",
+        th: "แพ็กเกจขึ้นอยู่กับตำแหน่งและขอบเขตงาน",
       },
       contact: { en: "Discuss role & package", th: "สอบถามตำแหน่งและแพ็กเกจ" },
       call: { en: "Call me", th: "โทรหาผม" },
@@ -291,20 +291,20 @@ export const i18n = {
     },
     name: { en: "Ittikorn (Aof) Sopawan", th: "อิทธิกร (อ๊อฟ) โสภาวรรณ" },
     headline: { en: "Business & Technology Solution Leader", th: "Business & Technology Solution Leader" },
-    tagline: { en: "From business need to system in production.", th: "จากโจทย์ธุรกิจสู่ระบบที่ใช้งานจริงบน Production" },
+    tagline: { en: "From business need to system in production.", th: "จากโจทย์ธุรกิจสู่ระบบบน Production" },
     intro: [
       {
-        en: "I work where business strategy meets technology delivery, turning complex business needs into solutions that work and results the organization can see.",
-        th: "ผมทำงานตรงจุดที่กลยุทธ์ธุรกิจมาเจอกับการส่งมอบเทคโนโลยี รับโจทย์ธุรกิจที่ซับซ้อนมาเปลี่ยนเป็นทางออกที่ใช้ได้จริง และผลลัพธ์ที่องค์กรเห็นได้",
+        en: "I connect business strategy with technology delivery, turning complex business needs into solutions that work and results the organization can see.",
+        th: "ผมทำงานเชื่อมกลยุทธ์ธุรกิจกับการส่งมอบเทคโนโลยี รับโจทย์ธุรกิจที่ซับซ้อนมาเปลี่ยนเป็นทางออกที่ใช้ได้ และผลลัพธ์ที่องค์กรเห็นได้",
       },
       {
-        en: "With 10 years across software development, system analysis, solution architecture, product ownership, and technical leadership, I work across the whole solution lifecycle.",
+        en: "With 10 years in software development, system analysis, solution architecture, product ownership, and technical leadership, I cover the whole solution lifecycle.",
         th: "ด้วยประสบการณ์ 10 ปีทั้งงานพัฒนาซอฟต์แวร์ วิเคราะห์ระบบ ออกแบบ Solution Architecture ดูแล Product และนำทีมเทคนิค ผมทำงานได้ครบทั้งวงจรของ Solution",
       },
     ],
     lifecycle: [
       { label: { en: "Understand", th: "เข้าใจโจทย์" }, desc: { en: "the business challenge", th: "ปัญหาของธุรกิจ" } },
-      { label: { en: "Shape", th: "ออกแบบ" }, desc: { en: "the solution", th: "ทางออกที่ใช้ได้จริง" } },
+      { label: { en: "Shape", th: "ออกแบบ" }, desc: { en: "the solution", th: "ทางออกที่ใช้ได้" } },
       { label: { en: "Align", th: "ให้ทีมเห็นตรงกัน" }, desc: { en: "the teams", th: "ธุรกิจและทีมพัฒนา" } },
       { label: { en: "Deliver", th: "ส่งมอบ" }, desc: { en: "into production", th: "ขึ้น Production" } },
     ],
@@ -347,7 +347,7 @@ export const i18n = {
       },
       {
         title: { en: "Leadership Perspective", th: "Leadership Perspective" },
-        desc: { en: "Aligning stakeholders, guiding teams, and moving solutions toward delivery.", th: "ทำให้ Stakeholder เห็นตรงกัน นำทีม และพาทางออกไปจนถึงการส่งมอบ" },
+        desc: { en: "Getting stakeholders aligned and guiding teams until the solution ships.", th: "ทำให้ Stakeholder เห็นตรงกัน และนำทีมจนทางออกขึ้นระบบได้" },
         metric: "13 · 10+",
         proof: { en: "people led across more than 10 projects", th: "คนในทีมที่ผมดูแล ในมากกว่า 10 โปรเจกต์" },
         source: "Socket9",
@@ -359,10 +359,10 @@ export const i18n = {
     eyebrow: { en: "Approach", th: "Approach" },
     title: { en: "How I Create Business Value", th: "How I Create Business Value" },
     intro: {
-      en: "Everyone on a product team owns the product. I own it from the technology side, with hands-on Product Owner experience at True IDC.",
-      th: "ทุกคนในทีมเป็นเจ้าของ Product ร่วมกัน ผมเป็นเจ้าของจากฝั่งเทคโนโลยี และเคยทำหน้าที่ Product Owner จริงที่ True IDC",
+      en: "I own the product from the technology side, with hands-on Product Owner experience at True IDC.",
+      th: "ผมเป็นเจ้าของ Product จากฝั่งเทคโนโลยี และเคยลงมือทำหน้าที่ Product Owner ที่ True IDC",
     },
-    exampleLabel: { en: "One real example, start to finish: the True IDC billing fix", th: "ตัวอย่างจริงตั้งแต่ต้นจนจบ: การแก้ระบบ Billing ที่ True IDC" },
+    exampleLabel: { en: "One example, start to finish: the True IDC billing fix", th: "ตัวอย่างตั้งแต่ต้นจนจบ: การแก้ระบบ Billing ที่ True IDC" },
     steps: [
       {
         title: { en: "Start from the business outcome", th: "เริ่มจากผลลัพธ์ทางธุรกิจ" },
@@ -371,8 +371,8 @@ export const i18n = {
         chips: ["Requirements", "BPMN"],
       },
       {
-        title: { en: "Shape the smallest solution that works", th: "ออกแบบทางออกที่เล็กที่สุดแต่ใช้ได้จริง" },
-        desc: { en: "Requirements, architecture, and data designed for that outcome, not for completeness.", th: "Requirement, Architecture และข้อมูล ออกแบบเพื่อผลลัพธ์นั้น ไม่ใช่เพื่อให้ครบทุกอย่าง" },
+        title: { en: "Shape the smallest solution that works", th: "ออกแบบทางออกที่เล็กที่สุดเท่าที่ยังใช้ได้" },
+        desc: { en: "Requirements, architecture, and data designed around that outcome.", th: "Requirement, Architecture และข้อมูล ออกแบบเพื่อผลลัพธ์นั้นโดยเฉพาะ" },
         example: { en: "Proved the numbers with a proof of concept before building the pipeline.", th: "พิสูจน์ตัวเลขด้วย PoC ก่อนสร้าง Pipeline จริง" },
         chips: ["Proof of Concept", "ERD", "Data Pipeline"],
       },
@@ -384,7 +384,7 @@ export const i18n = {
       },
       {
         title: { en: "Check the result after go-live", th: "ตรวจผลหลังขึ้นระบบจริง" },
-        desc: { en: "Measure whether the business outcome actually happened.", th: "วัดว่าผลลัพธ์ทางธุรกิจเกิดขึ้นจริงหรือไม่" },
+        desc: { en: "Measure whether the business outcome happened.", th: "วัดว่าผลลัพธ์ทางธุรกิจเกิดขึ้นจริงหรือไม่" },
         example: { en: "190+ of 200+ accounts now bill correctly, up from none.", th: "ออกบิลได้ถูกต้องมากกว่า 190 จาก 200+ บัญชี จากเดิมที่ออกไม่ได้เลย" },
         chips: ["UAT", "Stakeholder Sign-off"],
       },
@@ -413,7 +413,7 @@ export const i18n = {
     eyebrow: { en: "Case Studies", th: "Case Studies" },
     title: { en: "Problems I've Solved", th: "Problems I've Solved" },
     subtitle: {
-      en: "One problem told in full, then more systems I've delivered.",
+      en: "One problem told in full, then more systems I've shipped.",
       th: "เล่าเต็ม ๆ หนึ่งปัญหา ตามด้วยระบบอื่นที่ผมส่งมอบ",
     },
     caseStudy: {
@@ -450,8 +450,8 @@ export const i18n = {
     eyebrow: { en: "Capabilities", th: "Capabilities" },
     title: { en: "What I Work With", th: "What I Work With" },
     subtitle: {
-      en: "Architecture, backend, cloud, and AI tools I use in my work.",
-      th: "ครอบคลุม Enterprise Architecture, Cloud, Backend และเครื่องมือ AI",
+      en: "Architecture, backend, cloud, and AI tools.",
+      th: "Architecture, Backend, Cloud และเครื่องมือ AI",
     },
     groups: {
       skills: {
@@ -479,8 +479,8 @@ export const i18n = {
     title: { en: "Education & Languages", th: "Education & Languages" },
     degreeLevel: { en: "Undergraduate Degree", th: "ปริญญาตรี" },
     subtitle: {
-      en: "My degree and the languages I work in.",
-      th: "วุฒิการศึกษาและภาษาที่ใช้ทำงาน",
+      en: "A computer engineering degree, and Thai and English at work.",
+      th: "ปริญญาวิศวกรรมคอมพิวเตอร์ และภาษาไทยกับอังกฤษที่ใช้ทำงาน",
     },
     edLabel: { en: "Education", th: "การศึกษา" },
     degree: { en: "Bachelor of Science in Computer Engineering", th: "วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์" },
@@ -494,7 +494,7 @@ export const i18n = {
     nextStatus: { en: "Next up", th: "เป้าหมายถัดไป" },
     nextDesc: {
       en: "Planned next, to back the AI work I already do every day.",
-      th: "วางแผนสอบเป็นลำดับถัดไป เพื่อรับรองงาน AI ที่ผมใช้อยู่ทุกวัน",
+      th: "วางแผนสอบเป็นลำดับถัดไป เพื่อยืนยันทักษะ AI ที่ผมใช้อยู่ทุกวัน",
     },
   },
   careerPath: {
@@ -533,7 +533,7 @@ export const i18n = {
     title: { en: "Templates & Tools I Share", th: "Templates & Tools I Share" },
     subtitle: {
       en: "Selected repositories and personal projects available on GitHub.",
-      th: "Repository ที่คัดสรรและโปรเจคส่วนตัวบน GitHub",
+      th: "Repository ที่คัดสรรและโปรเจกต์ส่วนตัวบน GitHub",
     },
     public: { en: "Public", th: "สาธารณะ" },
     samples: { en: "Selected spec samples", th: "ตัวอย่างเอกสารออกแบบระบบ" },
@@ -560,9 +560,9 @@ export const i18n = {
   },
   personality: {
     title: { en: "How I Work", th: "How I Work" },
-    subtitle: { en: "Working Philosophy", th: "Working Philosophy" },
+    subtitle: { en: "Working principles", th: "Working principles" },
     principles: [
-      { title: { en: "Everyone owns the product", th: "ทุกคนเป็นเจ้าของ Product" }, desc: { en: "Product decisions aren't only the Product Owner's job. I own mine from the technology side.", th: "การตัดสินใจเรื่อง Product ไม่ใช่หน้าที่ของ PO คนเดียว ผมรับผิดชอบส่วนของผมจากฝั่งเทคโนโลยี" } },
+      { title: { en: "Everyone owns the product", th: "ทุกคนเป็นเจ้าของ Product" }, desc: { en: "Product decisions belong to the whole team, and I own the technology side of them.", th: "การตัดสินใจเรื่อง Product เป็นของทั้งทีม ผมรับผิดชอบฝั่งเทคโนโลยี" } },
       { title: { en: "Start from the business outcome", th: "เริ่มจากผลลัพธ์ทางธุรกิจ" }, desc: { en: "I ask what should change for the business before I design anything.", th: "ก่อนออกแบบอะไร ผมถามก่อนว่าธุรกิจควรเปลี่ยนไปอย่างไร" } },
       { title: { en: "Listen first", th: "ฟังก่อน" }, desc: { en: "I listen to users, teams, and stakeholders before proposing a solution.", th: "ผมฟังผู้ใช้ ทีม และ Stakeholder ก่อนเสนอทางออก" } },
     ],
@@ -576,8 +576,8 @@ export const i18n = {
     type:     { en: 'MBTI Personality Type', th: 'ประเภทบุคลิกภาพ MBTI' },
     mediator: { en: 'The Mediator',          th: 'ผู้ไกล่เกลี่ย'       },
     desc: {
-      en: 'INFP-T. I care why the work matters, I listen before I decide, and I work best toward a shared goal.',
-      th: 'INFP-T ผมใส่ใจว่างานนี้สำคัญเพราะอะไร ฟังก่อนตัดสินใจ และทำงานได้ดีที่สุดเมื่อมีเป้าหมายร่วมกัน',
+      en: 'INFP-T. I care why the work matters and I listen before I decide. I work best toward a shared goal.',
+      th: 'INFP-T ผมใส่ใจว่างานนี้สำคัญเพราะอะไรและฟังก่อนตัดสินใจ ผมทำงานได้ดีที่สุดเมื่อมีเป้าหมายร่วมกัน',
     },
     traits: {
       empathetic:    { en: 'Empathetic',    th: 'เข้าอกเข้าใจ'   },
