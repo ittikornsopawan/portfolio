@@ -64,7 +64,7 @@ const experiences: Experience[] = [
     Icon: ShieldCheck,
     role: 'System Analyst, Supervisor',
     company: 'Socket9',
-    period: 'Dec 2024 – Jun 2026',
+    period: 'Dec 2024 – Jul 2026',
     stack: ['Agile (Scrum)', 'Microservices', 'REST APIs', '.NET (C#)', 'Python', 'React', 'Angular', 'Flutter', 'React Native', 'PostgreSQL', 'MySQL', 'AWS', 'Git', 'CI/CD', 'Claude', 'Codex', 'Docker', 'Kubernetes (k8s)'],
     current: false,
     keyNote: {
