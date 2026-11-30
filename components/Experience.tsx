@@ -7,6 +7,7 @@ import SectionHeading from './SectionHeading'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
+import { useMounted } from '@/lib/use-mounted'
 
 interface Experience {
   Icon: PixelIconComponent
@@ -517,6 +518,7 @@ export default function Experience() {
   const { lang } = useLang()
   const T = i18n.experience
   const [expanded, setExpanded] = useState<Record<number, boolean>>({})
+  const mounted = useMounted()
 
   return (
     <section id="experience" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -553,8 +555,8 @@ export default function Experience() {
                     </div>
                     <div className="flex items-center gap-2 flex-wrap min-w-0 sm:max-w-[55%] sm:justify-end">
                       <span className="tag-chip tag-chip--neutral">{exp.period}</span>
-                      {/* "Present" counts to today, so the server-rendered month may differ */}
-                      <span className="tag-chip tag-chip--neutral" suppressHydrationWarning>
+                      {/* "Present" counts to today; the static HTML holds the build month until hydration */}
+                      <span key={mounted ? 'client' : 'server'} className="tag-chip tag-chip--neutral" suppressHydrationWarning>
                         <Clock size={12} aria-hidden="true" />
                         {duration(exp.period, lang)}
                       </span>

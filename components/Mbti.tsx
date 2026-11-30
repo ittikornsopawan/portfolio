@@ -43,7 +43,7 @@ export default function Mbti() {
             <div className="relative flex flex-col justify-end border-b border-[var(--border2)] lg:border-b-0 lg:border-r">
               <Image
                 src="/mediator-desktop.svg"
-                alt="INFP-T The Mediator illustration"
+                alt={T.imageAlt[lang]}
                 width={900}
                 height={350}
                 className="h-auto w-full lg:h-full lg:object-cover lg:object-[30%_50%]"

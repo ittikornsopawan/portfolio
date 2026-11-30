@@ -6,13 +6,16 @@ import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 import { RESUME_PREVIEW_EVENT } from '@/lib/open-to-work'
+import { PHONE } from '@/lib/contact'
 
-interface ContactLink { Icon: PixelIconComponent; key: keyof typeof i18n.contact.details; sub: keyof typeof i18n.contact.details | 'emailValue' | 'phoneValue' | 'linkedinValue'; href?: string }
+type Details = keyof typeof i18n.contact.details
+// the second line is either a literal value or a translated detail
+type ContactLink = { Icon: PixelIconComponent; key: Details; href?: string } & ({ value: string } | { sub: Details })
 
 const contactLinks: ContactLink[] = [
-  { Icon: Mail,   key: 'email',        sub: 'emailValue',    href: 'mailto:ittikorn.sopawan@gmail.com' },
-  { Icon: Phone,  key: 'phone',        sub: 'phoneValue',    href: 'tel:+66991161274' },
-  { Icon: Link2,  key: 'linkedin',     sub: 'linkedinValue', href: 'https://linkedin.com/in/ittikorn-sopawan' },
+  { Icon: Mail,   key: 'email',        value: 'ittikorn.sopawan@gmail.com',       href: 'mailto:ittikorn.sopawan@gmail.com' },
+  { Icon: Phone,  key: 'phone',        value: PHONE.label,                        href: PHONE.href },
+  { Icon: Link2,  key: 'linkedin',     value: 'linkedin.com/in/ittikorn-sopawan', href: 'https://linkedin.com/in/ittikorn-sopawan' },
   { Icon: MapPin, key: 'location',     sub: 'thailand' },
   { Icon: Clock,  key: 'availability', sub: 'noticePeriod' },
 ]
@@ -56,10 +59,7 @@ export default function Contact() {
                 {contactLinks.map((link, i) => {
                   const primary = i === 0
                   const availability = link.key === 'availability'
-                  const sub = link.sub === 'emailValue' ? 'ittikorn.sopawan@gmail.com'
-                    : link.sub === 'phoneValue' ? '+66 99 116 1274'
-                    : link.sub === 'linkedinValue' ? 'linkedin.com/in/ittikorn-sopawan'
-                    : T.details[link.sub][lang]
+                  const sub = 'value' in link ? link.value : T.details[link.sub][lang]
                   const Row = link.href ? 'a' : 'div'
                   return (
                     <Row

@@ -5,6 +5,7 @@ import Image from 'next/image'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 import { OPEN_TO_WORK_EVENT } from '@/lib/open-to-work'
+import { PHONE } from '@/lib/contact'
 import { ArrowUp, Briefcase, Pause, Phone, Play } from './PixelIcon'
 
 const VOLUME = 0.05
@@ -271,9 +272,9 @@ export default function BackgroundMusicPlayer() {
           </span>
         </button>
         <a
-          href="tel:+66991161274"
-          aria-label={`${heroT.openToWork.call[lang]}: +66 99 116 1274`}
-          title={`${heroT.openToWork.call[lang]}: +66 99 116 1274`}
+          href={PHONE.href}
+          aria-label={`${heroT.openToWork.call[lang]}: ${PHONE.label}`}
+          title={`${heroT.openToWork.call[lang]}: ${PHONE.label}`}
           className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-emerald-300/70 bg-gradient-to-br from-emerald-600 to-teal-500 text-white shadow-[0_5px_18px_rgba(16,185,129,0.34)] transition hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 active:scale-95 dark:border-emerald-300/40"
         >
           <Phone size={21} aria-hidden="true" />

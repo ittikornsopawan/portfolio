@@ -102,16 +102,11 @@ export const i18n = {
       },
     ],
   },
-  scrollHint: { en: "Scroll for more", th: "เลื่อนดูต่อ" },
   scrollToTop: { en: "Back to top", th: "กลับขึ้นด้านบน" },
   musicPlayer: {
     play: { en: "Play background music", th: "เล่นเพลงพื้นหลัง" },
     pause: { en: "Pause background music", th: "หยุดเพลงพื้นหลัง" },
     autoplayBlocked: { en: "Click to start music", th: "คลิกเพื่อเริ่มเล่นเพลง" },
-    promptTitle: { en: "This site has background music", th: "เว็บนี้มีเพลงประกอบ" },
-    promptBody: { en: "Your browser paused it. Play it?", th: "เบราว์เซอร์หยุดเสียงไว้ เปิดเพลงฟังระหว่างดูเว็บไหม?" },
-    promptAccept: { en: "Play music", th: "เปิดเพลง" },
-    promptDismiss: { en: "Not now", th: "ไว้ก่อน" },
   },
   hero: {
     badge: {
@@ -569,6 +564,7 @@ export const i18n = {
   },  mbti: {
     eyebrow:  { en: 'Personality',           th: 'บุคลิกภาพ'         },
     title:    { en: 'INFP-T · The Mediator', th: 'INFP-T · ผู้ไกล่เกลี่ย' },
+    imageAlt: { en: 'INFP-T The Mediator illustration', th: 'ภาพประกอบ INFP-T ผู้ไกล่เกลี่ย' },
     subtitle: {
       en: 'How I tend to work on a team.',
       th: 'วิธีที่ผมมักทำงานในทีม',

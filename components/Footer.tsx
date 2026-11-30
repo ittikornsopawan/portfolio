@@ -3,10 +3,12 @@
 import Image from 'next/image'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
+import { useMounted } from '@/lib/use-mounted'
 
 export default function Footer() {
   const { lang } = useLang()
   const T = i18n.footer
+  const mounted = useMounted()
 
   return (
     <footer className="border-t border-[var(--border)] py-7 px-6">
@@ -17,7 +19,8 @@ export default function Footer() {
         </div>
           <span className="text-sm font-semibold gradient-text tracking-wide">Ittikorn</span>
         </div>
-        <p className="text-xs text-theme3">
+        {/* the static HTML holds the build year; replaced with this year after hydration */}
+        <p key={mounted ? 'client' : 'server'} className="text-xs text-theme3" suppressHydrationWarning>
           &copy; {new Date().getFullYear()} {T.name[lang]}
         </p>
       </div>
