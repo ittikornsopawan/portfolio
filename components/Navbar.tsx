@@ -16,17 +16,23 @@ export default function Navbar() {
 
   useEffect(() => {
     setMounted(true)
+    // the sections never change after the first render, so look them up once
+    const sections = [...document.querySelectorAll<HTMLElement>('main section[id]')]
     const fn = () => {
       setScrolled(window.scrollY > 16)
       // scroll-spy: the last section whose top has passed just under the navbar
-      const sections = [...document.querySelectorAll<HTMLElement>('main section[id]')]
       const current = sections.filter(s => s.getBoundingClientRect().top <= 120).pop()
       // the hero and What I Bring sit under the About link
       if (current) setActive(`#${['about', 'what-i-bring'].includes(current.id) ? 'about-me' : current.id}`)
     }
     fn()
     // the browser jumps to #hash before client sections have their final height; jump again once they do
-    const target = window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)))
+    let target: HTMLElement | null = null
+    try {
+      target = window.location.hash ? document.getElementById(decodeURIComponent(window.location.hash.slice(1))) : null
+    } catch {
+      // a malformed hash (e.g. "#%" from a truncated link) has no matching section
+    }
     const hashTimer = target ? setTimeout(() => target.scrollIntoView({ behavior: 'instant' }), 150) : undefined
     window.addEventListener('scroll', fn, { passive: true })
     return () => {

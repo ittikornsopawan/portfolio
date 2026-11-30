@@ -10,9 +10,12 @@ const LangContext = createContext<LangCtx>({ lang: 'en', setLang: () => {} })
 export function LangProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>('en')
 
+  // storage access throws when the browser blocks site data; English is the fallback then
   useEffect(() => {
-    const saved = localStorage.getItem('portfolio-lang') as Lang | null
-    if (saved === 'en' || saved === 'th') setLangState(saved)
+    try {
+      const saved = localStorage.getItem('portfolio-lang')
+      if (saved === 'en' || saved === 'th') setLangState(saved)
+    } catch {}
   }, [])
 
   // keep <html lang> in sync so screen readers and line breaking use the right language
@@ -22,7 +25,9 @@ export function LangProvider({ children }: { children: ReactNode }) {
 
   const setLang = (l: Lang) => {
     setLangState(l)
-    localStorage.setItem('portfolio-lang', l)
+    try {
+      localStorage.setItem('portfolio-lang', l)
+    } catch {}
   }
 
   return <LangContext.Provider value={{ lang, setLang }}>{children}</LangContext.Provider>
