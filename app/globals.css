@@ -3,13 +3,23 @@
 @tailwind utilities;
 
 .portfolio-wallpaper {
-  opacity: 0.6;
+  opacity: 0.5;
   filter: blur(4px) saturate(0.9);
   transform: scale(1.04);
 }
 
 .dark .portfolio-wallpaper {
   opacity: 0.65;
+}
+
+/* Light mode: titles and subtitles sit straight on the wallpaper, so use the darkest text colour and a soft halo. */
+:root:not(.dark) main h2.text-theme,
+:root:not(.dark) main h2.text-theme + p {
+  text-shadow: 0 0 14px rgba(246, 244, 255, 0.95), 0 0 4px rgba(246, 244, 255, 0.8);
+}
+
+:root:not(.dark) main h2.text-theme + p {
+  color: var(--text);
 }
 
 /* Consistent skill, project, and profile tags in both color themes. */
@@ -991,14 +1001,15 @@
   /* Section eyebrow pill */
   .eyebrow-pill {
     @apply inline-flex items-center gap-1.5 text-xs font-semibold rounded-full px-3.5 py-1.5;
-    background: rgba(124,58,237,0.1);
-    border: 1px solid rgba(124,58,237,0.18);
-    color: #7c3aed;
+    background: rgba(255,255,255,0.72);
+    border: 1px solid rgba(124,58,237,0.28);
+    color: #6d28d9;
   }
 
   .dark .eyebrow-pill {
     color: #a78bfa;
     background: rgba(124,58,237,0.12);
+    border-color: rgba(124,58,237,0.18);
   }
 }
 

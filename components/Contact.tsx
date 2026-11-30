@@ -96,7 +96,7 @@ export default function Contact() {
                         )}
                       </div>
                       <div className="min-w-0 flex-1">
-                        <div className={`text-xs font-semibold uppercase tracking-wider ${primary ? 'text-white/75' : availability ? 'text-white/75' : 'text-theme3'}`}>
+                        <div className={`text-xs font-semibold uppercase tracking-wider ${primary ? 'text-white' : availability ? 'text-white' : 'text-theme3'}`}>
                           {T.details[link.key][lang]}
                         </div>
                         <div className={`mt-0.5 truncate font-semibold ${primary ? 'text-[0.95rem] text-white' : availability ? 'text-[0.95rem] text-white' : 'text-sm text-theme2 transition-colors group-hover:text-theme'}`}>

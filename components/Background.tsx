@@ -58,7 +58,7 @@ export default function Background() {
           sizes="100vw"
           className="portfolio-wallpaper object-cover object-[55%_50%] md:object-center"
         />
-        <div className="absolute inset-0 bg-[var(--bg)]/20 dark:bg-[var(--bg)]/15" />
+        <div className="absolute inset-0 bg-[var(--bg)]/30 dark:bg-[var(--bg)]/15" />
       </div>
       {/* Separate layers move at different rates as the page scrolls. */}
       <div data-parallax-speed="0.18" style={parallaxLayerStyle} className="absolute inset-0 will-change-transform">

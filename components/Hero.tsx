@@ -256,7 +256,7 @@ export default function Hero() {
             type="button"
             onClick={() => openToWorkDialog.current?.close()}
             aria-label={T.openToWork.close[lang]}
-            className="absolute right-5 top-5 z-30 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-slate-900/70 text-white shadow-[0_6px_20px_rgba(0,0,0,0.45)] backdrop-blur-md transition-colors hover:bg-slate-900/90 sm:right-8 sm:top-8 lg:hidden"
+            className="absolute right-5 top-5 z-30 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-slate-900/70 text-white shadow-[0_6px_20px_rgba(0,0,0,0.45)] backdrop-blur-md transition-colors hover:bg-slate-900/90 sm:right-8 sm:top-8 lg:hidden"
           >
             <X size={18} />
           </button>
@@ -432,7 +432,7 @@ export default function Hero() {
                     aria-selected={selected}
                     aria-controls="otw-tabpanel"
                     onClick={() => setRoleIndex(i)}
-                    className={`relative w-full min-w-0 overflow-hidden rounded-xl px-1.5 py-2.5 text-center text-[0.75rem] font-bold leading-tight transition-all sm:px-2 sm:text-xs ${
+                    className={`relative w-full min-w-0 overflow-hidden rounded-xl min-h-11 px-1.5 py-2.5 text-center text-[0.75rem] font-bold leading-tight transition-all sm:px-2 sm:text-xs ${
                       selected
                         ? 'bg-gradient-to-br from-violet-600 to-blue-500 text-white shadow-[0_4px_16px_rgba(124,58,237,0.35)]'
                         : 'text-theme2 hover:bg-violet-500/10 hover:text-theme'
@@ -547,7 +547,7 @@ export default function Hero() {
                 type="button"
                 onClick={() => resumePreviewDialog.current?.close()}
                 aria-label={T.openToWork.close[lang]}
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--border2)] bg-[var(--surface2)] text-theme2 transition-colors hover:border-violet-500/40 hover:text-violet-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[var(--border2)] bg-[var(--surface2)] text-theme2 transition-colors hover:border-violet-500/40 hover:text-violet-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
               >
                 <X size={17} />
               </button>
