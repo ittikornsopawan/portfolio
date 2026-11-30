@@ -575,7 +575,8 @@ export default function Hero() {
                     height={2263}
                     // already-optimized webp; skipping the optimizer keeps a rebuilt CV from showing a cached old page
                     unoptimized
-                    loading={page === 1 ? 'eager' : 'lazy'}
+                    // lazy: the dialog starts closed, so nothing loads until someone opens it
+                    loading="lazy"
                     className="h-auto w-full rounded-sm bg-white shadow-[0_8px_28px_rgba(15,23,42,0.18)] ring-1 ring-black/10"
                   />
                 ))}

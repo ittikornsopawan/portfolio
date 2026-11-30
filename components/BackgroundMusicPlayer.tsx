@@ -218,7 +218,7 @@ export default function BackgroundMusicPlayer() {
             title={heroT.openToWork.viewDetails[lang]}
             className="floating-otw-avatar group absolute left-1/2 top-0 h-12 w-12 -translate-x-1/2 shrink-0 overflow-visible rounded-full bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-400 p-[3px] shadow-[0_0_0_4px_rgba(124,58,237,0.22),0_8px_28px_rgba(124,58,237,0.58)] transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-400 lg:static lg:h-[72px] lg:w-[72px] lg:translate-x-0"
           >
-            <Image src="/profile.jpeg" alt="" width={144} height={144} priority className="relative z-10 h-full w-full rounded-full border-2 border-white object-cover object-top dark:border-slate-950" />
+            <Image src="/profile.jpeg" alt="" width={144} height={144} className="relative z-10 h-full w-full rounded-full border-2 border-white object-cover object-top dark:border-slate-950" />
           </button>
           <span className="absolute bottom-0 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full border border-violet-300/80 bg-violet-700 px-2 py-0.5 text-[0.75rem] font-extrabold leading-none tracking-[0.01em] text-white shadow-[0_3px_10px_rgba(124,58,237,0.45)] ring-2 ring-white dark:border-violet-300/50 dark:bg-violet-600 dark:ring-slate-950 lg:static lg:translate-x-0 lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[0.75rem]">
             <span aria-hidden="true" className="relative flex h-2 w-2">

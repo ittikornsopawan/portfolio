@@ -61,6 +61,9 @@ for block in blocks:
     name, _, via = company.partition(' · via ')
     is_break = 'isBreak: true' in block
     bullets = re.findall(r'\{ en: "(.*?)", th: "', block)
+    # a bullet written with single quotes would not match above and silently drop from the CV
+    written = re.search(r'bullets: \[(.*?)\]\s*,', block, re.S).group(1).count('{ en:')
+    assert len(bullets) == written, f'{company}: parsed {len(bullets)} of {written} bullets (use double quotes)'
     if is_break:
         name, role = role, name
         bullets = [field(block.split('keyNote:')[1], 'en')]
