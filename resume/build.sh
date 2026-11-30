@@ -15,3 +15,6 @@ for f in "$tmp"/page-*.png; do
 done
 rm -r "$tmp"
 ls public/resume-preview
+# components/Hero.tsx shows a fixed number of preview pages; keep it in step with the PDF
+pages=$(ls public/resume-preview/page-*.webp | wc -l | tr -d ' ')
+[ "$pages" -eq 4 ] || { echo "CV now has $pages pages: update the page count in components/Hero.tsx and this check" >&2; exit 1; }

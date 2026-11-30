@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { ChevronDown, ShieldCheck, Cloud, ShoppingCart, FileCode2, Building2, Code2, Briefcase, Sparkles, Tv, Brain, Lock, FileText, Users, MapPin, Layers, Target, Factory, Clock } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
+import SectionHeading from './SectionHeading'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
@@ -495,14 +496,20 @@ function duration(period: string, lang: 'en' | 'th') {
   return [years && `${years}${y}`, months && `${months}${m}`].filter(Boolean).join(' ')
 }
 
-function HighlightedExperienceText({ text, lang }: { text: string; lang: 'en' | 'th' }) {
+// Built once per language: longest phrases first so they win over phrases they contain.
+const HIGHLIGHT_MATCHERS = Object.fromEntries((['en', 'th'] as const).map(lang => {
   const highlights = EXPERIENCE_HIGHLIGHTS[lang]
-  const escapedHighlights = [...highlights]
+  const escaped = [...highlights]
     .sort((a, b) => b.length - a.length)
     .map(phrase => phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-  const pattern = new RegExp(`(${escapedHighlights.join('|')})`, 'gi')
-  const highlighted = new Set(highlights.map(phrase => phrase.toLocaleLowerCase()))
+  return [lang, {
+    pattern: new RegExp(`(${escaped.join('|')})`, 'gi'),
+    highlighted: new Set(highlights.map(phrase => phrase.toLocaleLowerCase())),
+  }]
+})) as Record<'en' | 'th', { pattern: RegExp; highlighted: Set<string> }>
 
+function HighlightedExperienceText({ text, lang }: { text: string; lang: 'en' | 'th' }) {
+  const { pattern, highlighted } = HIGHLIGHT_MATCHERS[lang]
   return <>{text.split(pattern).map((part, index) => highlighted.has(part.toLocaleLowerCase()) ? <mark key={index} className="testimonial-mark">{part}</mark> : part)}</>
 }
 
@@ -514,15 +521,7 @@ export default function Experience() {
   return (
     <section id="experience" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
 
-      <RevealWrapper className="text-center mb-10 sm:mb-14">
-        <div className="eyebrow-pill mb-4 mx-auto w-fit">
-          <Briefcase size={12} />
-          {T.eyebrow[lang]}
-        </div>
-        <h2 className="font-display font-extrabold tracking-tight text-theme text-[clamp(1.9rem,3vw,2.8rem)] mb-4">
-          {T.title[lang]}
-        </h2>
-      </RevealWrapper>
+      <SectionHeading Icon={Briefcase} eyebrow={T.eyebrow[lang]} title={T.title[lang]} />
 
       {/* Timeline */}
       <div className="relative">

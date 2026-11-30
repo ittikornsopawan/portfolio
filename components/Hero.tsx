@@ -44,17 +44,11 @@ export default function Hero() {
   }
 
   useEffect(() => {
-    const handleOpenToWorkRequest = () => {
-      const dialog = openToWorkDialog.current
-      if (!dialog || dialog.open) return
-      dialog.showModal()
-      setModalOpen(true)
-    }
-    window.addEventListener(OPEN_TO_WORK_EVENT, handleOpenToWorkRequest)
-    // other sections (Contact) open the same resume preview
+    // the floating dock opens the Open to Work modal; Contact opens the same resume preview
+    window.addEventListener(OPEN_TO_WORK_EVENT, openModal)
     window.addEventListener(RESUME_PREVIEW_EVENT, openResumePreview)
     return () => {
-      window.removeEventListener(OPEN_TO_WORK_EVENT, handleOpenToWorkRequest)
+      window.removeEventListener(OPEN_TO_WORK_EVENT, openModal)
       window.removeEventListener(RESUME_PREVIEW_EVENT, openResumePreview)
     }
   }, [])

@@ -90,12 +90,14 @@ export default function BackgroundMusicPlayer() {
 
     const nav = document.querySelector('nav')
     const candidates = ['top-right', 'bottom-right', 'top-left', 'bottom-left'] as const
-    const blockers = Array.from(document.querySelectorAll<HTMLElement>(
-      'main h1, main h2, main h3, main p, main blockquote, main a, main button, main li',
-    )).filter(blocker => !dock.contains(blocker))
     let frame = 0
 
     const placeDock = () => {
+      if (!dock.getClientRects().length) return // hidden (lg:hidden on desktop): nothing to place
+      // queried each time so content revealed later (e.g. "Show more" bullets) is avoided too
+      const blockers = Array.from(document.querySelectorAll<HTMLElement>(
+        'main h1, main h2, main h3, main p, main blockquote, main a, main button, main li',
+      )).filter(blocker => !dock.contains(blocker))
       const navBottom = nav?.getBoundingClientRect().bottom ?? 0
       const applyPosition = (corner: typeof candidates[number]) => {
         dock.style.left = corner.endsWith('left') ? '0.5rem' : 'auto'
@@ -113,11 +115,7 @@ export default function BackgroundMusicPlayer() {
       const ordered = current ? [current, ...candidates.filter(corner => corner !== current)] : [...candidates]
       const clearCorner = ordered.find(corner => isClear(applyPosition(corner)))
       dock.style.visibility = clearCorner ? 'visible' : 'hidden'
-      if (clearCorner) {
-        dock.dataset.corner = clearCorner
-      } else {
-        dock.dataset.corner = ''
-      }
+      dock.dataset.corner = clearCorner ?? ''
     }
 
     const schedulePlacement = () => {
@@ -198,7 +196,7 @@ export default function BackgroundMusicPlayer() {
         src="/background-music.mp3"
         className="hidden"
         loop
-        preload="auto"
+        preload="metadata"
         onPlay={() => {
           setIsPlaying(true)
           setAutoplayBlocked(false)

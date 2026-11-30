@@ -75,11 +75,9 @@ export default function Contact() {
                     >
                       <div
                         className={`icon-box flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-all duration-200 ${
-                          primary
+                          primary || availability
                             ? 'bg-white/20'
-                            : availability
-                              ? 'bg-white/20'
-                              : 'border border-violet-500/20 bg-gradient-to-br from-violet-600/15 to-blue-500/15 group-hover:from-violet-600 group-hover:to-blue-500'
+                            : 'border border-violet-500/20 bg-gradient-to-br from-violet-600/15 to-blue-500/15 group-hover:from-violet-600 group-hover:to-blue-500'
                         }`}
                       >
                         {availability ? (
@@ -96,10 +94,10 @@ export default function Contact() {
                         )}
                       </div>
                       <div className="min-w-0 flex-1">
-                        <div className={`text-xs font-semibold uppercase tracking-wider ${primary ? 'text-white' : availability ? 'text-white' : 'text-theme3'}`}>
+                        <div className={`text-xs font-semibold uppercase tracking-wider ${primary || availability ? 'text-white' : 'text-theme3'}`}>
                           {T.details[link.key][lang]}
                         </div>
-                        <div className={`mt-0.5 truncate font-semibold ${primary ? 'text-[0.95rem] text-white' : availability ? 'text-[0.95rem] text-white' : 'text-sm text-theme2 transition-colors group-hover:text-theme'}`}>
+                        <div className={`mt-0.5 truncate font-semibold ${primary || availability ? 'text-[0.95rem] text-white' : 'text-sm text-theme2 transition-colors group-hover:text-theme'}`}>
                           {sub}
                         </div>
                       </div>

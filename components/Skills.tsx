@@ -2,6 +2,7 @@
 
 import { Target, Users, BarChart2, Rocket, Layers, Settings2, Wrench, Compass, Code2, Server, Sparkles } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
+import SectionHeading from './SectionHeading'
 import type { PixelIconComponent } from './PixelIcon'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
@@ -220,18 +221,7 @@ export default function Skills() {
 
   return (
     <section id="skills" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      <RevealWrapper className="text-center mb-10 sm:mb-14">
-        <div className="eyebrow-pill mb-4 mx-auto w-fit">
-          <Wrench size={12} />
-          {T.eyebrow[lang]}
-        </div>
-        <h2 className="font-display font-extrabold tracking-tight text-theme text-[clamp(1.9rem,3vw,2.8rem)] mb-4">
-          {T.title[lang]}
-        </h2>
-        <p className="text-theme2 text-base max-w-md mx-auto">
-          {T.subtitle[lang]}
-        </p>
-      </RevealWrapper>
+      <SectionHeading Icon={Wrench} eyebrow={T.eyebrow[lang]} title={T.title[lang]} subtitle={T.subtitle[lang]} />
 
       <p className="-mt-6 mb-8 flex items-center justify-center gap-2 text-[0.78rem] text-theme3 sm:-mt-8">
         <span className="skills-core-dot h-2.5 w-2.5 rounded-full bg-gradient-to-br from-violet-600 to-blue-500" aria-hidden="true" />

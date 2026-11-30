@@ -343,16 +343,8 @@
   animation: otw-rise 0.4s ease-out both;
 }
 
-.otw-progress {
-  animation: otw-progress 4.5s linear forwards;
-}
-
 .open-to-work-dialog[open] .otw-celebrate {
   animation: otw-celebrate 0.7s cubic-bezier(0.3, 1.6, 0.5, 1) 0.25s both;
-}
-
-.otw-attract {
-  animation: otw-attract 2.4s ease-in-out infinite;
 }
 
 .floating-otw-avatar::after {
@@ -430,12 +422,7 @@
 }
 @keyframes otw-yay-border { to { background-position: 0 0, 200% 0; } }
 @keyframes otw-wiggle { from { transform: rotate(-14deg) scale(1); } to { transform: rotate(14deg) scale(1.15); } }
-@keyframes otw-progress { from { width: 0; } to { width: 100%; } }
 @keyframes otw-celebrate { from { opacity: 0; transform: scale(0.4) rotate(-8deg); } }
-@keyframes otw-attract {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(124,58,237,0.45); }
-  50% { box-shadow: 0 0 0 8px rgba(124,58,237,0); }
-}
 @keyframes floating-otw-pulse {
   from { opacity: 0.9; transform: scale(0.96); }
   to { opacity: 0; transform: scale(1.22); }
@@ -451,7 +438,6 @@
 }
 @keyframes otw-swap { from { opacity: 0; transform: translateY(8px); filter: blur(4px); } }
 @keyframes otw-shine { 0% { transform: translateX(-100%); } 40%, 100% { transform: translateX(100%); } }
-@keyframes otw-pop { from { opacity: 0; transform: translateY(24px) scale(0.94); } }
 @keyframes otw-drawer-in {
   from { opacity: 0.85; transform: translateX(-100%); }
   to { opacity: 1; transform: translateX(0); }
@@ -472,7 +458,6 @@
   .otw-yay,
   .otw-yay-inner,
   .otw-yay-emoji,
-  .otw-attract,
   .supervisor-company,
   .floating-otw-avatar::after,
   .tag-chip--highlight,
@@ -542,19 +527,6 @@
   .about-quote .aq-seg, .about-quote .aq-fade { opacity: 1; }
   .reveal.visible .about-quote .aq-seg,
   .reveal.visible .about-quote .aq-fade { animation: none; }
-}
-
-/* ─── Scroll hint ─── */
-.scroll-hint-arrow {
-  animation: scroll-hint-bob 1.4s ease-in-out infinite;
-}
-
-@keyframes scroll-hint-bob {
-  50% { transform: translateY(3px); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .scroll-hint-arrow { animation: none; }
 }
 
 /* ─── Contact ─── */
@@ -720,10 +692,6 @@
   .surface-2 { background: var(--surface2); }
   .surface-3 { background: var(--surface3); }
 
-  /* Theme-aware borders */
-  .border-theme  { border-color: var(--border);  }
-  .border-theme2 { border-color: var(--border2); }
-
   /* Glass card */
   .glass-card {
     background: var(--card-bg);
@@ -748,12 +716,6 @@
     -webkit-backdrop-filter: blur(24px);
     border-bottom: 1px solid var(--border);
     transition: background 0.3s ease, border-color 0.3s ease;
-  }
-
-  /* Card surface */
-  .card-surface {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
   }
 
   /* Modern icon container */
@@ -970,10 +932,6 @@
       transform: translate(-2px, 4px) rotate(-8deg) scale(0.94);
       border-radius: 54% 46% 67% 33% / 48% 62% 38% 52%;
     }
-  }
-
-  @keyframes music-prompt-in {
-    from { opacity: 0; transform: translateY(8px) scale(0.96); }
   }
 
   @keyframes liquid-ripple {

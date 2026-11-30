@@ -2,6 +2,7 @@
 
 import { GitBranch, BookOpen, FileText, Star, GitFork, ExternalLink, ArrowUpRight } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
+import SectionHeading from './SectionHeading'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 
@@ -110,28 +111,18 @@ export default function GitHubRepos() {
 
   return (
     <section id="github" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      <RevealWrapper className="text-center mb-10 sm:mb-14">
-        <div className="eyebrow-pill mb-4 mx-auto w-fit">
-          <GitBranch size={12} />
-          {T.eyebrow[lang]}
-        </div>
-        <h2 className="font-display font-extrabold tracking-tight text-theme text-[clamp(1.9rem,3vw,2.8rem)] mb-4">
-          {T.title[lang]}
-        </h2>
-        <p className="text-theme2 text-base max-w-md mx-auto">
-          {T.subtitle[lang]}
-        </p>
-        <a
-          href={`https://github.com/${GITHUB_USERNAME}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex min-h-11 items-center gap-1.5 mt-5 text-sm font-semibold text-violet-700 hover:underline dark:text-violet-300"
-        >
-          <GitBranch size={13} />
-          github.com/{GITHUB_USERNAME}
-          <ExternalLink size={11} />
-        </a>
-      </RevealWrapper>
+      <SectionHeading Icon={GitBranch} eyebrow={T.eyebrow[lang]} title={T.title[lang]} subtitle={T.subtitle[lang]}>
+      <a
+        href={`https://github.com/${GITHUB_USERNAME}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-11 items-center gap-1.5 mt-5 text-sm font-semibold text-violet-700 hover:underline dark:text-violet-300"
+      >
+        <GitBranch size={13} />
+        github.com/{GITHUB_USERNAME}
+        <ExternalLink size={11} />
+      </a>
+      </SectionHeading>
 
       <div className="grid grid-cols-1 gap-5 md:auto-rows-fr md:grid-cols-2 md:items-stretch">
         {orderedRepos.map((repo, i) => {

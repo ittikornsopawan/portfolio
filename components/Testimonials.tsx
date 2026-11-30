@@ -2,6 +2,7 @@
 
 import { MessageSquare } from './PixelIcon'
 import RevealWrapper from './RevealWrapper'
+import SectionHeading from './SectionHeading'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 
@@ -90,18 +91,7 @@ export default function Testimonials() {
 
   return (
     <section id="testimonials" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-      <RevealWrapper className="text-center mb-10 sm:mb-14">
-        <div className="eyebrow-pill mb-4 mx-auto w-fit">
-          <MessageSquare size={12} />
-          {T.eyebrow[lang]}
-        </div>
-        <h2 className="font-display font-extrabold tracking-tight text-theme text-[clamp(1.9rem,3vw,2.8rem)] mb-4">
-          {T.title[lang]}
-        </h2>
-        <p className="text-theme2 text-base max-w-md mx-auto">
-          {T.subtitle[lang]}
-        </p>
-      </RevealWrapper>
+      <SectionHeading Icon={MessageSquare} eyebrow={T.eyebrow[lang]} title={T.title[lang]} subtitle={T.subtitle[lang]} />
 
       {/* Star rating bar */}
       <RevealWrapper className="flex items-center justify-center gap-1.5 mb-12">

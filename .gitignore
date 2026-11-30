@@ -12,3 +12,6 @@ resume/profile-linkedin-jobsdb.md
 
 # local Codex screenshots
 .codex-attachments/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
