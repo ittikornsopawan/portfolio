@@ -625,7 +625,6 @@
 
   :root {
     --bg:       #f6f4ff;
-    --bg2:      #ede9fe;
     --surface:  #ffffff;
     --surface2: #faf8ff;
     --surface3: #ede9fe;
@@ -640,7 +639,6 @@
 
   .dark {
     --bg:       #07090f;
-    --bg2:      #0c0f1c;
     --surface:  #111525;
     --surface2: #181d30;
     --surface3: #1e2438;

@@ -34,10 +34,11 @@ export const metadata: Metadata = {
     description: 'Technical Product Owner, System Analyst, and Solution Architect — 10 years in tech.',
   },
   twitter: { card: 'summary_large_image' },
+  // icon.png is logo.png scaled to 180px tall (the full logo is 763KB)
   icons: {
-    icon: [{ url: '/logo.png?v=2', type: 'image/png' }],
-    shortcut: ['/logo.png?v=2'],
-    apple: '/logo.png?v=2',
+    icon: [{ url: '/icon.png', type: 'image/png' }],
+    shortcut: ['/icon.png'],
+    apple: '/icon.png',
   },
 }
 

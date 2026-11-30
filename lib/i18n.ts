@@ -41,7 +41,6 @@ export const i18n = {
       ],
     },
     motto: {
-      label: { en: "My Motto", th: "คติประจำใจ" },
       quote: {
         en: "I believe good work has to leave the organization better off. Doing my own part is only the starting point.",
         th: "ผมเชื่อว่างานที่ดีต้องทำให้องค์กรดีขึ้น การทำหน้าที่ของตัวเองให้ครบเป็นแค่จุดเริ่มต้น",
@@ -470,7 +469,6 @@ export const i18n = {
     softTitle: { en: "Leadership & Collaboration", th: "Leadership & Collaboration" },
   },
   certifications: {
-    eyebrow: { en: "Credentials", th: "Credentials" },
     title: { en: "Education & Languages", th: "Education & Languages" },
     degreeLevel: { en: "Undergraduate Degree", th: "ปริญญาตรี" },
     subtitle: {
@@ -541,7 +539,6 @@ export const i18n = {
       en: "Open to full-time Technical Product Owner, System Analyst, and Solution Architect roles.",
       th: "พร้อมรับตำแหน่งงานประจำด้าน Technical Product Owner, System Analyst และ Solution Architect",
     },
-    notice: { en: "30 days notice", th: "แจ้งล่วงหน้า 30 วัน" },
     resume: { en: "Resume", th: "เรซูเม่" },
     details: {
       email: { en: "Email", th: "อีเมล" },
@@ -562,7 +559,6 @@ export const i18n = {
       { title: { en: "Listen first", th: "ฟังก่อน" }, desc: { en: "I listen to users, teams, and stakeholders before proposing a solution.", th: "ผมฟังผู้ใช้ ทีม และ Stakeholder ก่อนเสนอทางออก" } },
     ],
   },  mbti: {
-    eyebrow:  { en: 'Personality',           th: 'บุคลิกภาพ'         },
     title:    { en: 'INFP-T · The Mediator', th: 'INFP-T · ผู้ไกล่เกลี่ย' },
     imageAlt: { en: 'INFP-T The Mediator illustration', th: 'ภาพประกอบ INFP-T ผู้ไกล่เกลี่ย' },
     subtitle: {
