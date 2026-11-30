@@ -9,3 +9,6 @@ coverage/
 resume/cv.html
 # has a phone number; kept local
 resume/profile-linkedin-jobsdb.md
+
+# local Codex screenshots
+.codex-attachments/
