@@ -113,7 +113,7 @@ export default function Navbar() {
               <button
                 onClick={() => setLang('en')}
                 aria-pressed={lang === 'en'}
-                className={`min-h-11 min-w-10 px-2.5 rounded-lg transition-all duration-150 ${
+                className={`min-h-11 min-w-11 px-2.5 rounded-lg transition-all duration-150 ${
                   lang === 'en'
                     ? 'bg-gradient-to-r from-violet-600 to-blue-500 text-white shadow-sm'
                     : 'text-theme3 hover:text-theme'
@@ -124,7 +124,7 @@ export default function Navbar() {
               <button
                 onClick={() => setLang('th')}
                 aria-pressed={lang === 'th'}
-                className={`min-h-11 min-w-10 px-2.5 rounded-lg transition-all duration-150 ${
+                className={`min-h-11 min-w-11 px-2.5 rounded-lg transition-all duration-150 ${
                   lang === 'th'
                     ? 'bg-gradient-to-r from-violet-600 to-blue-500 text-white shadow-sm'
                     : 'text-theme3 hover:text-theme'
@@ -159,7 +159,7 @@ export default function Navbar() {
           {/* CTA */}
           <a
             href="#contact"
-            className="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-blue-500 text-white text-sm font-semibold px-4 py-2 rounded-xl shadow-[0_4px_14px_rgba(124,58,237,0.35)] hover:shadow-[0_6px_20px_rgba(124,58,237,0.5)] hover:-translate-y-px transition-all duration-200"
+            className="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-blue-500 text-white text-sm font-semibold px-4 py-2 min-h-11 rounded-xl shadow-[0_4px_14px_rgba(124,58,237,0.35)] hover:shadow-[0_6px_20px_rgba(124,58,237,0.5)] hover:-translate-y-px transition-all duration-200"
           >
             {T.hireMe[lang]}
           </a>

@@ -548,11 +548,11 @@ export default function Experience() {
                 {/* Card */}
                 <div className={`glass-card flex-1 p-6 md:p-7 ${exp.current ? 'border-violet-500/30 shadow-[0_4px_30px_rgba(124,58,237,0.12)]' : ''}`}>
                   <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
-                    <div>
+                    <div className="min-w-0">
                       <h3 className="font-display font-bold text-[1.05rem] text-theme mb-1">{exp.role}</h3>
                       <span className="text-sm font-semibold gradient-text">{exp.company}</span>
                     </div>
-                    <div className="flex items-center gap-2 flex-wrap shrink-0">
+                    <div className="flex items-center gap-2 flex-wrap min-w-0 sm:max-w-[55%] sm:justify-end">
                       <span className="tag-chip tag-chip--neutral">{exp.period}</span>
                       {/* "Present" counts to today, so the server-rendered month may differ */}
                       <span className="tag-chip tag-chip--neutral" suppressHydrationWarning>

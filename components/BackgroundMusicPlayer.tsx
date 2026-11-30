@@ -208,20 +208,20 @@ export default function BackgroundMusicPlayer() {
       />
       <div
         ref={clusterRef}
-        className="fixed bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] right-3 z-[60] hidden h-[4.25rem] flex-row items-center gap-2 overflow-visible rounded-full border border-violet-200/80 bg-white/95 px-2 shadow-[0_10px_30px_rgba(76,29,149,0.32),0_2px_8px_rgba(15,23,42,0.18)] backdrop-blur-xl dark:border-violet-300/20 dark:bg-slate-950/95 dark:shadow-[0_10px_30px_rgba(0,0,0,0.62),0_0_18px_rgba(124,58,237,0.24)] sm:bottom-6 sm:right-6 sm:flex sm:h-auto sm:flex-col sm:gap-8 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none sm:backdrop-blur-none sm:dark:bg-transparent sm:dark:shadow-none"
+        className="fixed bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] right-3 z-[60] hidden h-[4.25rem] flex-row items-center gap-2 overflow-visible rounded-full border border-violet-200/80 bg-white/95 px-2 shadow-[0_10px_30px_rgba(76,29,149,0.32),0_2px_8px_rgba(15,23,42,0.18)] backdrop-blur-xl dark:border-violet-300/20 dark:bg-slate-950/95 dark:shadow-[0_10px_30px_rgba(0,0,0,0.62),0_0_18px_rgba(124,58,237,0.24)] lg:bottom-6 lg:right-6 lg:flex lg:h-auto lg:flex-col lg:gap-8 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:backdrop-blur-none lg:dark:bg-transparent lg:dark:shadow-none"
       >
-        <div className="relative flex h-16 w-[5.25rem] shrink-0 items-center justify-center sm:h-auto sm:w-auto sm:flex-col sm:gap-2">
+        <div className="relative flex h-16 w-[5.25rem] shrink-0 items-center justify-center lg:h-auto lg:w-auto lg:flex-col lg:gap-2">
           <button
             type="button"
             onClick={() => window.dispatchEvent(new Event(OPEN_TO_WORK_EVENT))}
             aria-haspopup="dialog"
             aria-label={heroT.openToWork.viewDetails[lang]}
             title={heroT.openToWork.viewDetails[lang]}
-            className="floating-otw-avatar group absolute left-1/2 top-0 h-12 w-12 -translate-x-1/2 shrink-0 overflow-visible rounded-full bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-400 p-[3px] shadow-[0_0_0_4px_rgba(124,58,237,0.22),0_8px_28px_rgba(124,58,237,0.58)] transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-400 sm:static sm:h-[72px] sm:w-[72px] sm:translate-x-0"
+            className="floating-otw-avatar group absolute left-1/2 top-0 h-12 w-12 -translate-x-1/2 shrink-0 overflow-visible rounded-full bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-400 p-[3px] shadow-[0_0_0_4px_rgba(124,58,237,0.22),0_8px_28px_rgba(124,58,237,0.58)] transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-fuchsia-400 lg:static lg:h-[72px] lg:w-[72px] lg:translate-x-0"
           >
             <Image src="/profile.jpeg" alt="" width={144} height={144} priority className="relative z-10 h-full w-full rounded-full border-2 border-white object-cover object-top dark:border-slate-950" />
           </button>
-          <span className="absolute bottom-0 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full border border-violet-300/80 bg-violet-700 px-2 py-0.5 text-[0.75rem] font-extrabold leading-none tracking-[0.01em] text-white shadow-[0_3px_10px_rgba(124,58,237,0.45)] ring-2 ring-white dark:border-violet-300/50 dark:bg-violet-600 dark:ring-slate-950 sm:static sm:translate-x-0 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[0.75rem]">
+          <span className="absolute bottom-0 left-1/2 inline-flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full border border-violet-300/80 bg-violet-700 px-2 py-0.5 text-[0.75rem] font-extrabold leading-none tracking-[0.01em] text-white shadow-[0_3px_10px_rgba(124,58,237,0.45)] ring-2 ring-white dark:border-violet-300/50 dark:bg-violet-600 dark:ring-slate-950 lg:static lg:translate-x-0 lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[0.75rem]">
             <span aria-hidden="true" className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full motion-safe:animate-ping rounded-full bg-emerald-300 opacity-70" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
@@ -229,7 +229,7 @@ export default function BackgroundMusicPlayer() {
             {heroT.openToWork.badge[lang]}
           </span>
         </div>
-        <div ref={playerRef} className="vinyl-player relative h-12 w-12 shrink-0 sm:h-[72px] sm:w-[72px]">
+        <div ref={playerRef} className="vinyl-player relative h-12 w-12 shrink-0 lg:h-[72px] lg:w-[72px]">
           <span aria-hidden="true" className={`vinyl-glow ${isPlaying ? 'is-playing' : ''}`} />
           <span aria-hidden="true" className="vinyl-beat-ring" />
           <span aria-hidden="true" className={`vinyl-ripple ${isPlaying ? 'is-playing' : ''}`} />
@@ -248,7 +248,7 @@ export default function BackgroundMusicPlayer() {
             aria-label={buttonLabel}
             aria-pressed={isPlaying}
             title={!isPlaying && autoplayBlocked ? T.autoplayBlocked[lang] : buttonLabel}
-            className="absolute inset-0 m-auto inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-white/90 bg-gradient-to-br from-white to-violet-100 text-violet-700 shadow-[0_3px_8px_rgba(15,23,42,0.3),inset_0_1px_2px_rgba(255,255,255,0.9)] transition-transform hover:scale-105 dark:border-violet-200/30 dark:from-slate-900 dark:to-violet-950 dark:text-violet-200 dark:shadow-[0_3px_10px_rgba(0,0,0,0.65),inset_0_1px_2px_rgba(255,255,255,0.12)]"
+            className="absolute inset-0 m-auto inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-white/90 bg-gradient-to-br from-white to-violet-100 text-violet-700 shadow-[0_3px_8px_rgba(15,23,42,0.3),inset_0_1px_2px_rgba(255,255,255,0.9)] transition-transform hover:scale-105 dark:border-violet-200/30 dark:from-slate-900 dark:to-violet-950 dark:text-violet-200 dark:shadow-[0_3px_10px_rgba(0,0,0,0.65),inset_0_1px_2px_rgba(255,255,255,0.12)]"
           >
             <span className="music-icon-swap" aria-hidden="true"><Play size={20} className={`music-icon ${isPlaying ? 'music-icon--hidden' : 'music-icon--shown'}`} /><Pause size={20} className={`music-icon ${isPlaying ? 'music-icon--shown' : 'music-icon--hidden'}`} /></span>
           </button>
@@ -256,7 +256,7 @@ export default function BackgroundMusicPlayer() {
       </div>
       <div
         ref={mobileControlsRef}
-        className="fixed bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] right-2 z-[60] flex flex-row items-center gap-2 rounded-full border border-violet-200/80 bg-white/95 px-2 py-1 shadow-[0_8px_24px_rgba(76,29,149,0.26)] backdrop-blur-xl dark:border-violet-300/20 dark:bg-slate-950/95 dark:shadow-[0_8px_24px_rgba(0,0,0,0.55)] sm:hidden"
+        className="fixed bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] right-2 z-[60] flex flex-row items-center gap-2 rounded-full border border-violet-200/80 bg-white/95 px-2 py-1 shadow-[0_8px_24px_rgba(76,29,149,0.26)] backdrop-blur-xl dark:border-violet-300/20 dark:bg-slate-950/95 dark:shadow-[0_8px_24px_rgba(0,0,0,0.55)] lg:hidden"
       >
         <button
           type="button"
