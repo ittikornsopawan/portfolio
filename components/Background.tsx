@@ -51,14 +51,14 @@ export default function Background() {
     <div ref={backgroundRef} aria-hidden="true" className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
       <div className="absolute inset-0">
         <Image
-          src="/wallpaper-github.webp"
+          src="/background.png"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="portfolio-wallpaper object-cover object-center"
+          className="portfolio-wallpaper object-cover object-[55%_50%] md:object-center"
         />
-        <div className="absolute inset-0 bg-[var(--bg)]/45 dark:bg-[var(--bg)]/35" />
+        <div className="absolute inset-0 bg-[var(--bg)]/20 dark:bg-[var(--bg)]/15" />
       </div>
       {/* Separate layers move at different rates as the page scrolls. */}
       <div data-parallax-speed="0.18" style={parallaxLayerStyle} className="absolute inset-0 will-change-transform">
