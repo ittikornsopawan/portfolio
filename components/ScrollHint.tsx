@@ -30,6 +30,7 @@ export default function ScrollHint() {
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       aria-label={i18n.scrollToTop[lang]}
       tabIndex={visible ? 0 : -1}
+      aria-hidden={!visible}
       className={`scroll-hint fixed z-50 hidden min-h-11 items-center sm:inline-flex gap-1.5 rounded-full border border-violet-500/30 bg-[var(--nav-bg)] px-3 py-2 text-[0.75rem] font-semibold text-violet-700 shadow-[0_8px_24px_rgba(124,58,237,0.25)] backdrop-blur-md transition-all duration-300 hover:border-violet-500/60 dark:text-violet-200 left-1/2 -translate-x-1/2 sm:gap-2 sm:px-4 sm:text-xs ${visible ? 'bottom-20' : 'bottom-6'} ${
         visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0'
       }`}

@@ -244,7 +244,7 @@ export default function BackgroundMusicPlayer() {
           <button
             type="button"
             onClick={togglePlayback}
-            aria-label={buttonLabel}
+            aria-label={T.play[lang]}
             aria-pressed={isPlaying}
             title={!isPlaying && autoplayBlocked ? T.autoplayBlocked[lang] : buttonLabel}
             className="absolute inset-0 m-auto inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-white/90 bg-gradient-to-br from-white to-violet-100 text-violet-700 shadow-[0_3px_8px_rgba(15,23,42,0.3),inset_0_1px_2px_rgba(255,255,255,0.9)] transition-transform hover:scale-105 dark:border-violet-200/30 dark:from-slate-900 dark:to-violet-950 dark:text-violet-200 dark:shadow-[0_3px_10px_rgba(0,0,0,0.65),inset_0_1px_2px_rgba(255,255,255,0.12)]"
@@ -282,7 +282,7 @@ export default function BackgroundMusicPlayer() {
         <button
           type="button"
           onClick={togglePlayback}
-          aria-label={buttonLabel}
+          aria-label={T.play[lang]}
           aria-pressed={isPlaying}
           title={buttonLabel}
           className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-violet-300/70 bg-gradient-to-br from-violet-600 to-fuchsia-500 text-white shadow-[0_5px_18px_rgba(124,58,237,0.4)] transition hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-300 active:scale-95 dark:border-violet-300/35"

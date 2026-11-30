@@ -166,8 +166,8 @@ export default function Navbar() {
         </div>
       </div>
 
-      {menuOpen && (
-        <div id="site-menu" className="border-t border-[var(--border2)] nav-glass">
+      {/* always in the DOM so the menu button's aria-controls points at a real element */}
+      <div id="site-menu" hidden={!menuOpen} className="border-t border-[var(--border2)] nav-glass">
           <ul className="max-w-screen-2xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-1 px-4 sm:px-6 py-3 list-none">
             {links.map(l => (
               <li key={l.href}>
@@ -185,7 +185,6 @@ export default function Navbar() {
             ))}
           </ul>
         </div>
-      )}
     </nav>
     </>
   )

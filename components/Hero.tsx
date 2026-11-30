@@ -414,7 +414,20 @@ export default function Hero() {
 
             {/* Role tabs */}
             <h3 className="mb-2.5 text-[0.75rem] font-bold uppercase tracking-[2px] text-theme3">{T.openToWork.rolesTitle[lang]}</h3>
-            <div role="tablist" aria-label={T.openToWork.rolesTitle[lang]} className="otw-rise mb-3 grid grid-cols-3 gap-1.5 rounded-2xl border border-[var(--border2)] bg-[var(--surface2)] p-1.5" style={{ animationDelay: '320ms' }}>
+            <div
+              role="tablist"
+              aria-label={T.openToWork.rolesTitle[lang]}
+              // WAI-ARIA tabs: arrows move between tabs, Tab moves on to the panel
+              onKeyDown={event => {
+                const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0
+                if (!step) return
+                event.preventDefault()
+                const count = T.openToWork.roles.length
+                const next = (roleIndex + step + count) % count
+                setRoleIndex(next)
+                document.getElementById(`otw-tab-${next}`)?.focus()
+              }}
+              className="otw-rise mb-3 grid grid-cols-3 gap-1.5 rounded-2xl border border-[var(--border2)] bg-[var(--surface2)] p-1.5" style={{ animationDelay: '320ms' }}>
               {T.openToWork.roles.map((role, i) => {
                 const selected = i === roleIndex
                 return (
@@ -425,6 +438,7 @@ export default function Hero() {
                     id={`otw-tab-${i}`}
                     aria-selected={selected}
                     aria-controls="otw-tabpanel"
+                    tabIndex={selected ? 0 : -1}
                     onClick={() => setRoleIndex(i)}
                     className={`relative w-full min-w-0 overflow-hidden rounded-xl min-h-11 px-1.5 py-2.5 text-center text-[0.75rem] font-bold leading-tight transition-all sm:px-2 sm:text-xs ${
                       selected
