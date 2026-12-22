@@ -5,10 +5,10 @@ import type { Lang } from '@/lib/i18n'
 import s from './presentation.module.css'
 
 const storyLabels = [
-  [['Unclear rules', 'กฎยังไม่ชัด'], ['Defined goal', 'เป้าหมายชัดเจน']],
-  [['Unstructured needs', 'ความต้องการยังไม่เป็นระบบ'], ['Solution blueprint', 'แบบแผนการแก้ไข']],
-  [['Separate views', 'มุมมองแยกกัน'], ['Shared agreement', 'เข้าใจตรงกัน']],
-  [['Unverified', 'ยังไม่ตรวจผล'], ['Verified outcome', 'ยืนยันผลแล้ว']],
+  [['0 billable', 'ออกบิลไม่ได้'], ['Rules mapped', 'เข้าใจกฎ Billing']],
+  [['Billing rules', 'กฎ Billing'], ['Logic checked', 'ตรวจสอบ Logic']],
+  [['3 cloud sources', 'ข้อมูล 3 Cloud'], ['ELT pipeline', 'ELT Pipeline']],
+  [['0 / 200+', '0 / 200+'], ['190+ / 200+', '190+ / 200+']],
 ]
 
 export function StoryTransitionVisual({ step, lang, active, motion }: {
@@ -41,6 +41,7 @@ export function StoryTransitionVisual({ step, lang, active, motion }: {
     const t = Math.max(0, Math.min(1, (phase - delay) / (1 - delay)))
     return Math.sin(Math.PI * t) ** 2
   }
+  const stable = (value: number) => Number(value.toFixed(3))
 
   function artwork(target: boolean) {
     if (step === 0) {
@@ -54,8 +55,8 @@ export function StoryTransitionVisual({ step, lang, active, motion }: {
           const travel = t * t * (3 - 2 * t)
           const envelope = Math.sin(Math.PI * phase) ** 2
           const angle = i * Math.PI * 2 / scatter.length
-          const rimX = 150 + 70 * Math.cos(angle)
-          const rimY = 99 + 70 * Math.sin(angle)
+          const rimX = stable(150 + 70 * Math.cos(angle))
+          const rimY = stable(99 + 70 * Math.sin(angle))
           return <circle key={i}
             cx={target ? rimX + (150 - rimX) * travel * envelope : x + 13 * Math.sin(phase * Math.PI * 2 + i) * Math.sin(phase * Math.PI)}
             cy={target ? rimY + (99 - rimY) * travel * envelope : y + 10 * Math.cos(phase * Math.PI * 2 + i) * Math.sin(phase * Math.PI)}

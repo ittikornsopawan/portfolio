@@ -1,10 +1,13 @@
 'use client'
 
-import { ChibiViewer } from './chibi-viewer'
+import Image from 'next/image'
 import { CareerTimeline } from './career-timeline'
 import { ImpactComposition } from './impact-composition'
 import { ApproachComposition } from './approach-composition'
+import { ProjectsComposition } from './projects-composition'
+import { RoleComparison } from './role-comparison'
 import { SkillsComposition } from './skills-composition'
+import { TestimonialsComposition } from './testimonials-composition'
 import { i18n, type Lang } from '@/lib/i18n'
 import { PHONE } from '@/lib/contact'
 import s from './presentation.module.css'
@@ -12,8 +15,9 @@ import s from './presentation.module.css'
 export const slideNames = [
   ['Portfolio', 'Portfolio'], ['Profile', 'แนะนำตัว'],
   ['Experience', 'ประสบการณ์'], ['Business Impact', 'ผลงานเชิงธุรกิจ'],
-  ['My Approach', 'วิธีทำงาน'], ['Skills & Education', 'ทักษะและการศึกษา'],
-  ['Career Direction', 'เป้าหมายอาชีพ'], ['Contact', 'ติดต่อ'],
+  ['Case Study', 'กรณีศึกษา'], ['Selected Projects', 'ตัวอย่างโปรเจกต์'],
+  ['Skills & Education', 'ทักษะและการศึกษา'], ['Testimonials', 'คำรับรอง'],
+  ['Role Fit', 'เปรียบเทียบบทบาท'], ['Contact', 'ติดต่อ'],
 ] as const
 
 export function SlideView({ index, lang, motion }: { index: number; lang: Lang; motion: boolean }) {
@@ -32,7 +36,15 @@ export function SlideView({ index, lang, motion }: { index: number; lang: Lang; 
           {(['empathetic', 'principled', 'collaborative'] as const).map(key => <span key={key}>{i18n.mbti.traits[key][lang]}</span>)}
         </div>
       </div>
-      <ChibiViewer label={t('Interactive 3D chibi avatar in a purple hoodie', 'Avatar Chibi 3D ในเสื้อฮู้ดสีม่วง')} />
+      <div className={s.profilePortrait}>
+        <Image
+          src="/presentation/profile-cutout.png"
+          alt={t('Portrait of Ittikorn Sopawan', 'ภาพถ่ายของอิทธิกร โสภาวรรณ')}
+          fill
+          priority
+          sizes="(max-width: 760px) 180px, 30vw"
+        />
+      </div>
     </div>
   )
   if (index === 2) return <div className={s.careerSlide}>{label}{heading}<CareerTimeline lang={lang} motion={motion} /></div>
@@ -46,29 +58,54 @@ export function SlideView({ index, lang, motion }: { index: number; lang: Lang; 
     </div>
   }
   if (index === 4) return <div className={s.approachSlide}>{label}
-    <h2 className={s.chapterTitle}>{t('How I turn business needs into delivery', 'วิธีทำงานจากโจทย์ธุรกิจสู่การส่งมอบ')}</h2>
-    <p className={s.approachIntro}>{t('A working approach shaped by development, analysis, product ownership and leadership.', 'วิธีทำงานที่สั่งสมจากการพัฒนา วิเคราะห์ ดูแลผลิตภัณฑ์ และนำทีม')}</p>
+    <h2 className={s.chapterTitle}>{t('Rebuilding trust in cloud billing', 'ฟื้นความเชื่อมั่นในระบบ Cloud Billing')}</h2>
+    <p className={s.approachIntro}>{t('A True IDC case study: from zero billable accounts to 190+ correctly billed.', 'กรณีศึกษา True IDC: จากเดิมออกบิลไม่ได้ สู่การออกบิลได้ถูกต้องกว่า 190 บัญชี')}</p>
     <ApproachComposition lang={lang} motion={motion} />
   </div>
-  if (index === 5) return <div className={s.skillsSlide}>{label}
+  if (index === 5) return <div className={s.projectsSlide}>{label}
+    <h2 className={s.chapterTitle}>{t('Selected project work', 'ตัวอย่างผลงานที่คัดสรร')}</h2>
+    <p className={s.approachIntro}>{t('A few examples of system design, integration, and delivery across different domains.', 'ตัวอย่างงานด้านการออกแบบระบบ การเชื่อมต่อ และการส่งมอบในหลากหลายธุรกิจ')}</p>
+    <ProjectsComposition lang={lang} motion={motion} />
+  </div>
+  if (index === 6) return <div className={s.skillsSlide}>{label}
     <h2 className={s.chapterTitle}>{i18n.skills.title[lang]}</h2>
     <p className={s.approachIntro}>{i18n.skills.subtitle[lang]}</p>
     <SkillsComposition lang={lang} motion={motion} />
   </div>
-  if (index === 6) return <>{label}{heading}<p className={s.lead}>{i18n.contact.subtitle[lang]}</p>
-    <div className={s.steps}>
-      <article><span className={s.stepNumber}>01</span><h3>Technical Product Owner</h3><p>{t('Own the backlog and align delivery with business outcomes.', 'ดูแล Backlog และเชื่อมการส่งมอบกับผลลัพธ์ธุรกิจ')}</p></article>
-      <article><span className={s.stepNumber}>02</span><h3>System Analyst</h3><p>{t('Translate requirements into clear specs and workflows.', 'แปลง Requirement เป็น Spec และ Workflow ที่ชัดเจน')}</p></article>
-      <article><span className={s.stepNumber}>03</span><h3>Solution Architect</h3><p>{t('Design architecture and integrations with delivery teams.', 'ออกแบบ Architecture และ Integration ร่วมกับทีมส่งมอบ')}</p></article>
+  if (index === 7) return <div className={s.testimonialsSlide}>{label}
+    <h2 className={s.chapterTitle}>{t('Selected recommendations', 'เสียงตอบรับจากผู้ร่วมงาน')}</h2>
+    <p className={s.approachIntro}>{t('A few words from people I have worked with across delivery and consulting.', 'ส่วนหนึ่งจากผู้ที่เคยร่วมงานในด้านการส่งมอบและให้คำปรึกษา')}</p>
+    <TestimonialsComposition lang={lang} motion={motion} />
+  </div>
+  if (index === 8) return <div className={s.directionSlide}>{label}
+    <h2 className={s.chapterTitle}>{t('Three roles. One business-to-tech bridge.', 'สามบทบาท เชื่อมธุรกิจกับเทคโนโลยี')}</h2>
+    <p className={s.directionIntro}>{t('Compare my proven impact and 90-day outcomes for each role.', 'เปรียบเทียบผลงานที่ยืนยันได้และเป้าหมาย 90 วันแรกของแต่ละบทบาท')}</p>
+    <RoleComparison lang={lang} motion={motion} />
+    <p className={s.directionAvailability}>
+      {i18n.hero.openToWork.celebrate[lang]} · {i18n.hero.openToWork.employment[0].title} · {i18n.hero.openToWork.location[lang]} · {i18n.hero.openToWork.conditions.map(condition => condition.title).join(' / ')}
+    </p>
+  </div>
+  return <div className={s.contactSlide}>{label}{heading}
+    <div className={s.contactLayout}>
+      <div className={s.contactCopy}>
+        <p className={s.contactEyebrow}>{t('NEXT STEP', 'โอกาสถัดไป')}</p>
+        <h3>{t('Let’s build something that matters.', 'มาสร้างสิ่งที่มีความหมายไปด้วยกัน')}</h3>
+        <p className={s.lead}>{i18n.contact.subtitle[lang]}</p>
+        <div className={s.contactMeta}>
+          <span>{i18n.contact.details.thailand[lang]}</span>
+          <span>{i18n.contact.details.noticePeriod[lang]}</span>
+        </div>
+      </div>
+      <div className={s.contactCard}>
+        <a className={s.contactPrimary} href="mailto:ittikorn.sopawan@gmail.com">
+          <span>{i18n.contact.details.email[lang]}</span><strong>ittikorn.sopawan@gmail.com</strong><span aria-hidden="true">↗</span>
+        </a>
+        <div className={s.contactLinks}>
+          <a href={PHONE.href}>{i18n.contact.details.phone[lang]} <strong>{PHONE.label}</strong></a>
+          <a href="https://linkedin.com/in/ittikorn-sopawan" target="_blank" rel="noreferrer">{i18n.contact.details.linkedin[lang]} <strong>ittikorn-sopawan</strong></a>
+          <a href="/resume.pdf" target="_blank" rel="noreferrer">{i18n.contact.resume[lang]} <strong>{t('View résumé', 'ดูเรซูเม่')} ↗</strong></a>
+        </div>
+      </div>
     </div>
-  </>
-  return <div className={s.contactSlide}>{label}{heading}<p className={s.lead}>{i18n.aboutQuote.by[lang]}</p>
-    <div className={s.contactActions}>
-      <a href="mailto:ittikorn.sopawan@gmail.com">Email</a>
-      <a href={PHONE.href}>{PHONE.label}</a>
-      <a href="https://linkedin.com/in/ittikorn-sopawan">LinkedIn</a>
-      <a href="/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
-    </div>
-    <p>{i18n.contact.details.thailand[lang]} · {i18n.contact.details.noticePeriod[lang]}</p>
   </div>
 }

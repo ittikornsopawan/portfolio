@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLang } from '@/app/lang-context'
 import { i18n } from '@/lib/i18n'
 import { SlideView, slideNames } from './slides'
-import { NeonArt } from './neon-art'
+import { CoverMotion } from './cover-motion'
 import s from './presentation.module.css'
 
 type Symbol = 'left' | 'right' | 'expand' | 'pause' | 'play' | 'down'
@@ -98,6 +98,13 @@ export default function Presentation() {
       <div className={s.brand}><span aria-hidden="true">AOF</span>{t('Technical Portfolio', 'แฟ้มผลงานเทคนิค')}</div>
       <div className={s.tools}>
         <button onClick={() => setLang(lang === 'th' ? 'en' : 'th')} aria-label={t('Switch to Thai', 'เปลี่ยนเป็นภาษาอังกฤษ')}>{lang === 'th' ? 'TH' : 'EN'}</button>
+        <a
+          className={s.pdfButton}
+          href={lang === 'th' ? '/presentation-th.pdf' : '/presentation-en.pdf'}
+          download
+          aria-label={t('Download presentation as PDF', 'ดาวน์โหลดงานนำเสนอเป็น PDF')}
+          title={t('Download presentation as PDF', 'ดาวน์โหลดงานนำเสนอเป็น PDF')}
+        ><Icon name="down" /><span className={s.pdfButtonText}>PDF</span></a>
         <button onClick={() => setMotion(v => !v)} aria-label={motion ? t('Pause animation', 'หยุด Animation') : t('Play animation', 'เปิด Animation')} aria-pressed={!motion}><Icon name={motion ? 'pause' : 'play'} /></button>
         <button onClick={toggleFull} aria-label={fullscreen ? t('Exit fullscreen', 'ออกจากเต็มจอ') : t('Fullscreen', 'เต็มจอ')}><Icon name="expand" /></button>
       </div>
@@ -111,9 +118,8 @@ export default function Presentation() {
           <h2>{i18n.aboutQuote.by[lang]}</h2>
           <p className={s.roleLine}>{i18n.aboutQuote.role[lang]}</p>
           <blockquote>{i18n.aboutQuote.motto.quote[lang]}</blockquote>
-          <button className={s.nextLink} onClick={() => go(1)}>{t('Explore profile', 'ดูแนะนำตัว')} <Icon name="right" /></button>
           </div>
-          <NeonArt />
+          <CoverMotion lang={lang} />
         </div> : <SlideView index={index} lang={lang} motion={motion} />}
       </div>
     </main>
