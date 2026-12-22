@@ -12,7 +12,7 @@ const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons'
 // AI brand logos devicon lacks (DeepSeek, Ollama), pinned like devicon
 const LOBEHUB = 'https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.40.0/icons'
 
-interface Tech {
+export interface Tech {
   name: string
   logo?: string // devicon path, e.g. 'csharp/csharp-original'
   logoSrc?: string // local brand asset
@@ -29,7 +29,7 @@ interface Group {
 }
 
 // Practices: no logos, shown as chips
-const practices: Tech[] = [
+export const practices: Tech[] = [
   { name: 'System Design', core: true },
   { name: 'Solution Architecture', core: true },
   { name: 'Domain-Driven Design', core: true },
@@ -40,7 +40,7 @@ const practices: Tech[] = [
   { name: 'Requirement Analysis' },
 ]
 
-const groups: Group[] = [
+export const groups: Group[] = [
   {
     key: 'stacks',
     Icon: Code2,
@@ -142,7 +142,7 @@ const groups: Group[] = [
 ]
 
 /** App-icon style tile: white square in light mode, translucent in dark with per-logo dark variants. */
-function TechTile({ item, coreLabel, index, pulseCoreDot = false }: { item: Tech; coreLabel: string; index: number; pulseCoreDot?: boolean }) {
+export function TechTile({ item, coreLabel, index, pulseCoreDot = false }: { item: Tech; coreLabel: string; index: number; pulseCoreDot?: boolean }) {
   return (
     <li className={`group relative flex flex-col items-center gap-2 rounded-2xl border px-2 py-3 text-center transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(124,58,237,0.15)] ${item.core ? 'border-violet-500/35 bg-gradient-to-br from-violet-500/[0.09] via-[var(--surface2)] to-blue-500/[0.08]' : 'border-[var(--border2)] bg-[var(--surface2)]'}`}>
       <span className="relative flex h-11 w-11 items-center justify-center rounded-xl bg-white shadow-[0_2px_8px_rgba(15,23,42,0.08)] ring-1 ring-black/5 dark:bg-white/[0.07] dark:shadow-none dark:ring-white/10">
@@ -173,7 +173,7 @@ function TechTile({ item, coreLabel, index, pulseCoreDot = false }: { item: Tech
   )
 }
 
-function Chip({ item, index }: { item: Tech; index: number }) {
+export function Chip({ item, index }: { item: Tech; index: number }) {
   return (
     <li
       className={`tag-chip ${item.core ? 'tag-chip--highlight' : 'tag-chip--neutral'}`}
@@ -185,7 +185,7 @@ function Chip({ item, index }: { item: Tech; index: number }) {
   )
 }
 
-function GroupHeader({ Icon, title, desc }: { Icon: PixelIconComponent; title: string; desc: string }) {
+export function GroupHeader({ Icon, title, desc }: { Icon: PixelIconComponent; title: string; desc: string }) {
   return (
     <div className="mb-5 flex items-center gap-3">
       <div className="icon-box flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 to-blue-500 text-white shadow-[0_6px_16px_rgba(124,58,237,0.32)]">
@@ -204,7 +204,7 @@ interface SoftSkill {
   label: { en: string; th: string }
 }
 
-const softSkills: SoftSkill[] = [
+export const softSkills: SoftSkill[] = [
   { Icon: Target, label: { en: 'Requirements Analysis', th: 'วิเคราะห์ความต้องการ' } },
   { Icon: Users, label: { en: 'Stakeholder Alignment', th: 'ประสานความเข้าใจผู้เกี่ยวข้อง' } },
   { Icon: Compass, label: { en: 'Client Consultation', th: 'ให้คำปรึกษาลูกค้า' } },

@@ -1,0 +1,633 @@
+[
+  {
+    "role": "Senior System Analyst",
+    "company": "True Universal Communication · via ASC Group",
+    "period": "Aug 2026 – Present",
+    "summary": {
+      "en": "Owned non-telecom features and production releases.",
+      "th": "ดูแลฟีเจอร์ Non-telecom และปล่อยระบบขึ้น Production"
+    },
+    "detail": {
+      "en": "Gathered requirements, designed schemas and API specifications, and presented change requests to CAB. Led five releases through CAB.",
+      "th": "เก็บ Requirement ออกแบบ Schema และ API Specification พร้อมนำเสนอ Change Request ต่อ CAB และนำการปล่อยระบบผ่าน CAB แล้ว 5 Release"
+    },
+    "contributions": [
+      {
+        "en": "Own non-telecom products end to end, including True Internet and entertainment services.",
+        "th": "ดูแล Product กลุ่ม Non-telecom แบบ End-to-End ครอบคลุม True Internet และบริการด้าน Entertainment"
+      },
+      {
+        "en": "Gather requirements, then design the solution, database schema, and API specifications, and support developers on requirements and specs throughout development.",
+        "th": "เก็บ Requirement แล้วออกแบบ Solution, Database Schema และ API Specification พร้อม Support ทีม Dev เรื่อง Requirement และ Spec ตลอดการพัฒนา"
+      },
+      {
+        "en": "Raise the change request (CR) for every release and present it to the Change Advisory Board (CAB), with a deployment checklist and scripts prepared for each round; 5 releases shipped through CAB so far.",
+        "th": "เป็นผู้เปิด Change Request (CR) ทุก Release และนำเสนอต่อ Change Advisory Board (CAB) พร้อมเตรียม Deployment Checklist และ Script ทุกรอบ ส่งผ่าน CAB ขึ้น Production แล้ว 5 Release"
+      },
+      {
+        "en": "Lead production deployments, directing DevOps to follow the runbook validated in pre-production.",
+        "th": "นำการ Deploy ขึ้น Production ด้วยตัวเอง และควบคุมทีม DevOps ให้ทำตามขั้นตอนที่ผ่านการทดสอบบน Pre-Production แล้ว"
+      },
+      {
+        "en": "Currently delivering The Voice video content in the new unified True / dtac app.",
+        "th": "ปัจจุบันกำลังส่งมอบฟีเจอร์วิดีโอ The Voice บนแอปใหม่ที่รวม True และ dtac ไว้ในแอปเดียว"
+      }
+    ],
+    "stack": [
+      "Spring Boot",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Microservices"
+    ]
+  },
+  {
+    "role": "Career Break",
+    "company": "AI Application Development",
+    "period": "Jul 2026",
+    "summary": {
+      "en": "Built RAG applications and LangGraph agents.",
+      "th": "พัฒนาแอป RAG และ Agent ด้วย LangGraph"
+    },
+    "detail": {
+      "en": "Used the break to build RAG use cases and custom agent harnesses with Python and LangGraph.",
+      "th": "ใช้ช่วงพักงานสร้าง Use Case แบบ RAG และ Agent Harness ด้วย Python และ LangGraph"
+    },
+    "contributions": [],
+    "stack": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "Next.js"
+    ]
+  },
+  {
+    "role": "System Analyst, Supervisor",
+    "company": "Socket9",
+    "period": "Dec 2024 – Jul 2026",
+    "summary": {
+      "en": "Led a 13-person team across 10+ projects.",
+      "th": "นำทีม 13 คน ดูแลกว่า 10 โปรเจกต์"
+    },
+    "detail": {
+      "en": "Supervised 3 analysts and a 10-person development squad. Designed solutions for manufacturing and logistics and built a RAG proof of concept for clients.",
+      "th": "ดูแล System Analyst 3 คนและทีมพัฒนา 10 คน ออกแบบระบบ Manufacturing และ Logistics พร้อมสร้าง RAG PoC สำหรับนำเสนอลูกค้า"
+    },
+    "contributions": [
+      {
+        "en": "Supervised a team of 13 (3 System Analysts and a 10-person development squad) across 10+ projects.",
+        "th": "ดูแลทีม 13 คน (System Analyst 3 คน และ Development Squad 10 คน) ครอบคลุมมากกว่า 10 โปรเจกต์"
+      },
+      {
+        "en": "Turned business requirements into BPMN workflows, use cases, and technical solutions.",
+        "th": "เก็บและวิเคราะห์ความต้องการทางธุรกิจ แล้วถ่ายทอดออกมาเป็น BPMN Workflow, Use Case และแนวทางเชิงเทคนิคที่ทีมนำไปใช้ได้จริง"
+      },
+      {
+        "en": "Designed system architecture, database schemas, and API specifications across multiple platforms, including event-driven architectures with message queues, from client proposals through implementation.",
+        "th": "ออกแบบ System Architecture, Database Schema และ API Specification สำหรับระบบที่ทำงานร่วมกันหลายแพลตฟอร์ม รวมถึง Event-driven Architecture ที่ใช้ Message Queue ตั้งแต่นำเสนอลูกค้าจนถึงพัฒนาจริง"
+      },
+      {
+        "en": "Reviewed the team's technical solutions against business goals and system standards.",
+        "th": "ดูแลและรีวิว Technical Solution ให้ตอบโจทย์เป้าหมายทางธุรกิจและเป็นไปตามมาตรฐานของระบบ"
+      },
+      {
+        "en": "Checked feasibility with clients, Business Analysts, and developers.",
+        "th": "ตรวจสอบความเป็นไปได้ร่วมกับลูกค้า ทีม BA และทีมพัฒนา"
+      },
+      {
+        "en": "Maintained system documentation and knowledge bases to support delivery and team onboarding.",
+        "th": "จัดทำและดูแลเอกสารระบบรวมถึง Knowledge Base ช่วยให้การส่งมอบงานราบรื่น และสมาชิกใหม่เริ่มงานได้เร็วขึ้น"
+      },
+      {
+        "en": "Proposed solutions, defined key features, and presented to clients in pre-sales.",
+        "th": "ร่วมงาน Pre-sales ตั้งแต่เสนอ Solution กำหนด Key Feature ไปจนถึงนำเสนอให้ลูกค้า"
+      },
+      {
+        "en": "Built a RAG proof of concept to present to clients in pre-sales.",
+        "th": "สร้าง RAG Proof of Concept เพื่อนำเสนอลูกค้าในงาน Pre-sales"
+      },
+      {
+        "en": "Led system design for manufacturing and logistics projects.",
+        "th": "นำการออกแบบระบบให้โปรเจกต์ด้าน Manufacturing และ Logistics"
+      },
+      {
+        "en": "Used Claude, Codex, and Hermes Agent for solution design, documentation, prototyping, and coding.",
+        "th": "ใช้ Claude, Codex และ Hermes Agent ช่วยออกแบบ Solution ทำเอกสาร ทำ Prototype และเขียนโค้ด"
+      }
+    ],
+    "stack": [
+      "Agile (Scrum)",
+      "Microservices",
+      "REST APIs",
+      ".NET (C#)",
+      "Python",
+      "React",
+      "Angular",
+      "Flutter",
+      "React Native",
+      "PostgreSQL",
+      "MySQL",
+      "AWS",
+      "Git",
+      "CI/CD",
+      "Claude",
+      "Codex",
+      "Docker",
+      "Kubernetes (k8s)"
+    ]
+  },
+  {
+    "role": "System Analyst",
+    "company": "SCB TechX · via 3i-Infotech",
+    "period": "Sep 2024 – Nov 2024",
+    "summary": {
+      "en": "Designed BAAC loan flows and 10+ APIs.",
+      "th": "ออกแบบขั้นตอนเบิกจ่ายสินเชื่อ ธ.ก.ส. และ API กว่า 10 ตัว"
+    },
+    "detail": {
+      "en": "Defined GraphQL fields and documented each API specification with a PlantUML sequence diagram.",
+      "th": "กำหนด GraphQL Field และจัดทำ Sequence Diagram ด้วย PlantUML ประกอบ API Specification"
+    },
+    "contributions": [
+      {
+        "en": "Co-designed the new loan-disbursement structure in BAAC's lending system.",
+        "th": "ร่วมออกแบบโครงสร้าง Loan Disbursement ใหม่ในระบบสินเชื่อของ ธ.ก.ส."
+      },
+      {
+        "en": "Wrote 10+ API specifications for disbursement, covering how borrowers draw down approved loans.",
+        "th": "เขียน API Specification ของการเบิกจ่ายมากกว่า 10 ตัว ครอบคลุมขั้นตอนที่ผู้กู้เบิกเงินกู้ที่ได้รับอนุมัติแล้ว"
+      },
+      {
+        "en": "Defined the GraphQL fields each API needs to read.",
+        "th": "กำหนด Field ใน GraphQL ที่แต่ละ API ต้องดึงไปใช้"
+      },
+      {
+        "en": "Documented every specification with a sequence diagram in PlantUML.",
+        "th": "จัดทำ Sequence Diagram ด้วย PlantUML ประกอบทุก Specification"
+      }
+    ],
+    "stack": [
+      "Agile (Scrum)",
+      "REST APIs",
+      "GraphQL",
+      "PlantUML"
+    ]
+  },
+  {
+    "role": "Product Technical Solution (Pre-sales)",
+    "company": "NetBay",
+    "period": "Jun 2024 – Aug 2024",
+    "summary": {
+      "en": "Demoed i-BOX and proposed pricing to 4–5 clients.",
+      "th": "สาธิต i-BOX และเสนอราคาให้ลูกค้า 4–5 ราย"
+    },
+    "detail": {
+      "en": "Demonstrated e-Tax Invoice, e-Contract and e-Signature workflows, then handed qualified opportunities to sales.",
+      "th": "สาธิต e-Tax Invoice, e-Contract และ e-Signature แล้วส่งต่อโอกาสที่มีศักยภาพให้ทีม Sales"
+    },
+    "contributions": [
+      {
+        "en": "Presented i-BOX (e-Tax Invoice, e-Contract / e-Signature, and document storage) to 4–5 prospective clients, explaining how the platform fits their document workflows.",
+        "th": "นำเสนอ i-BOX (e-Tax Invoice, e-Contract / e-Signature และระบบจัดเก็บเอกสาร) ให้ลูกค้า 4–5 ราย พร้อมอธิบายว่าแพลตฟอร์มเข้ากับ Workflow เอกสารของลูกค้าอย่างไร"
+      },
+      {
+        "en": "Ran live product demos and prepared pricing proposals for each client.",
+        "th": "ทำ Live Product Demo และจัดทำใบเสนอราคาให้ลูกค้าแต่ละราย"
+      },
+      {
+        "en": "Handed qualified opportunities to the sales team for follow-up through to closing.",
+        "th": "ส่งต่อ Opportunity ที่มีศักยภาพให้ทีม Sales ติดตามจนปิดการขาย"
+      }
+    ],
+    "stack": [
+      "Java Spring Boot",
+      "Angular",
+      "PostgreSQL",
+      "Pre-sales",
+      "Solution Architect"
+    ]
+  },
+  {
+    "role": "Senior System Analyst & Product Owner",
+    "company": "True IDC (AriseIDC)",
+    "period": "Nov 2022 – May 2024",
+    "summary": {
+      "en": "Reworked cloud billing for 190+ accounts.",
+      "th": "ปรับระบบ Cloud Billing ให้ออกบิลได้ถูกต้องกว่า 190 บัญชี"
+    },
+    "detail": {
+      "en": "Managed the product backlog and roadmap. Validated billing logic with a mini application before building ELT pipelines across AWS, GCP and Huawei Cloud.",
+      "th": "ดูแล Product Backlog และ Roadmap ทดสอบ Billing Logic ด้วยแอปขนาดเล็กก่อนสร้าง ELT Pipeline บน AWS, GCP และ Huawei Cloud"
+    },
+    "contributions": [
+      {
+        "en": "Took on the Product Owner role: gathered requirements from internal users on customer-specific billing processes, and managed the product backlog and roadmap.",
+        "th": "รับบทบาท Product Owner พูดคุยกับผู้ใช้งานภายในเพื่อเข้าใจกระบวนการ Billing ของลูกค้าแต่ละราย กำหนด Product Requirement และดูแล Product Backlog กับ Roadmap"
+      },
+      {
+        "en": "Designed multi-cloud ELT data pipelines across AWS, GCP, and Huawei to combine billing data.",
+        "th": "ออกแบบ Multi-cloud ELT Data Pipeline บน AWS, GCP และ Huawei เพื่อรวมข้อมูล Billing เข้าด้วยกัน"
+      },
+      {
+        "en": "Defined ELT/ETL workflows and built a mini application to validate business logic before implementation.",
+        "th": "กำหนด ELT/ETL Workflow และพัฒนา Mini Application เพื่อทดสอบ Business Logic ก่อนลงมือพัฒนาจริง"
+      },
+      {
+        "en": "Improved billing data accuracy from near-zero to over 90% through workflow redesign and validation logic; 190+ of 200+ customer accounts now bill correctly, up from none.",
+        "th": "ยกระดับความแม่นยำของข้อมูล Billing จากแทบเป็นศูนย์ให้สูงกว่า 90% ด้วยการออกแบบ Workflow และ Validation Logic ใหม่ จากเดิมที่ออกบิลไม่ได้เลย ปัจจุบันออกบิลได้ถูกต้องมากกว่า 190 จาก 200+ บัญชี"
+      },
+      {
+        "en": "Designed database schemas and API specifications for cross-platform integration.",
+        "th": "ออกแบบ Database Schema และ API Specification สำหรับการเชื่อมต่อข้ามแพลตฟอร์ม"
+      },
+      {
+        "en": "Led data modeling and integration work across teams.",
+        "th": "นำงาน Data Modeling และ Integration ร่วมกับหลายทีม"
+      }
+    ],
+    "stack": [
+      "Agile (Scrum)",
+      "Data Pipeline",
+      "ELT/ETL",
+      "REST APIs",
+      "Python",
+      "Go",
+      "NestJS",
+      "Next.js",
+      "MySQL",
+      "AWS",
+      "Google Cloud Platform (GCP)",
+      "Huawei Cloud",
+      "Git",
+      "CI/CD",
+      "Docker",
+      "Kubernetes (k8s)"
+    ]
+  },
+  {
+    "role": "System Analyst & Solution Architect (Pre-sales)",
+    "company": "Buzzebees",
+    "period": "Mar 2022 – Oct 2022",
+    "summary": {
+      "en": "Standardized APIs, cutting integration errors by 30%+.",
+      "th": "วางมาตรฐาน API ลดข้อผิดพลาดในการเชื่อมระบบกว่า 30%"
+    },
+    "detail": {
+      "en": "Advised clients on loyalty transaction integration and migrated legacy applications from .NET Framework to .NET.",
+      "th": "ให้คำปรึกษาการเชื่อม Transaction เข้าระบบ Loyalty และย้ายแอป Legacy จาก .NET Framework ไป .NET"
+    },
+    "contributions": [
+      {
+        "en": "Consulted with clients to understand transaction flows and recommend the most suitable integration approach for feeding transaction data into the loyalty platform for points calculation.",
+        "th": "ให้คำปรึกษาลูกค้าเพื่อทำความเข้าใจ Transaction Flow และแนะนำวิธี Integration ที่เหมาะสมที่สุดในการส่งข้อมูลเข้า Loyalty Platform เพื่อคำนวณคะแนน"
+      },
+      {
+        "en": "Supported pre-sales by shaping integration solutions and presenting them to prospective clients.",
+        "th": "ร่วมงาน Pre-sales ด้วยการออกแบบ Integration Solution และนำเสนอให้ลูกค้าที่สนใจ"
+      },
+      {
+        "en": "Translated business requirements into technical specifications.",
+        "th": "แปลง Business Requirement เป็น Technical Specification ที่ชัดเจน"
+      },
+      {
+        "en": "Designed standardized integration interfaces and REST APIs, reducing integration errors by 30%+.",
+        "th": "ออกแบบ Integration Interface และ REST API ให้เป็นมาตรฐานเดียวกัน ลด Integration Error ได้มากกว่า 30%"
+      },
+      {
+        "en": "Evaluated e-commerce APIs for security, performance, and compatibility with the platform.",
+        "th": "ศึกษาและประเมิน E-commerce API ทั้งด้าน Security, Performance และความเข้ากันได้กับระบบที่มีอยู่"
+      },
+      {
+        "en": "Migrated legacy applications from .NET Framework to .NET.",
+        "th": "ย้ายแอปพลิเคชันเดิมจาก .NET Framework ไปสู่ .NET"
+      }
+    ],
+    "stack": [
+      "Agile (Scrum)",
+      "Waterfall",
+      "REST APIs",
+      ".NET (C#)",
+      "MySQL",
+      "Azure Table Storage",
+      "Microsoft Azure",
+      "Git",
+      "CI/CD"
+    ]
+  },
+  {
+    "role": "System Analyst",
+    "company": "GoFive",
+    "period": "Nov 2021 – Feb 2022",
+    "summary": {
+      "en": "Unified data across three SaaS products.",
+      "th": "รวมข้อมูล SaaS 3 ผลิตภัณฑ์ให้ใช้ร่วมกัน"
+    },
+    "detail": {
+      "en": "Unified data for empeo, Venio and Salebear. Designed API specifications and database schemas on Azure.",
+      "th": "รวมข้อมูลของ empeo, Venio และ Salebear พร้อมออกแบบ API Specification และ Database Schema บน Azure"
+    },
+    "contributions": [
+      {
+        "en": "System Analyst for several SaaS product teams, including empeo; technical lead and main contact for developers.",
+        "th": "เป็น System Analyst ให้หลายทีม SaaS Product รวมถึง empeo ทำหน้าที่คล้าย Tech Lead และเป็น Contact Point หลักของทีม Dev"
+      },
+      {
+        "en": "Led the cross-product integration and data migration that centralized data for 3 SaaS products (empeo, Venio, and Salebear).",
+        "th": "นำการ Integrate และ Migrate ข้อมูลข้าม Product ให้ SaaS 3 ตัว (empeo, Venio และ Salebear) ใช้ข้อมูลจากแหล่งเดียวกัน"
+      },
+      {
+        "en": "Designed the API specifications and database schemas for each feature end to end on Azure Cloud.",
+        "th": "ออกแบบ API Specification และ Database Schema ของแต่ละ Feature ครบทั้งหมด บน Azure Cloud"
+      },
+      {
+        "en": "Reviewed solution designs with developers and revised them from their feedback, then confirmed the final spec before it entered the sprint.",
+        "th": "Review Solution Design ร่วมกับทีม Dev ปรับตาม Feedback แล้ว Confirm Spec สุดท้ายก่อนนำเข้า Sprint"
+      }
+    ],
+    "stack": [
+      "Waterfall design phase",
+      "Scrum sprints",
+      "REST APIs",
+      "Microsoft Azure"
+    ]
+  },
+  {
+    "role": "System Analyst",
+    "company": "True e-Logistics · via X10",
+    "period": "Aug 2021 – Oct 2021",
+    "summary": {
+      "en": "Designed last-mile dispatch by zone and driver.",
+      "th": "ออกแบบระบบจ่ายงานส่งตามพื้นที่และคนขับ"
+    },
+    "detail": {
+      "en": "Mapped delivery zones to Bangkok districts and wrote specifications for the development team.",
+      "th": "แบ่ง Zone ตามเขตในกรุงเทพฯ และจัดทำ Specification ให้ทีมพัฒนา"
+    },
+    "contributions": [
+      {
+        "en": "Designed the system and operating process for last-mile delivery dispatching.",
+        "th": "ออกแบบระบบและกระบวนการทำงานของการ Dispatch งานส่ง Last-mile"
+      },
+      {
+        "en": "Modeled the dispatch structure as a cluster → zone → driver hierarchy, with zones mapped to Bangkok districts, so jobs reach the right driver in each area.",
+        "th": "วางโครงสร้างการ Dispatch แบบ Cluster → Zone → Driver โดยแบ่ง Zone ตามเขตในกรุงเทพฯ ให้งานไปถึงคนขับที่ถูกต้องในแต่ละพื้นที่"
+      },
+      {
+        "en": "Wrote the specifications and handed them to the developers.",
+        "th": "เขียน Specification และส่งต่อให้ทีม Dev"
+      }
+    ],
+    "stack": [
+      "Node.js",
+      "MongoDB",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  {
+    "role": "System Analyst",
+    "company": "True Corporation · via X10",
+    "period": "Jan 2021 – Jul 2021",
+    "summary": {
+      "en": "Delivered contract renewals with personalized offers.",
+      "th": "ส่งมอบระบบต่อสัญญาพร้อมโปรโมชันเฉพาะบุคคล"
+    },
+    "detail": {
+      "en": "Defined API ownership and data mapping, and led Scrum ceremonies for a team of 10+.",
+      "th": "กำหนด API Ownership และ Data Mapping พร้อมนำ Scrum Ceremony ให้ทีมมากกว่า 10 คน"
+    },
+    "contributions": [
+      {
+        "en": "Turned business requirements into tickets and API specifications, using Domain-Driven Design (DDD) and microservices architecture.",
+        "th": "แปลง Business Requirement เป็น Ticket และ API Specification ที่พร้อมนำไปพัฒนา โดยใช้แนวคิด DDD และ Microservices"
+      },
+      {
+        "en": "Designed and delivered a contract renewal system with personalized, promotion-based offers for True Online and TrueMove H.",
+        "th": "ออกแบบและส่งมอบระบบต่ออายุสัญญาของ True Online และ TrueMove H ที่นำเสนอโปรโมชันให้เหมาะกับลูกค้าแต่ละราย"
+      },
+      {
+        "en": "Defined API ownership and data mapping between frontend and service layers.",
+        "th": "กำหนด API Ownership และ Data Mapping ระหว่าง Frontend กับ Service Layer"
+      },
+      {
+        "en": "Led Scrum ceremonies (grooming, planning, and review) for a team of 10+.",
+        "th": "นำ Scrum Ceremony (Grooming, Planning และ Review) ให้ทีมมากกว่า 10 คน"
+      }
+    ],
+    "stack": [
+      "Agile (Scrum)",
+      "REST APIs",
+      "Node.js",
+      "React",
+      "Kotlin",
+      "Swift",
+      "MySQL",
+      "Redis"
+    ]
+  },
+  {
+    "role": "System Analyst & Solution Design",
+    "company": "PTG Energy · via APAR",
+    "period": "Aug 2020 – Jan 2021",
+    "summary": {
+      "en": "Designed workflows for 10+ service request types.",
+      "th": "ออกแบบขั้นตอน Service Request กว่า 10 ประเภท"
+    },
+    "detail": {
+      "en": "Mapped submission and approval flows, designed wireframes, and presented the proposed architecture to stakeholders.",
+      "th": "วิเคราะห์ขั้นตอนยื่นคำขอและอนุมัติ ออกแบบ Wireframe และนำเสนอ Architecture ต่อผู้เกี่ยวข้อง"
+    },
+    "contributions": [
+      {
+        "en": "Analyzed requirements for an enterprise service-request system covering 10+ request types, from submission to approval workflows.",
+        "th": "วิเคราะห์ Requirement ของระบบ Service Request ระดับองค์กร ครอบคลุมคำขอมากกว่า 10 ประเภท ตั้งแต่การยื่นคำขอจนถึง Workflow การอนุมัติ"
+      },
+      {
+        "en": "Acted as Business Analyst, presenting the proposed system scope and features to stakeholders.",
+        "th": "ทำหน้าที่ Business Analyst นำเสนอขอบเขตและฟีเจอร์ของระบบให้ผู้เกี่ยวข้อง"
+      },
+      {
+        "en": "Designed UI wireframes and presented them to business stakeholders to align on the design before development.",
+        "th": "ออกแบบ UI Wireframe และนำเสนอฝั่งธุรกิจเพื่อให้เห็นตรงกันก่อนเริ่มพัฒนา"
+      },
+      {
+        "en": "Drafted the high-level solution architecture on Angular and Spring Boot, and presented it to the security team for review.",
+        "th": "ร่าง High-level Solution Architecture บน Angular และ Spring Boot และนำเสนอให้ทีม Security พิจารณา"
+      }
+    ],
+    "stack": [
+      "Angular",
+      "Spring Boot",
+      "Wireframing"
+    ]
+  },
+  {
+    "role": "System Analyst & .NET Developer",
+    "company": "Ngern Tid Lor · via Innopia",
+    "period": "May 2020 – Jul 2020",
+    "summary": {
+      "en": "Built insurance lead, quotation and policy services.",
+      "th": "พัฒนาระบบ Lead, Quotation และ Policy ประกัน"
+    },
+    "detail": {
+      "en": "Built a quotation comparison flow for up to five insurance plans and implemented discounts from broker commission.",
+      "th": "พัฒนาการเปรียบเทียบประกันสูงสุด 5 แผน และส่วนลดจาก Commission ของ Broker"
+    },
+    "contributions": [
+      {
+        "en": "Developed the Lead, Quotation, and Policy .NET Core microservices for Arigator, a car-insurance broker platform.",
+        "th": "พัฒนา .NET Core Microservice ของ Lead, Quotation และ Policy ให้ Arigator แพลตฟอร์ม Broker ประกันรถยนต์"
+      },
+      {
+        "en": "Built a quotation comparison flow that lets brokers pick up to 5 suitable plans for each lead, from the same or different insurers, and present them to the customer side by side.",
+        "th": "พัฒนา Quotation Comparison ให้ Broker เลือกแผนประกันที่เหมาะกับแต่ละ Lead ได้สูงสุด 5 แผน จากบริษัทประกันเดียวกันหรือต่างบริษัท และนำเสนอเปรียบเทียบให้ลูกค้า"
+      },
+      {
+        "en": "Implemented commission-based discounting: a broker can give up part of their own commission to offer the customer a discount.",
+        "th": "พัฒนาระบบส่วนลดจาก Commission ที่ Broker สามารถลด Commission ของตัวเองเพื่อเป็นส่วนลดให้ลูกค้า"
+      }
+    ],
+    "stack": [
+      ".NET Core",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "role": "System Analyst & .NET Developer",
+    "company": "Pruksa Real Estate · via ADI",
+    "period": "Jul 2019 – Jun 2020",
+    "summary": {
+      "en": "Built eight K2 approval workflows.",
+      "th": "พัฒนา Workflow อนุมัติ 8 กระบวนการด้วย K2"
+    },
+    "detail": {
+      "en": "Gathered approval rules and built ASP.NET MVC and SQL Server features for sequential and parallel approvals.",
+      "th": "เก็บกฎการอนุมัติและพัฒนาด้วย ASP.NET MVC กับ SQL Server รองรับทั้งแบบลำดับและแบบขนาน"
+    },
+    "contributions": [
+      {
+        "en": "Gathered workflow requirements from internal users, including organizational structure, approval hierarchy, and approval logic (parallel vs sequential flows).",
+        "th": "เก็บ Requirement ด้าน Workflow จากผู้ใช้งานภายใน ทั้งโครงสร้างองค์กร ลำดับขั้นการอนุมัติ และ Logic การอนุมัติแบบ Parallel และ Sequential"
+      },
+      {
+        "en": "Designed SQL Server database schemas to support workflow state management, approval routing, and process tracking.",
+        "th": "ออกแบบ Database Schema บน SQL Server เพื่อรองรับการจัดการสถานะของ Workflow การส่งต่อการอนุมัติ และการติดตามกระบวนการ"
+      },
+      {
+        "en": "Designed stored procedures to support K2 BlackPearl integration, covering both query and command operations.",
+        "th": "ออกแบบ Stored Procedure สำหรับเชื่อมต่อกับ K2 BlackPearl ครอบคลุมทั้งฝั่ง Query และ Command"
+      },
+      {
+        "en": "Developed and integrated 8 workflow processes with K2 BlackPearl for role-based approval flows.",
+        "th": "พัฒนาและเชื่อม Workflow 8 ตัวเข้ากับ K2 BlackPearl ให้การอนุมัติตามบทบาททำงานได้ถูกต้อง"
+      },
+      {
+        "en": "Built full-stack applications with ASP.NET MVC and SQL Server for the workflow processes.",
+        "th": "พัฒนา Full-stack Application ด้วย ASP.NET MVC และ SQL Server สำหรับกระบวนการ Workflow"
+      },
+      {
+        "en": "Created technical documentation covering workflow design, database schema, and system integration for development and support teams.",
+        "th": "จัดทำเอกสารทางเทคนิคครอบคลุม Workflow Design, Database Schema และ System Integration ให้ทีมพัฒนาและทีม Support"
+      }
+    ],
+    "stack": [
+      "Waterfall",
+      "REST APIs",
+      ".NET C#",
+      "ASP.NET MVC",
+      ".NET Framework",
+      "K2 BlackPearl",
+      "SQL Server"
+    ]
+  },
+  {
+    "role": ".NET Full-Stack Developer",
+    "company": "PTT Digital · via Infinite",
+    "period": "Feb 2019 – Jul 2019",
+    "summary": {
+      "en": "Built asset features and introduced stored procedures.",
+      "th": "พัฒนาฟีเจอร์ Asset และเริ่มใช้ Stored Procedure"
+    },
+    "detail": {
+      "en": "Built asset registration, repair and claim features with ASP.NET MVC, and supported UAT and releases.",
+      "th": "พัฒนาทะเบียน Asset ระบบส่งซ่อมและเคลมด้วย ASP.NET MVC พร้อมสนับสนุน UAT และ Release"
+    },
+    "contributions": [
+      {
+        "en": "Built full-stack features for the asset module of an online Access Control system: an asset registry showing each item's location and contact person, repair requests for damaged assets, and asset claims.",
+        "th": "พัฒนา Full-stack ให้โมดูล Asset ของระบบ Access Control แบบออนไลน์ ทั้งทะเบียน Asset ที่บอกตำแหน่งและผู้ติดต่อ ระบบส่งซ่อม Asset ที่เสียหาย และระบบเคลม"
+      },
+      {
+        "en": "Developed the frontend with Bootstrap 4 and jQuery, calling ASP.NET MVC (C#) controllers as web APIs.",
+        "th": "พัฒนา Frontend ด้วย Bootstrap 4 และ jQuery เรียกใช้ Controller ของ ASP.NET MVC (C#) แบบ Web API"
+      },
+      {
+        "en": "Structured the backend into controller, service, and repository layers on MSSQL Server.",
+        "th": "วางโครงสร้าง Backend แบบ Controller, Service และ Repository Layer บน MSSQL Server"
+      },
+      {
+        "en": "Introduced stored procedures to a team that had not used them yet, combining them with Entity Framework LINQ and moving query logic out of application code, so queries can be tuned without code changes.",
+        "th": "ริเริ่มนำ Stored Procedure มาใช้ในทีมที่ยังไม่เคยใช้ ควบคู่กับ Entity Framework LINQ และย้าย Query Logic ออกจากโค้ดแอป ทำให้ปรับ Query ได้โดยไม่ต้องแก้โค้ด"
+      },
+      {
+        "en": "Worked with the System Analyst to clarify requirements and screen behavior, and supported UAT, defect fixing, and production releases.",
+        "th": "ทำงานร่วมกับ System Analyst เพื่อทำ Requirement และพฤติกรรมของหน้าจอให้ชัดเจน พร้อมสนับสนุน UAT แก้ Defect และ Release ขึ้น Production"
+      }
+    ],
+    "stack": [
+      "Waterfall",
+      "REST APIs",
+      ".NET C#",
+      "ASP.NET MVC",
+      "Entity Framework (LINQ)",
+      "SQL Server",
+      "Bootstrap 4",
+      "jQuery"
+    ]
+  },
+  {
+    "role": ".NET Developer",
+    "company": "Hoya Lens Thailand",
+    "period": "Jul 2016 – Jan 2019",
+    "summary": {
+      "en": "Built factory monitoring and internal request apps.",
+      "th": "พัฒนาระบบติดตามการผลิตและแอปคำขอภายใน"
+    },
+    "detail": {
+      "en": "Tracked output against plans for each production line. Built internal request workflows on intra-mart and a VB.NET web portal.",
+      "th": "ติดตามยอดผลิตเทียบแผนทุกไลน์ พัฒนา Workflow คำขอบน intra-mart และ Web Portal ด้วย VB.NET"
+    },
+    "contributions": [
+      {
+        "en": "Built a production Monitoring system with ASP.NET MVC (C#) and jQuery that tracks output on every production line against the production plan.",
+        "th": "พัฒนาระบบ Monitoring การผลิตด้วย ASP.NET MVC (C#) และ jQuery เพื่อติดตามยอดผลิตของทุกไลน์การผลิตเทียบกับแผน"
+      },
+      {
+        "en": "Developed internal service-request applications with task-based approval workflows on the intra-mart BPM platform.",
+        "th": "พัฒนาระบบ Service Request ภายในองค์กร พร้อม Workflow การอนุมัติแบบ Task บนแพลตฟอร์ม BPM ชื่อ intra-mart"
+      },
+      {
+        "en": "Developed a VB.NET web portal that brings the organization's internal web applications together in one entry point.",
+        "th": "พัฒนา Web Portal ด้วย VB.NET ที่รวมเว็บแอปภายในองค์กรไว้ในจุดเดียว"
+      },
+      {
+        "en": "Redesigned legacy web applications with a modern, responsive UI using W3.CSS.",
+        "th": "Redesign เว็บแอป Legacy ให้ทันสมัยและ Responsive ด้วย W3.CSS"
+      },
+      {
+        "en": "Wrote MSSQL stored procedures that serve data to other internal systems.",
+        "th": "เขียน MSSQL Stored Procedure เพื่อให้บริการข้อมูลแก่ระบบอื่นในองค์กร"
+      }
+    ],
+    "stack": [
+      ".NET C#",
+      "VB.NET",
+      "ASP.NET MVC",
+      "jQuery",
+      "W3.CSS",
+      "intra-mart",
+      "SQL Server"
+    ]
+  }
+]
